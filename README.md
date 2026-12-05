@@ -322,11 +322,41 @@ the source's `search` object:
       "url": "https://www.eventbrite.com/e/...",
       "source": "Denver Book Society",
       "extractor": "jsonld",
+      "soldOut": false,  // true/false when the source reports ticket availability, else null
+      "seatsRemaining": 9,  // open seats/spots/tickets when the source reports a count, else null
       "firstSeen": "2026-10-12T17:00:00.000Z"  // the run this event first appeared in
     }
   ]
 }
 ```
+
+### Sold-out status and seats remaining
+
+`soldOut` is `true` when the source says the event is full or tickets are gone,
+`false` when it says there's room, and `null` when it says nothing. A full
+event with a waitlist still counts as sold out. `seatsRemaining` is the number
+of open seats/spots/tickets when the source gives a count, else `null`. When an
+extractor gives only a count, `soldOut` is derived from it (0 = sold out).
+
+| Source(s) | Where it comes from | soldOut | seatsRemaining |
+|---|---|---|---|
+| JSON-LD pages (`jsonld.js`): Eventbrite detail pages, so Eventbrite organizer sources and venue sites linking to Eventbrite | schema.org `offers[].availability`: `SoldOut` on every offer = sold out; any `InStock`/`LimitedAvailability`/`PreOrder` = on sale | yes | no |
+| Eventbrite search (`eventbrite.js`) | Search results have no status, so one extra call per 50 events: `/api/v3/destination/events/?event_ids=…&expand=ticket_availability` → `is_sold_out` | yes | no |
+| LibCal RSS (High Plains, Denver Public Library) (`rss.js`) | `<libcal:registrations>`, `<libcal:seats>` (total capacity), `<libcal:attending>`: seats − attending | derived | yes |
+| LibNet/Communico RSS (Boulder, Aurora, Douglas County) (`lib/libnet.js`) | The feed has none, so one extra call per source to the calendar's `/eeventcaldata` JSON, matched by the event id in the RSS link: `max_attendee` − `total_registrants`, only when `allow_reg` and not third-party registration | derived | yes |
+| BiblioCommons RSS (Jefferson County) (`bibliocommons.js`) | `<bc:registration_info>`: `is_full`, `capacity` − `number_registered` (omitted = 0). Only when `is_required`; otherwise capacity is the room size | yes | yes |
+| BiblioCommons JSON (Arapahoe) (`bibliocommons.js`) | Event node `isFull`, `numberRegistered`, and `definition.registrationInfo.cap` | yes | when capped |
+| Luma (Cherry On Top) (`luma.js`) | `ticket_info.is_sold_out`, `ticket_info.spots_remaining` (null = no capacity) | yes | when capped |
+| Acuity (Spell Books) (`acuity.js`) | `slotsAvailable` per class time | derived | yes |
+
+Other sources leave both `null`. Checked and found nothing usable: Tockify,
+Squarespace, Tribe (only a `ticketed` flag), Compass. **Wix** has
+`registration.ticketing.soldOut`, but it is `true` on every event, including
+ones whose page shows an open RSVP, so it is ignored. To add a source, set
+`soldOut` and/or `seatsRemaining` on the raw events its extractor returns. When
+dedupe merges two copies of an event, a known value from the dropped copy is
+kept. LibNet lookups fail soft: the crawl log shows `seats:<n>` or
+`seats: failed (...)` and the events keep their RSS data.
 
 ### New-vs-seen tracking
 

@@ -52,12 +52,25 @@ export function extractFromRss(xml, ctx = {}) {
       end: undefined,
       location: libcal.location,
       url: cleanText(link) || ctx.sourceUrl,
+      seatsRemaining: libCalSeatsRemaining(raw),
       sourceName: ctx.sourceName,
       sourceUrl: ctx.sourceUrl,
       extractor: 'rss',
     });
   }
   return events;
+}
+
+// LibCal items carry <libcal:registrations>, <libcal:seats> (total capacity) and
+// <libcal:attending>. Open seats = seats - attending, matching the event page's
+// "There are N seats available" (0 -> "no seats available but a waiting list").
+// Only for registration events with a real capacity; undefined otherwise.
+function libCalSeatsRemaining(item) {
+  if (!/^true$/i.test(field(item, 'libcal:registrations') || '')) return undefined;
+  const seats = Number(field(item, 'libcal:seats'));
+  const attending = Number(field(item, 'libcal:attending') || 0);
+  if (!Number.isFinite(seats) || seats <= 0 || !Number.isFinite(attending)) return undefined;
+  return Math.max(0, seats - attending);
 }
 
 /** True if the text looks like an RSS/Atom feed rather than an HTML page. */

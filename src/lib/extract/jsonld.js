@@ -50,10 +50,32 @@ function toRawEvent(node, ctx) {
     end: str(node.endDate),
     location: locationToText(node.location),
     url: str(node.url) || ctx.sourceUrl,
+    soldOut: soldOutFromOffers(node.offers),
     sourceName: ctx.sourceName,
     sourceUrl: ctx.sourceUrl,
     extractor: 'jsonld',
   };
+}
+
+// schema.org offers[].availability -> true (every offer sold out), false (some
+// offer still on sale), or undefined (no usable availability). Values may be
+// bare ("SoldOut", as on Eventbrite) or full URLs ("https://schema.org/SoldOut").
+// An event with several ticket tiers is only sold out when all of them are.
+const ON_SALE = new Set(['instock', 'limitedavailability', 'onlineonly', 'instoreonly', 'preorder', 'presale', 'backorder']);
+function soldOutFromOffers(offers) {
+  if (!offers) return undefined;
+  const list = (Array.isArray(offers) ? offers : [offers]).flatMap((o) =>
+    o && Array.isArray(o.offers) ? o.offers : [o], // AggregateOffer wraps offers
+  );
+  let soldOut = false;
+  for (const o of list) {
+    const raw = o && typeof o === 'object' ? str(o.availability) : undefined;
+    if (!raw) continue;
+    const v = raw.replace(/^https?:\/\/schema\.org\//i, '').toLowerCase();
+    if (ON_SALE.has(v)) return false;
+    if (v === 'soldout') soldOut = true;
+  }
+  return soldOut || undefined;
 }
 
 function locationToText(loc) {

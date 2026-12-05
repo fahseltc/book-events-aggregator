@@ -81,6 +81,10 @@ function toRawEvent(entry, source) {
     end: toLocalIso(ev.end_at, tz),
     location: locationText(ev.geo_address_info, ev.location_type),
     url: ev.url ? `https://luma.com/${ev.url}` : source.url,
+    // entry.ticket_info: is_sold_out always present; spots_remaining is null
+    // for events without a capacity.
+    soldOut: typeof entry.ticket_info?.is_sold_out === 'boolean' ? entry.ticket_info.is_sold_out : undefined,
+    seatsRemaining: Number.isFinite(entry.ticket_info?.spots_remaining) ? entry.ticket_info.spots_remaining : undefined,
     sourceName: source.name,
     sourceUrl: source.url,
     extractor: 'luma',

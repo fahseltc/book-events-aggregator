@@ -25,6 +25,11 @@ export function normalizeEvents(rawEvents, opts = {}) {
 
     if (!opts.includePast && !isUpcoming(start, now)) continue;
 
+    const seatsRemaining = Number.isFinite(raw.seatsRemaining) ? Math.max(0, Math.round(raw.seatsRemaining)) : null;
+    // An explicit flag wins; otherwise a count implies it (0 left = sold out).
+    const soldOut =
+      typeof raw.soldOut === 'boolean' ? raw.soldOut : seatsRemaining != null ? seatsRemaining === 0 : null;
+
     out.push({
       title,
       description: clean(raw.description) || null,
@@ -34,6 +39,10 @@ export function normalizeEvents(rawEvents, opts = {}) {
       url: clean(raw.url) || clean(raw.sourceUrl) || '',
       source: clean(raw.sourceName) || hostOf(raw.sourceUrl) || 'unknown',
       extractor: raw.extractor,
+      // true/false when the source reports ticket availability, else null.
+      soldOut,
+      // Open seats/spots/tickets when the source reports a count, else null.
+      seatsRemaining,
     });
   }
 
@@ -94,7 +103,8 @@ function dedupe(events) {
   for (const ev of events) {
     const key = `${ev.start.slice(0, 10)}|${normalizeTitle(ev.title)}`;
     const existing = byExact.get(key);
-    if (!existing || score(ev) > score(existing)) byExact.set(key, ev);
+    if (!existing) byExact.set(key, ev);
+    else byExact.set(key, keepRicher(existing, ev));
   }
   let kept = [...byExact.values()];
 
@@ -105,12 +115,20 @@ function dedupe(events) {
     const dupIndex = merged.findIndex((m) => isSameEvent(m, ev));
     if (dupIndex === -1) {
       merged.push(ev);
-    } else if (score(ev) > score(merged[dupIndex])) {
-      // Keep the richer of the two duplicates.
-      merged[dupIndex] = ev;
+    } else {
+      merged[dupIndex] = keepRicher(merged[dupIndex], ev);
     }
   }
   return merged;
+}
+
+// Keep the richer of two duplicates. If only the dropped one knows the ticket
+// status (e.g. the Eventbrite copy of a venue-listed event), carry it over.
+function keepRicher(existing, ev) {
+  const [winner, loser] = score(ev) > score(existing) ? [ev, existing] : [existing, ev];
+  if (winner.soldOut == null && loser.soldOut != null) winner.soldOut = loser.soldOut;
+  if (winner.seatsRemaining == null && loser.seatsRemaining != null) winner.seatsRemaining = loser.seatsRemaining;
+  return winner;
 }
 
 // Two normalized events are "the same" when their starts are within the time

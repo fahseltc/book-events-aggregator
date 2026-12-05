@@ -82,12 +82,16 @@ export async function extractFromAcuity(source, ctx = {}) {
       continue; // one class failing shouldn't drop the rest
     }
     // Response shape: { "YYYY-MM-DD": [ { time, slotsAvailable } ] }
-    const slots = [];
+    const slots = new Map(); // time -> slotsAvailable (open seats in the class)
     for (const day of Object.keys(json || {})) {
-      for (const s of json[day] || []) if (s && s.time) slots.push(s.time);
+      for (const s of json[day] || []) {
+        if (!s || !s.time) continue;
+        const n = Number(s.slotsAvailable);
+        if (!slots.has(s.time) || Number.isFinite(n)) slots.set(s.time, Number.isFinite(n) ? n : undefined);
+      }
     }
     // One event per distinct scheduled datetime.
-    for (const iso of [...new Set(slots)]) {
+    for (const [iso, seatsRemaining] of slots) {
       out.push({
         title: t.name,
         description: undefined,
@@ -95,6 +99,7 @@ export async function extractFromAcuity(source, ctx = {}) {
         end: undefined,
         location: source.locationName || undefined,
         url: `${BASE}/schedule/${slug}/?appointmentType=${t.id}`,
+        seatsRemaining,
         sourceName: source.name,
         sourceUrl: source.url,
         extractor: 'acuity',

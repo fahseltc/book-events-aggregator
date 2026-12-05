@@ -32,7 +32,7 @@ export async function extractFromBiblioCommons(source, ctx = {}) {
     for (const id of items) {
       const node = defs[id];
       if (!node || !node.definition) continue;
-      events.push(toRawEvent(id, node.definition, locations, publicBase, source));
+      events.push(toRawEvent(id, node, locations, publicBase, source));
     }
     const pages = data?.events?.pagination?.pages || 1;
     if (page >= pages || items.length === 0) break;
@@ -126,13 +126,47 @@ function rssItemToRawEvent(item, source) {
     end: toIso(rssTag(item, 'bc:end_date_local')),
     location: location || undefined,
     url: clean(rssTag(item, 'link')) || source.url,
+    ...rssRegistration(item),
     sourceName: source.name,
     sourceUrl: source.url,
     extractor: 'bibliocommons-rss',
   };
 }
 
-function toRawEvent(id, def, locations, publicBase, source) {
+// <bc:registration_info> holds is_required, is_full, and (when set) capacity and
+// number_registered. number_registered is omitted when nobody has signed up.
+// Events without required registration carry a room capacity, not a sign-up
+// limit, so they get no status.
+function rssRegistration(item) {
+  const info = (item.match(/<bc:registration_info>([\s\S]*?)<\/bc:registration_info>/) || [])[1];
+  if (!info || !/^true$/i.test(rssTag(info, 'bc:is_required') || '')) return {};
+  const full = /^true$/i.test(rssTag(info, 'bc:is_full') || '');
+  const cap = Number(rssTag(info, 'bc:capacity'));
+  const registered = Number(rssTag(info, 'bc:number_registered') || 0);
+  const out = { soldOut: full };
+  if (Number.isFinite(cap) && cap > 0 && Number.isFinite(registered)) {
+    out.seatsRemaining = full ? 0 : Math.max(0, cap - registered);
+  }
+  return out;
+}
+
+// JSON gateway: the event node carries isFull / numberRegistered; the sign-up
+// limit is definition.registrationInfo.cap (maxSeats is per-person, not total).
+// Events with no cap and not full have no registration limit -> no status.
+function jsonRegistration(node, def) {
+  const cap = Number(def.registrationInfo?.cap);
+  if (Number.isFinite(cap) && cap > 0) {
+    const registered = Number(node.numberRegistered || 0);
+    return {
+      soldOut: !!node.isFull,
+      seatsRemaining: node.isFull ? 0 : Math.max(0, cap - (Number.isFinite(registered) ? registered : 0)),
+    };
+  }
+  return node.isFull ? { soldOut: true } : {};
+}
+
+function toRawEvent(id, node, locations, publicBase, source) {
+  const def = node.definition;
   if (def.isCancelled) return { title: undefined, start: undefined, extractor: 'bibliocommons' };
   const locId = def.branchLocationId || def.nonBranchLocationId;
   const location = locId && locations[locId] ? clean(locations[locId].name) : undefined;
@@ -143,6 +177,7 @@ function toRawEvent(id, def, locations, publicBase, source) {
     end: toIso(def.end),
     location,
     url: `${publicBase}/${id}`,
+    ...jsonRegistration(node, def),
     sourceName: source.name,
     sourceUrl: source.url,
     extractor: 'bibliocommons',

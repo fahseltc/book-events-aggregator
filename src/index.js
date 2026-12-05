@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve, join } from 'node:path';
 
 import { loadSource, fetchHtml } from './lib/fetch.js';
+import { isLibNetFeed, addLibNetSeats } from './lib/libnet.js';
 import { discoverEventLinks } from './lib/links.js';
 import { extractEvents } from './lib/extract/index.js';
 import { extractFromBookManager } from './lib/extract/bookmanager.js';
@@ -376,6 +377,15 @@ async function crawlSource(source, args, now, line) {
   // RSS/feed sources are already complete per-event records — no detail stage.
   if (indexResult.via === 'rss') {
     line.links = 0;
+    // LibNet/Communico feeds carry no seat data; look it up from the calendar's
+    // JSON endpoint by event id. Optional enrichment: never fail the source.
+    if (isLibNetFeed(source.url)) {
+      try {
+        line.seatCounts = await addLibNetSeats(indexEvents, source, { now, timeoutMs: source.timeoutMs });
+      } catch (err) {
+        line.seatError = err.message;
+      }
+    }
     return indexEvents;
   }
 
@@ -485,9 +495,11 @@ function logSourceLine(line) {
   }
   const detail =
     line.detailEvents != null ? ` details:${line.detailEvents}` : ' (no detail stage)';
+  const seats =
+    line.seatError ? ` seats: failed (${line.seatError})` : line.seatCounts != null ? ` seats:${line.seatCounts}` : '';
   process.stdout.write(
     `  ✓ ${line.source}: index:${line.indexEvents}(${line.indexVia}) ` +
-    `links:${line.links}${detail} (HTTP ${line.status})\n`,
+    `links:${line.links}${detail} (HTTP ${line.status})${seats}\n`,
   );
 }
 

@@ -73,17 +73,54 @@ export async function extractFromEventbrite(source, ctx = {}) {
         if (id && seenIds.has(id)) continue;
         if (id) seenIds.add(id);
         if (r.is_cancelled) continue;
-        events.push(toRawEvent(r, source, ctx));
+        events.push({ id, raw: toRawEvent(r, source, ctx) });
       }
 
       const totalPages = block?.pagination?.page_count || 1;
       if (n >= totalPages || results.length === 0) break;
     }
-    return events;
   } finally {
     await browser.close();
   }
+
+  // Search results carry no ticket status, but sold-out events are listed.
+  // One batch call per 50 ids gets it (fail soft: status stays unknown).
+  const soldOutById = await fetchSoldOut(events.map((e) => e.id).filter(Boolean), timeoutMs);
+  for (const e of events) {
+    if (e.id && soldOutById.has(String(e.id))) e.raw.soldOut = soldOutById.get(String(e.id));
+  }
+  return events.map((e) => e.raw);
 }
+
+// Eventbrite's own frontend endpoint: event ids -> ticket_availability.is_sold_out.
+// Plain HTTP, no auth. Ids it doesn't return stay unknown.
+async function fetchSoldOut(ids, timeoutMs) {
+  const out = new Map();
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50);
+    const url =
+      `https://www.eventbrite.com/api/v3/destination/events/?event_ids=${chunk.join(',')}` +
+      `&expand=ticket_availability&page_size=50`;
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': EB_UA, Accept: 'application/json' },
+        signal: AbortSignal.timeout(Math.min(timeoutMs, 30000)),
+      });
+      if (!res.ok) continue;
+      const data = await res.json();
+      for (const ev of data.events || []) {
+        const flag = ev.ticket_availability?.is_sold_out;
+        if (ev.id && typeof flag === 'boolean') out.set(String(ev.id), flag);
+      }
+    } catch {
+      // keep going; these events just stay unknown
+    }
+  }
+  return out;
+}
+
+const EB_UA =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 
 // Organizer mode: render the org page, collect /e/<slug>-tickets-<id> links,
 // then fetch each detail page and parse its schema.org/Event JSON-LD.
