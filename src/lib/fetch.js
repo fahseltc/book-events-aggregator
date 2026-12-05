@@ -133,5 +133,12 @@ export async function* renderPages(urls, opts = {}) {
  */
 export async function loadSource(source) {
   const opts = { timeoutMs: source.timeoutMs };
-  return source.render ? renderHtml(source.url, opts) : fetchHtml(source.url, opts);
+  const res = await (source.render ? renderHtml(source.url, opts) : fetchHtml(source.url, opts));
+  // An error response (e.g. Cloudflare's 520 page, which prints a UTC timestamp
+  // the heuristic extractor mistakes for an event) is not a page of events.
+  // Throw so the caller falls back to the committed snapshot.
+  if (res.status >= 400) {
+    throw new Error(`HTTP ${res.status} from ${source.url}`);
+  }
+  return res;
 }
