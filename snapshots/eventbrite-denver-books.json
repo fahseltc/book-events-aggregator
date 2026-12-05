@@ -1,8 +1,8 @@
 {
   "source": "Eventbrite (Denver books)",
   "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 40,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 20,
   "events": [
     {
       "title": "Book Swap @ Prost Brewing (Highlands Ranch)",
@@ -13,40 +13,8 @@
       "url": "https://www.eventbrite.com/e/book-swap-prost-brewing-highlands-ranch-tickets-2003938737709",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Holiday Pottery Painting & Book Swap (Denver)",
-      "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
-      "start": "2026-12-09T18:00:00",
-      "end": "2026-12-09T21:00:00",
-      "location": "Glaze & Phase — 5174 South Broadway, Englewood, CO 80113",
-      "url": "https://www.eventbrite.com/e/holiday-pottery-painting-book-swap-denver-tickets-1997460886281",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Book Swap @ Someplace Else Brewery (Arvada)",
-      "description": "Arvada Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
-      "start": "2026-12-11T18:00:00",
-      "end": "2026-12-11T19:30:00",
-      "location": "SomePlace Else Brewery - Arvada — 6425 West 52nd Avenue #6, Arvada, CO 80002",
-      "url": "https://www.eventbrite.com/e/book-swap-someplace-else-brewery-arvada-tickets-2003943003468",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Terrarium OR Macrame Workshop & Book Swap (Denver)",
-      "description": "$10 TICKET REQUIRED to reserve your spot (you'll pay for the terrarium or macrame you choose to build on-site)",
-      "start": "2026-12-04T18:00:00",
-      "end": "2026-12-04T21:00:00",
-      "location": "Inks & Drinks — 8920 Westminster Boulevard, Westminster, CO 80031",
-      "url": "https://www.eventbrite.com/e/terrarium-or-macrame-workshop-book-swap-denver-tickets-2002077769503",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "Book Swap @ 4 Noses Brewing (Broomfield)",
@@ -57,7 +25,56 @@
       "url": "https://www.eventbrite.com/e/book-swap-4-noses-brewing-broomfield-tickets-2001000403071",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
+    },
+    {
+      "title": "Book Swap @ Someplace Else Brewery (Arvada)",
+      "description": "Arvada Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
+      "start": "2026-12-11T18:00:00",
+      "end": "2026-12-11T19:30:00",
+      "location": "SomePlace Else Brewery - Arvada — 6425 West 52nd Avenue #6, Arvada, CO 80002",
+      "url": "https://www.eventbrite.com/e/book-swap-someplace-else-brewery-arvada-tickets-2003943003468",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": true
+    },
+    {
+      "title": "Holiday Pottery Painting & Book Swap (Denver)",
+      "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
+      "start": "2026-12-09T18:00:00",
+      "end": "2026-12-09T21:00:00",
+      "location": "Glaze & Phase — 5174 South Broadway, Englewood, CO 80113",
+      "url": "https://www.eventbrite.com/e/holiday-pottery-painting-book-swap-denver-tickets-1997460886281",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": true
+    },
+    {
+      "title": "Terrarium OR Macrame Workshop & Book Swap (Denver)",
+      "description": "$10 TICKET REQUIRED to reserve your spot (you'll pay for the terrarium or macrame you choose to build on-site)",
+      "start": "2026-12-04T18:00:00",
+      "end": "2026-12-04T21:00:00",
+      "location": "Inks & Drinks — 8920 Westminster Boulevard, Westminster, CO 80031",
+      "url": "https://www.eventbrite.com/e/terrarium-or-macrame-workshop-book-swap-denver-tickets-2002077769503",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": true
+    },
+    {
+      "title": "The Reading Room + Holiday Book Exchange",
+      "description": "You'll read. We'll serve you drinks. Then we'll do a holiday book exchange. Bring one book to read and another book, wrapped, to give away.",
+      "start": "2026-12-21T19:00:00",
+      "end": "2026-12-21T21:30:00",
+      "location": "The Process — 1060 Bannock Street Suite 200, Denver, CO 80204",
+      "url": "https://www.eventbrite.com/e/the-reading-room-holiday-book-exchange-tickets-2005575369920",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "Book Swap @ Second Dawn Brewing (Aurora)",
@@ -68,7 +85,20 @@
       "url": "https://www.eventbrite.com/e/book-swap-second-dawn-brewing-aurora-tickets-2003942017519",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
+    },
+    {
+      "title": "Book Swap @ Odyssey Beerwerks (Arvada)",
+      "description": "Arvada Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
+      "start": "2027-01-06T18:30:00",
+      "end": "2027-01-06T20:00:00",
+      "location": "Odyssey Beerwerks Brewery & Taproom — 5535 West 56th Avenue #107, Arvada, CO 80002",
+      "url": "https://www.eventbrite.com/e/book-swap-odyssey-beerwerks-arvada-tickets-2005102443384",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "Book Rebinding Workshop w/ Bookish.and.Blissful",
@@ -79,29 +109,20 @@
       "url": "https://www.eventbrite.com/e/book-rebinding-workshop-w-bookishandblissful-tickets-2003470758972",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": true
     },
     {
-      "title": "Books In Denver",
-      "description": "One Day. Multiple Authors. Incredible Books. Join us in Denver, CO for another year of celebrating all things books.",
-      "start": "2027-07-24T11:00:00",
-      "end": "2027-07-24T16:00:00",
-      "location": "Embassy Suites by Hilton Denver Central Park — 4444 Havana Street, Denver, CO 80239",
-      "url": "https://www.eventbrite.com/e/books-in-denver-tickets-1995356641428",
+      "title": "Book Swap @ Danico Brewing (Aurora)",
+      "description": "Aurora Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
+      "start": "2027-01-12T18:00:00",
+      "end": "2027-01-12T20:00:00",
+      "location": "Danico Brewing Company — 18490 East 66th Avenue, Denver, CO 80249",
+      "url": "https://www.eventbrite.com/e/book-swap-danico-brewing-aurora-tickets-2005644511725",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Pitch-A-Book Night + Blind Date with a Book Swap",
-      "description": "Pitch a book you loved, hear ones you'd never pick up, and meet Denver readers who are just as passionate about books as you are.",
-      "start": "2026-12-13T17:00:00",
-      "end": "2026-12-13T20:00:00",
-      "location": "Vivid Minds Cafe — 1545 South Broadway, Denver, CO 80210",
-      "url": "https://www.eventbrite.com/e/pitch-a-book-night-blind-date-with-a-book-swap-tickets-2004740852857",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "A Court of Forgotten Melody Breakfast Release Book Pick Up Party",
@@ -112,29 +133,56 @@
       "url": "https://www.eventbrite.com/e/a-court-of-forgotten-melody-breakfast-release-book-pick-up-party-tickets-2004916592499",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
-      "title": "Romance Fantasy Book Club - Book Swap and PJ Party",
-      "description": "Spicy Librarian presents a romance fantasy book club. Each month will be a different book.",
-      "start": "2026-12-01T18:30:00",
-      "end": "2026-12-01T19:30:00",
-      "location": "Spicy Librarian — 3040 Blake Street #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/romance-fantasy-book-club-book-swap-and-pj-party-tickets-1991736688050",
+      "title": "ACOTAR Pre-Release Party: Book Swap & Paint Class",
+      "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
+      "start": "2027-01-07T18:00:00",
+      "end": "2027-01-07T21:00:00",
+      "location": "Painting with a Twist — 7134 West Alaska Drive, Lakewood, CO 80226",
+      "url": "https://www.eventbrite.com/e/acotar-pre-release-party-book-swap-paint-class-tickets-1994696841950",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
-      "title": "Grown-Up Book Fair @ Public Offering",
-      "description": "Join us and author Jamie Siebrase for a Grown-Up Book Fair and Holiday Shopping at Public Offering",
-      "start": "2026-12-03T18:00:00",
-      "end": "2026-12-03T20:00:00",
-      "location": "Public Offering Brewing Company — 1736 South Broadway, Denver, CO 80210",
-      "url": "https://www.eventbrite.com/e/grown-up-book-fair-public-offering-tickets-2001000917610",
+      "title": "Pitch-A-Book Night + Blind Date with a Book Swap",
+      "description": "Pitch a book you loved, hear ones you'd never pick up, and meet Denver readers who are just as passionate about books as you are.",
+      "start": "2026-12-13T17:00:00",
+      "end": "2026-12-13T20:00:00",
+      "location": "Vivid Minds Cafe — 1545 South Broadway, Denver, CO 80210",
+      "url": "https://www.eventbrite.com/e/pitch-a-book-night-blind-date-with-a-book-swap-tickets-2004740852857",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
+    },
+    {
+      "title": "Rebel Book Club Denver x FOLKLORE",
+      "description": "Join us for RBC's December event as we explore this month's theme, Folklore, via Nicholas Jubber's book, The Fairy Tellers.",
+      "start": "2026-12-15T18:30:00",
+      "end": "2026-12-15T20:30:00",
+      "location": "Fiction Beer Company — 7101 East Colfax Avenue, Denver, CO 80220",
+      "url": "https://www.eventbrite.co.uk/e/rebel-book-club-denver-x-folklore-tickets-2005556016032",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": false
+    },
+    {
+      "title": "Books In Denver",
+      "description": "One Day. Multiple Authors. Incredible Books. Join us in Denver, CO for another year of celebrating all things books.",
+      "start": "2027-07-24T11:00:00",
+      "end": "2027-07-24T16:00:00",
+      "location": "Embassy Suites by Hilton Denver Central Park — 4444 Havana Street, Denver, CO 80239",
+      "url": "https://www.eventbrite.com/e/books-in-denver-tickets-1995356641428",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "2nd Star's December Book Club",
@@ -145,7 +193,8 @@
       "url": "https://www.eventbrite.com/e/2nd-stars-december-book-club-tickets-2003742631149",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "Build a Cozy Book Nook",
@@ -156,18 +205,8 @@
       "url": "https://www.eventbrite.com/e/build-a-cozy-book-nook-tickets-2004864449538",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Book Signing Event",
-      "description": "Enjoy food, fellowship, and a reading from author Mariah Love at this casual, in-person book signing.",
-      "start": "2026-11-28T13:00:00",
-      "end": "2026-11-28T16:00:00",
-      "location": "Branches Natural Beauty, Southwest Plaza — 8501 West Bowles Avenue Level 1 • East Wing, Littleton, CO 80123",
-      "url": "https://www.eventbrite.com/e/book-signing-event-tickets-2005041764893",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "ACOTAR 7 Midnight Release Party with Denver Book Society",
@@ -178,7 +217,20 @@
       "url": "https://www.eventbrite.com/e/acotar-7-midnight-release-party-with-denver-book-society-tickets-2004965576010",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
+    },
+    {
+      "title": "LGBTQIA+ Book Club",
+      "description": "Join us to discuss Time to Shine by Rachel Reid!",
+      "start": "2026-12-16T18:00:00",
+      "end": "2026-12-16T19:30:00",
+      "location": "2807 S Broadway — 2807 South Broadway, Englewood, CO 80113",
+      "url": "https://www.eventbrite.com/e/lgbtqia-book-club-tickets-2005412746509",
+      "sourceName": "Eventbrite (Denver books)",
+      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
+      "extractor": "eventbrite",
+      "soldOut": false
     },
     {
       "title": "Philosophy Book Club: The Symposium",
@@ -189,260 +241,8 @@
       "url": "https://www.eventbrite.com/e/philosophy-book-club-the-symposium-tickets-2004531961056",
       "sourceName": "Eventbrite (Denver books)",
       "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Novel Strand ROMANCE Book Club",
-      "description": "Come hang out with us at Novel Strand for our monthly ROMANCE book club meet-up!",
-      "start": "2026-12-03T18:30:00",
-      "end": "2026-12-03T20:00:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/novel-strand-romance-book-club-tickets-1992019015499",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Guilty Pleasure Book Club - Book TBD",
-      "description": "In person book club dedicated to dark and spicy romance novels.",
-      "start": "2027-01-07T19:00:00",
-      "end": "2027-01-07T20:00:00",
-      "location": "Belmar Library - Jefferson County Public Library — 555 South Allison Parkway, Lakewood, CO 80226",
-      "url": "https://www.eventbrite.com/e/guilty-pleasure-book-club-book-tbd-tickets-2005204044275",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Curl Up & Read with Cats!",
-      "description": "Book swap + adoptable cats! Join us for a cozy night of cat cuddles & books with Teddy Cat & Denver Book Swap Society.",
-      "start": "2026-12-03T18:00:00",
-      "end": "2026-12-03T19:30:00",
-      "location": "Teddy Cat Cafe — 39 East Florida Avenue, Denver, CO 80210",
-      "url": "https://www.eventbrite.com/e/curl-up-read-with-cats-tickets-1993623914796",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Bro's, Books and Beers",
-      "description": "Calling all dudes! Launching with our 1st book: David Goggins’ \"Can’t Hurt Me.\" Mindset, beer & good company. Dec 9, 6:30pm",
-      "start": "2026-12-09T18:30:00",
-      "end": "2026-12-09T19:30:00",
-      "location": "JJ's Place — 2340 South Chambers Road, Aurora, CO 80014",
-      "url": "https://www.eventbrite.com/e/bros-books-and-beers-tickets-2003666523509",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Novel Strand Book Club Meet-Up",
-      "description": "Come hang out with us at Novel Strand for our monthly book club meet-up! Let's chit-chat about books while enjoying some beer, wine and more",
-      "start": "2026-12-15T18:30:00",
-      "end": "2026-12-15T20:30:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/novel-strand-book-club-meet-up-tickets-1982055582603",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Abolitionist Book Club: Part II",
-      "description": "We'll read \"White Women: Everything You Already Know About Your Own Racism,\" then discuss with author Regina Jackson. All are welcome!",
-      "start": "2026-12-09T18:00:00",
-      "end": "2026-12-09T19:30:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
-      "url": "https://www.eventbrite.com/e/abolitionist-book-club-part-ii-tickets-2003710807965",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Professionals Book Club for Therapists With Discussion and Community",
-      "description": "Join us for a cozy gathering where therapists can unwind, share insights, and dive into their favorite professional books together.",
-      "start": "2026-12-11T09:00:00",
-      "end": "2026-12-11T11:00:00",
-      "location": "2100 S Corona St — 2100 South Corona Street, Denver, CO 802104516",
-      "url": "https://www.eventbrite.com/e/professionals-book-club-for-therapists-with-discussion-and-community-tickets-1978631877208",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Novel Strand NON-FICTION Book Club",
-      "description": "Come hang out with us at Novel Strand for our monthly NON-FICTION book club meet-up!",
-      "start": "2026-12-01T18:30:00",
-      "end": "2026-12-01T20:00:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/novel-strand-non-fiction-book-club-tickets-1992019170964",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Novel Strand MYSTERY Book Club",
-      "description": "Come hang out with us at Novel Strand for our monthly MYSTERY book club meet-up!",
-      "start": "2026-12-07T18:30:00",
-      "end": "2026-12-07T20:00:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/novel-strand-mystery-book-club-tickets-1992019256219",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "White Elephant Holiday Book Swap",
-      "description": "Bring a gift-wrapped book to swap, for our holiday white elephant book exchange!",
-      "start": "2026-12-15T18:30:00",
-      "end": "2026-12-15T21:45:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/white-elephant-holiday-book-swap-tickets-2005231503406",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "MATTERbeta Book Club",
-      "description": "A vital book club to include our community in our bookstore's curation.",
-      "start": "2027-01-21T18:00:00",
-      "end": "2027-01-21T19:30:00",
-      "location": "The Shop at MATTER — 2114 Market Street, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/matterbeta-book-club-tickets-2005165506006",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Romance Discovery Book Club - Overdue by Stephanie Perkins",
-      "description": "Spicy Librarian presents a romance discovery book club. Each month will be a different book from a different romance sub-genre.",
-      "start": "2026-12-07T18:30:00",
-      "end": "2026-12-07T19:30:00",
-      "location": "Spicy Librarian — 3040 Blake Street #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/romance-discovery-book-club-overdue-by-stephanie-perkins-tickets-2003364163141",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Novel Strand SCI-FI Book Club",
-      "description": "Come hang out with us at Novel Strand for our monthly SCI-FI book club meet-up!",
-      "start": "2026-12-21T18:30:00",
-      "end": "2026-12-21T20:00:00",
-      "location": "Novel Strand Brewing Company — 305 1st ave, Denver, CO 80223",
-      "url": "https://www.eventbrite.com/e/novel-strand-sci-fi-book-club-tickets-1992018821920",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Guilty Pleasure Book Club Bookmark Exchange",
-      "description": "Relaxed, bookish version of a cookie exchange",
-      "start": "2026-12-21T19:00:00",
-      "end": "2026-12-21T20:00:00",
-      "location": "Belmar Library - Jefferson County Public Library — 555 South Allison Parkway, Lakewood, CO 80226",
-      "url": "https://www.eventbrite.com/e/guilty-pleasure-book-club-bookmark-exchange-tickets-2004960636235",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Sustainable Linda Vista Book Club Meeting",
-      "description": "Join us for the November Sustainable Linda Vista book club meeting. We'll be discussing Fuzz by Mary Roach.",
-      "start": "2026-11-30T18:30:00",
-      "end": "2026-11-30T19:30:00",
-      "location": "Lakewood Library - Jefferson County Public Library — 10200 West 20th Avenue, Lakewood, CO 80215",
-      "url": "https://www.eventbrite.com/e/sustainable-linda-vista-book-club-meeting-tickets-2004463307712",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Fiction Book Club: Never Whistle at Night",
-      "description": "Discussion of Never Whistle at Night: An Indigenous Dark Fiction Anthology. All are welcome!",
-      "start": "2026-12-15T18:00:00",
-      "end": "2026-12-15T19:30:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
-      "url": "https://www.eventbrite.com/e/fiction-book-club-never-whistle-at-night-tickets-2004963506821",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Dark Romance Book Club - Beautiful Venom by Rina Kent",
-      "description": "Join Spicy Librarian once a month to discuss dark romance books.",
-      "start": "2026-12-17T18:30:00",
-      "end": "2026-12-17T19:30:00",
-      "location": "Spicy Librarian — 3040 Blake Street #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/dark-romance-book-club-beautiful-venom-by-rina-kent-tickets-2002250147089",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Friday Night Writes - A Writing Lock-In",
-      "description": "A writing lock-in accompanied by cocktails, pizza, root beer floats, healthy snacks, unhealthy snacks, and whole bunch of fun.",
-      "start": "2026-12-11T17:00:00",
-      "end": "2026-12-11T23:50:00",
-      "location": "The Process — 1060 Bannock Street Suite 200, Denver, CO 80204",
-      "url": "https://www.eventbrite.com/e/friday-night-writes-a-writing-lock-in-tickets-2005041361687",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Queer Romance Book Club - Christmas Swap by Talia Samuels",
-      "description": "Spicy Librarian presents a queer romance book club. Each month will be a different book.",
-      "start": "2026-12-16T18:30:00",
-      "end": "2026-12-16T19:30:00",
-      "location": "Spicy Librarian — 3040 Blake Street #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/queer-romance-book-club-christmas-swap-by-talia-samuels-tickets-2003783172409",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Silent Book Club",
-      "description": "We're proud hosts of Silent Book Club! Join us at The Shop at MATTER to read in quiet camaraderie.",
-      "start": "2027-01-09T13:00:00",
-      "end": "2027-01-09T14:30:00",
-      "location": "The Shop at MATTER — 2114 Market Street, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/silent-book-club-tickets-2005165708612",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Book Signing at OE Lakewood with Crystal Robertson",
-      "description": "Join author Crystal Robertson for a book signing celebrating The Theory of “I Am” and “I Am Not.”",
-      "start": "2026-12-03T16:00:00",
-      "end": "2026-12-03T18:00:00",
-      "location": "Office Evolution - Lakewood — 355 South Teller Street #Suite 200, Lakewood, CO 80226",
-      "url": "https://www.eventbrite.com/e/book-signing-at-oe-lakewood-with-crystal-robertson-tickets-2005304387404",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Writers Blok",
-      "description": "Set a goal with a glass of wine. Then, 135 minutes of uninterrupted writing time, followed by a small-group debrief with a treat.",
-      "start": "2026-12-08T19:00:00",
-      "end": "2026-12-08T22:00:00",
-      "location": "The Process — 1060 Bannock Street Suite 200, Denver, CO 80204",
-      "url": "https://www.eventbrite.com/e/writers-blok-tickets-2004966836781",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Book Swap @ Launch Pad Brewery (Aurora)",
-      "description": "Aurora Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
-      "start": "2026-11-28T17:00:00",
-      "end": "2026-11-28T19:00:00",
-      "location": "Launch Pad Brewery — 884 South Buckley Road, Aurora, CO 80017",
-      "url": "https://www.eventbrite.com/e/book-swap-launch-pad-brewery-aurora-tickets-2002080707290",
-      "sourceName": "Eventbrite (Denver books)",
-      "sourceUrl": "https://www.eventbrite.com/d/co--denver/books/",
-      "extractor": "eventbrite"
+      "extractor": "eventbrite",
+      "soldOut": false
     }
   ]
 }

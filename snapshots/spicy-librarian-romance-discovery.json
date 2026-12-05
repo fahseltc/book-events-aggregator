@@ -1,16 +1,17 @@
 {
   "source": "Spicy Librarian / Romance Discovery",
   "sourceUrl": "https://www.eventbrite.com/o/108589566061",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 6,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 12,
   "events": [
     {
-      "title": "Romance Fantasy Book Club - Book Swap and PJ Party",
-      "description": "Spicy Librarian presents a romance fantasy book club. Each month will be a different book.",
-      "start": "2026-12-01T18:30:00-07:00",
-      "end": "2026-12-01T19:30:00-07:00",
+      "title": "Storylines by Sav Pop Up",
+      "description": "Storylines by Sav will be in store Dec. 5th.",
+      "start": "2026-12-05T10:00:00-07:00",
+      "end": "2026-12-05T14:00:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/romance-fantasy-book-club-book-swap-and-pj-party-tickets-1991736688050",
+      "url": "https://www.eventbrite.com/e/storylines-by-sav-pop-up-tickets-2005653954970",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"
@@ -22,6 +23,19 @@
       "end": "2026-12-07T19:30:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/romance-discovery-book-club-overdue-by-stephanie-perkins-tickets-2003364163141",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Self Care Late Night Shopping",
+      "description": "Come take care of your self while you shop for everyone on your holiday list this season!",
+      "start": "2026-12-10T17:00:00-07:00",
+      "end": "2026-12-10T19:00:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/self-care-late-night-shopping-tickets-2005654153564",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"
@@ -33,6 +47,19 @@
       "end": "2026-12-16T19:30:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/queer-romance-book-club-christmas-swap-by-talia-samuels-tickets-2003783172409",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Self Care Late Night Shopping",
+      "description": "Come take care of your self while you shop for everyone on your holiday list this season!",
+      "start": "2026-12-17T16:00:00-07:00",
+      "end": "2026-12-17T19:00:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/self-care-late-night-shopping-tickets-2005654275930",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"
@@ -44,6 +71,43 @@
       "end": "2026-12-17T19:30:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/dark-romance-book-club-beautiful-venom-by-rina-kent-tickets-2002250147089",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "The Librarian's Daughter Pop Up",
+      "description": "The Librarian's Daughter will be selling in store on Dec. 19th",
+      "start": "2026-12-19T10:00:00-07:00",
+      "end": "2026-12-19T14:00:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/the-librarians-daughter-pop-up-tickets-2005654027186",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Romance Fantasy Book Club - One Dark Window by Rachel Gillig",
+      "description": "Spicy Librarian presents a romance fantasy book club. Each month will be a different book.",
+      "start": "2027-01-05T18:30:00-07:00",
+      "end": "2027-01-05T19:30:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/romance-fantasy-book-club-one-dark-window-by-rachel-gillig-tickets-2005602790937",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Romance Discovery Book Club - Under Loch & Key by Lana Ferguson",
+      "description": "Spicy Librarian presents a romance discovery book club. Each month will be a different book from a different romance sub-genre.",
+      "start": "2027-01-11T18:30:00-07:00",
+      "end": "2027-01-11T19:30:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/romance-discovery-book-club-under-loch-key-by-lana-ferguson-tickets-2005602830054",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"
@@ -55,6 +119,7 @@
       "end": "2027-01-12T00:30:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/a-court-of-forgotten-melody-midnight-release-party-tickets-2004504421685",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"
@@ -66,6 +131,19 @@
       "end": "2027-01-28T19:30:00-07:00",
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/dark-romance-book-club-feathers-so-vicious-by-liv-zander-tickets-2005111049124",
+      "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Romance Fantasy Book Club - The Wolf King by Lauren Palphreyman",
+      "description": "Spicy Librarian presents a romance fantasy book club. Each month will be a different book.",
+      "start": "2027-02-02T18:30:00-07:00",
+      "end": "2027-02-02T19:30:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/romance-fantasy-book-club-the-wolf-king-by-lauren-palphreyman-tickets-2005602809994",
+      "soldOut": false,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"

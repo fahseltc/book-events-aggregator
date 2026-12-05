@@ -1,49 +1,16 @@
 {
   "source": "Little Blue Pigeon Books",
   "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 9,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 4,
   "events": [
     {
-      "title": "A New Chapter with Laufey’s Book Club",
-      "description": "Celebrate Little Blue Pigeon Books as Laufey’s Book Club November Bookstore of the Month with a special collaboration, an exclusive custom-designed tote, and a little literary magic!",
-      "start": "2026-11-02T10:00:00",
-      "end": "2026-11-30T18:00:00",
+      "title": "The Little Blue Pigeon Holiday Post Office",
+      "description": "Surprise someone you love with a little holiday cheer!",
+      "start": "2026-12-01T10:00:00",
+      "end": "2026-12-15T18:00:00",
       "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/a-new-chapter-with-laufeys-book-club",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
-      "title": "The Little Blue Book Haul: Black Friday",
-      "description": "Big stories. Little bookstore. Really good deals! This Black Friday, we're making it a little easier to fill your shelves, check off your holiday gift list, and support your favorite independent bookstore.",
-      "start": "2026-11-27T10:00:00",
-      "end": "2026-11-27T18:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/the-little-blue-book-haul-black-friday",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
-      "title": "Small Business Saturday x The Little Blue Literary Passport",
-      "description": "One little blue pigeon. Five bookshops. A city full of stories! This Small Business Saturday, we're inviting you on a literary adventure through some of Denver's most wonderful independent bookstores.",
-      "start": "2026-11-28T10:00:00",
-      "end": "2026-11-28T18:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/small-business-saturday-x-the-little-blue-literary-passport",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
-      "title": "Author Pop-Up & Book Signing with K.K. Salathe",
-      "description": "Join us on Small Business Saturday as we welcome local indie romantasy author K.K. Salathe for a special pop-up celebrating her debut novel, Countdown to the Chosen Wolf. Every wolf has a mate, and Calla knows exactly when she'll meet hers.",
-      "start": "2026-11-28T11:00:00",
-      "end": "2026-11-28T13:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/author-pop-up-book-signing-with-k-k-salathe",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/the-little-blue-pigeon-holiday-post-office",
       "sourceName": "Little Blue Pigeon Books",
       "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
       "extractor": "wix"
@@ -60,45 +27,23 @@
       "extractor": "wix"
     },
     {
-      "title": "The Little Blue Pigeon Christmas Post Office",
-      "description": "Surprise someone you love with a little holiday cheer!",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-15T18:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/the-little-blue-pigeon-christmas-post-office",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
-      "title": "Second Chapter Book Club",
-      "description": "Join us for second chapter book club - where connections come first, books come second, and friendship is a given. Join Little Blue Pigeon and Beach House for a monthly gathering where the story starts before you ever open a page. New friends. Great reads. What are you waiting for?",
-      "start": "2026-12-02T18:30:00",
-      "end": "2026-12-02T20:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/second-chapter-book-club",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
-      "title": "A Merry Little Book Exchange",
-      "description": "Celebrate the season with Little Blue Pigeon Books and Emily Buchtel! Enjoy cocoa, festive book ornaments, a surprise book exchange, and a magical stroll through Denver’s Christkindlmarket.",
-      "start": "2026-12-03T18:00:00",
-      "end": "2026-12-03T20:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/a-merry-little-book-exchange",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
-    {
       "title": "Hot Cocoa & Holiday Chapters",
       "description": "For the final weekend before Christmas, we're planning a cozy last-minute holiday shopping experience!",
       "start": "2026-12-19T10:00:00",
       "end": "2026-12-20T16:00:00",
       "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
       "url": "https://www.littlebluepigeonbooks.com/event-details/hot-cocoa-holiday-chapters",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "All Aboard the Polar Express: A Magical Holiday Storytime",
+      "description": "Join Little Blue Pigeon Books and Magnolia Hotel Denver for an enchanting holiday afternoon filled with The Polar Express storytime, festive crafts, hot cocoa and a little Christmas magic for the whole family.",
+      "start": "2026-12-19T11:00:00",
+      "end": "2026-12-19T12:30:00",
+      "location": "Magnolia Hotel Denver, a Tribute Portfol — 818 17th St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/all-aboard-the-polar-express-a-magical-holiday-storytime",
       "sourceName": "Little Blue Pigeon Books",
       "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
       "extractor": "wix"

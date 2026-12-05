@@ -1,1178 +1,9 @@
 {
   "source": "Denver Public Library",
   "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
+  "capturedAt": "2026-12-05T03:16:28.760Z",
   "count": 300,
   "events": [
-    {
-      "title": "Family Storytime at Washington Park Rec Center",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups at the Washington Park Recreation Center.",
-      "start": "2026-11-25T10:00:00",
-      "location": "Offsite: See Event Location Map",
-      "url": "https://denverlibrary.libcal.com/event/16637747",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-11-25T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15739042",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-11-25T10:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15624124",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
-      "start": "2026-11-25T10:30:00",
-      "location": "Montbello Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16741748",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 and their grown ups. Play and social time immediately following storytime.",
-      "start": "2026-11-25T10:30:00",
-      "location": "Woodbury Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15601690",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes, and fun for children from 0-5 years old and their grownups.",
-      "start": "2026-11-25T10:30:00",
-      "url": "https://denverlibrary.libcal.com/event/16166755",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-11-25T10:30:00",
-      "location": "Decker Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15575157",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-11-25T10:30:00",
-      "location": "Ross-Cherry Creek Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15670737",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Little Kids Create",
-      "description": "Young children and their caregivers will immerse themselves in creative experiences. Programs include process art, creative play, and other sensory experiences. Activities change weekly. This learning lab is for children ages 3-5 Please be on time and dress for mess (just in case!) Limit 20 children. No registration required.",
-      "start": "2026-11-25T10:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15956359",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Stay & Play",
-      "description": "Free play & socialization time for children and families after storytime.",
-      "start": "2026-11-25T11:00:00",
-      "url": "https://denverlibrary.libcal.com/event/16294757",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Circle Singing for People 50+",
-      "description": "Explore the joy of singing in harmony every 4th Wednesday at Smiley Branch Library! Instructor Roy Willey will lead participants in singing beautiful and simple songs from around the world, and we'll even invent some new songs together! Roy is an encouraging, inviting teacher and song leader who will keep you having fun while creating music with your voice and body. This program is designed to be accessible for people with memory loss. All experience levels are welcome and no registration is required. Contact wthomas@denverlibrary.org or 720-865-0260 with questions. Instructor Bio: Roy Willey is the founder and Creative Director of Voice Circle Colorado, a community based on the premise that singing is everyone's birthright. As a musician, teacher and song leader, Roy's goal is to guide singers of all levels past self-judgment and fear to help them connect with their inner music. He's studied extensively with Bobby McFerrin, Rhiannon, Judi Vinar, as well as Meredith Monk, Siobhan Robinsong, and many others.",
-      "start": "2026-11-25T13:30:00",
-      "location": "Smiley Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15726779",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game ON!",
-      "description": "Come for the games and stay for the community. We provide a safe and fun after-school environment for teens to play computer, video, VR (where available) or tabletop games. Team up with friends or fly solo. All are welcome to try out the Nintendo Switch, PS5, Xbox Series X, or Oculus VR, or challenge friends to ping-pong, billiards, foosball, or a board game.",
-      "start": "2026-11-25T14:00:00",
-      "location": "Hadley Teen Space",
-      "url": "https://denverlibrary.libcal.com/event/15909489",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cancelled - Move to the Music",
-      "description": "We're taking a break this week due to an early building closure to help us enjoy Thanksgiving. Join us for next week for a high-energy, imagination-filled experience that encourages kids to express themselves while building coordination, listening skills, and having fun! Geared toward ages 3-8, but siblings, friends, and caregivers of all ages are welcome to join the fun.",
-      "start": "2026-11-25T15:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15824662",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game Together",
-      "description": "Let the games begin! Explore games of all kinds with friends, families, and neighbors. Come play board games, video games, cards, and classics. Enjoy trying something new, meeting someone new, and connecting with library folks through the fun of games.",
-      "start": "2026-11-25T15:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15954585",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-18 months old and their grownups.",
-      "start": "2026-11-27T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17074221",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "CANCELLED - Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-11-27T10:15:00",
-      "location": "Park Hill Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15688059",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grownups. Play and social time immediately follow the program.",
-      "start": "2026-11-27T10:30:00",
-      "location": "Bear Valley Large Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16053318",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups. Play and social time immediately following storytime.",
-      "start": "2026-11-27T10:30:00",
-      "location": "Woodbury Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15601788",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Learning Lab: Road Trip",
-      "description": "Explore early learning activities beyond traditional storytimes! Join us for Learning Lab at the Rodolfo \"Corky\" Gonzalez branch every Friday. This week: Play with cars in a maze of tape streets! All activities are suitable for children from birth through preschool with their caregivers.",
-      "start": "2026-11-27T10:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15646308",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-11-27T10:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15507682",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
-      "start": "2026-11-27T11:00:00",
-      "location": "Ford-Warren Community Room #1",
-      "url": "https://denverlibrary.libcal.com/event/17625780",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Stay and Play",
-      "description": "Families have the opportunity to play and visit with their little ones.",
-      "start": "2026-11-27T11:30:00",
-      "location": "Ford-Warren Community Room #1",
-      "url": "https://denverlibrary.libcal.com/event/17625806",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Create to Learn: Dance Party",
-      "description": "Children and their grownups dance for 30 minutes to explore the importance and fun of movement.",
-      "start": "2026-11-27T14:30:00",
-      "location": "Montbello Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16944159",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups. Doors open at 10:15 a.m. Space is limited.",
-      "start": "2026-11-28T10:30:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15751163",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups.",
-      "start": "2026-11-28T11:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/16943104",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Pauline Robinson Book Club",
-      "description": "Join us every 4th Saturday of the month for book club. All are welcome. We will add the book we are reading about 3 weeks before the meeting. Call the library at 720-865-0290 book title isn't listed.",
-      "start": "2026-11-28T12:00:00",
-      "location": "Pauline Robinson: Warren D. Alexander Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15843335",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Game",
-      "description": "Relax and play games with friends at your own pace in a fun, kid-friendly space.",
-      "start": "2026-11-28T14:00:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17700757",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Author Event: Jacqueline St. Joan",
-      "description": "Inducted into the Colorado Women’s Hall of Fame in 2024 for her advocacy in fighting for those that are too often forgotten or silenced, Jacqueline St. Joan has experienced a life so far that has included courtrooms, feminist organizing, motherhood, and an interracial marriage that reshaped family ties. Her memoir, Your Verdict: A Judge's Reckoning With Law and Loss , gives us a rare view into the protest cases, the public controversies and the daily heartbreak of domestic violence in 1990s Denver as well as her personal explorations of identity, justice, and belonging. Books available for sale and signing.",
-      "start": "2026-11-28T14:30:00",
-      "location": "Park Hill Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17377174",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Denver Zine Library Zine Club",
-      "description": "The Denver Zine club meets monthly at the Bob Ragland Branch on the last Saturday of every month from 3-4:30 PM. Each session, we collaborate on a community zine and chat about all things creative and zine-related. Whether you’re a seasoned zinester or just getting started, stop by—we’d love to see you there!",
-      "start": "2026-11-28T15:00:00",
-      "location": "Bob Ragland Community Room B",
-      "url": "https://denverlibrary.libcal.com/event/16501914",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Sand Creek Massacre Commemoration Gathering Space",
-      "description": "Gather with us in the Park View event space at Central Library, ahead of the Sand Creek Massacre Memorial site dedication and commemoration on the west steps of the Capitol. The ceremony will begin around 10 AM. Enjoy warm drinks and light refreshments while learning more about the history behind the memorial and the ongoing work in our community. Indigenous Peoples' Heritage Month",
-      "start": "2026-11-29T09:00:00",
-      "location": "Park View",
-      "url": "https://denverlibrary.libcal.com/event/17674985",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teens Learn and Explore: Joyous Paws Therapy Dog",
-      "description": "Are life's stressors feeling overwhelming? Join us on Sunday, November 29, from 2-3 PM at the Teen Library to take a break and chill with Koda, the therapy dog. **All participants must sign a waiver in advance of petting Koda. Minors must have a trusted adult sign on their behalf. Click on the files below to bring along with you on the day of your visit, or sign them in person on the day of Koda's visit!",
-      "start": "2026-11-29T14:00:00",
-      "location": "Central Teen Library",
-      "url": "https://denverlibrary.libcal.com/event/17776883",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
-      "start": "2026-11-29T15:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15861456",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-11-29T16:00:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15903962",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups. Doors open at 10 a.m. Space is limited.",
-      "start": "2026-11-30T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15555899",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-11-30T10:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15851397",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Learning Lab",
-      "description": "Explore early learning activities beyond traditional storytimes! Elements presented in Spanish, English, and Arabic. All activities are suitable for children from birth through preschool with their caregivers.",
-      "start": "2026-11-30T10:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15744232",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Little University",
-      "description": "Explore early learning activities beyond traditional storytimes! Weekly experiential programming focusing on art, STEM, movement, fun and more. All activities are suitable for children from birth through preschool with their caregivers.",
-      "start": "2026-11-30T10:30:00",
-      "location": "Bear Valley Large Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16117682",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Little University",
-      "description": "Explore early learning activities beyond traditional storytimes! All activities are suitable for children from birth through preschool with their caregivers.",
-      "start": "2026-11-30T10:30:00",
-      "location": "Hadley Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15893162",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Play and Explore/ Juega y explora",
-      "description": "Unstructured play and social time for babies, toddlers, and their caregivers. Make new friends, and learn through play! Juego no estructurado y tiempo social para bebés, niños pequeños y sus cuidadores. ¡Haz nuevos amigos y aprende jugando!",
-      "start": "2026-11-30T10:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15906144",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Stay & Play",
-      "description": "Free play & socialization time for children and families after Little University.",
-      "start": "2026-11-30T11:00:00",
-      "location": "Hadley Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16445695",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Resume Help & Job Application Support Desk | مساعدة السيرة الذاتية ودعم التقديم على الوظائف",
-      "description": "Resume Help & Job Application Support Desk | مساعدة السيرة الذاتية ودعم التقديم على الوظائف Monday, April 27, 2026 Monday, June 22, 2026 Monday, July 27, 2026 Monday, August 31, 2026 Monday, September 28, 2026 Monday, October 26, 2026 Monday, November 30, 2026",
-      "start": "2026-11-30T12:30:00",
-      "url": "https://denverlibrary.libcal.com/event/16740301",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "All Seasons Intergenerational Choir Fall Session*",
-      "description": "Explore the joy of singing with others in the All Seasons Choir, an intergenerational community choir designed to bring people of many generations together in a fun and welcoming environment. All experience and skill levels are welcome, and no audition is required! Although participants can expect to pick up some new skills, the emphasis of this choir is on connecting and having fun as we sing rather than learning the nuts and bolts of music theory. We will rehearse a collection of songs on Monday evenings in August through November and culminate with an end-of-season performance. Exact dates are: 8/24, 8/31, (9/7 Labor Day, no rehearsal), 9/14, 9/21, 9/28, 10/5, (10/12 no rehearsal), 10/19, 10/26, 11/2, 11/9, 11/16, 11/23, 11/30. Show TBD (Week of 12/7) Rehearsals will take place at Eisenhower Chapel , 293 Roslyn St, Denver, CO 80230 from 6:30-8pm REGISTRATION IS REQUIRED FOR THIS PROGRAM . Click here to view the application (Application will open July 1st) Email scrain@denverlibrary.org with questions. About the instructor, Tyler Wigginton is a Denver-based composer, arranger, and performer with a degree in Music Composition from Metropolitan State University of Denver, where he earned multiple honors including the ISAM 2nd Place Composition Award and the Max DiJulio Prize. He is a certified Musicality Judge with the Barbershop Harmony Society and a three-time Rocky Mountain District quartet champion, currently singing bass in the international top-ten quartet Sunday Night Social. Tyler also serves as music director of the internationally ranked Sound of the Rockies, leading the chorus to a 5th-place international finish and a medal in 2025. An in-demand coach and educator, he teaches nationally while balancing life with tabletop RPGs, rock climbing, reading, and time with his family.",
-      "start": "2026-11-30T18:30:00",
-      "location": "Offsite: See Event Location Map",
-      "url": "https://denverlibrary.libcal.com/event/17065290",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Preschool Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 3-5 and their grown ups. Doors will open at 10 a.m. Space is limited.",
-      "start": "2026-12-01T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15717587",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Ross-Cherry Creek Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15669491",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Decker Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15574979",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15903393",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Smiley Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15726341",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
-      "start": "2026-12-01T10:30:00",
-      "location": "Ross-Phyllis Bigpond Main Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17021815",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Hadley Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15892104",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Pauline Robinson: Warren D. Alexander Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15659574",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes, and fun for kids ages 0-5 years and their grown ups.",
-      "start": "2026-12-01T10:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15947417",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Preschool Craft",
-      "description": "Following Preschool Storytime on the first Tuesday of each month, a preschool craft ideal for ages 3 – 5. Young artists will make a simple craft or experiment with a variety of materials in open-ended art experiences. While supplies last. No registration required.",
-      "start": "2026-12-01T10:45:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16203828",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Sensory Time",
-      "description": "Join us after Baby Storytime each week for 30 minutes of play and socializing. This learning lab focuses on sensory exploration and motor skills. Ages 0-18 months",
-      "start": "2026-12-01T11:00:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15905194",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cuentacuentos para la familia",
-      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores.",
-      "start": "2026-12-01T11:00:00",
-      "location": "Valdez-Perry Community Room",
-      "url": "https://denverlibrary.libcal.com/event/14957411",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Stay & Play",
-      "description": "Free play & socialization time for children and families after storytime",
-      "start": "2026-12-01T11:00:00",
-      "url": "https://denverlibrary.libcal.com/event/16293245",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Stay & Play",
-      "description": "Free play & socialization time for children and families after storytime.",
-      "start": "2026-12-01T11:00:00",
-      "location": "Hadley Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15892827",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cuentacuentos para la familia / Quédense a jugar",
-      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores. Este programa se ofrece en español. Se invita a las familias a quedarse después del tiempo del cuento y jugar. Todas las familias son bienvenidas.",
-      "start": "2026-12-01T11:30:00",
-      "location": "Westwood Open Program Area",
-      "url": "https://denverlibrary.libcal.com/event/17274633",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Memory Cafe: Create with Purple Art",
-      "description": "Theme: Create with Purple Art Description: During this program, participants will maneuver small squares and rectangles of colorful recycled paintings to create beautiful paper mosaics. About Presenters: Purple Art provides innovative, expressive art programming for older adults at all levels of care at libraries, day programs and residential communities along the Front Range. We believe that creative activity is crucial to growing and healing and that everyone can access their creative selves and have fun in the process. Abby Sivy and Cindy Parker have owned and run Purple Art and Bohemia, a community studio in North Boulder, for almost 10 years. Our beliefs and teaching methods inspire introspection and expression and allow participants to articulate the richness of life experiences, spark imagination and conversation, release inhibitions and forge human connection. Abby attended Parsons School of Design and has been teaching art for decades to people of all ages. Cindy has worked with older adults since 2010 and teaches art to adults of all ages while maintaining a busy studio practice of her own. This program is designed specifically for individuals with memory loss or dementia and their care partner or family members. Attendance by groups is not part of our program model. If you are a service provider and would like to bring 3 or more people, please email olderadults@denverlibrary.org at least 2 business days before the program and we will let you know if we are able accommodate your group.",
-      "start": "2026-12-01T13:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/14959422",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tour Central Library",
-      "description": "Join us any Tuesday for a guided tour of the Central Library. Learn about its architecture and visit public places you may not find on your own. Have you ever wondered about the white \"ribbon\" on the grand staircase or the giant wooden sculpture on level 5? What about the fossils hidden in plain sight? Join the tour and find out all about it! Duration: Tour is approximately an hour and a half and includes constant walking, standing, and using the elevators or stairs. Group Size: Space is limited. Please plan to arrive early, tours start promptly at the given time and late arrivals cannot be accommodated. Where to Meet : Meet in the center of the main hall on level 1, by the couch circle (see photo). Parking: Please note that there is no free parking near Central. The Cultural Center Complex Garage provides hourly parking for a fee. If you require any mobility accommodations or would like to schedule a group tour for 5+ people, please request a tour using this form .",
-      "start": "2026-12-01T13:30:00",
-      "url": "https://denverlibrary.libcal.com/event/16074765",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tween Hangout: Takeover",
-      "description": "Claim the teen area for a special hangout! Meet other tweens and make new friends in a fun, welcoming space.",
-      "start": "2026-12-01T14:00:00",
-      "location": "Hadley Teen Space",
-      "url": "https://denverlibrary.libcal.com/event/15893360",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
-      "start": "2026-12-01T15:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15801134",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Afterschool Kids Connection",
-      "description": "Dive into art projects, games, and activities. It's the perfect place to play, create, and make new friends.",
-      "start": "2026-12-01T15:30:00",
-      "location": "Athmar Park Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17147621",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teens Write",
-      "description": "Love to write? Join us every month in the Teen Library to meet other writers, create, and share your stories. Drop in any time or attend each week! Ideal for ages 13-18.",
-      "start": "2026-12-01T15:30:00",
-      "location": "Central Teen Library",
-      "url": "https://denverlibrary.libcal.com/event/16845802",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-01T15:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16920453",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-01T16:00:00",
-      "url": "https://denverlibrary.libcal.com/event/15822744",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game Together",
-      "description": "Let the games begin! Explore games of all kinds with friends, families, and neighbors. Come play board games, video games, cards, and classics. Enjoy trying something new, meeting someone new, and connecting with library folks through the fun of games. Intended for kids aged 7-12 and their parents or caretakers.",
-      "start": "2026-12-01T16:00:00",
-      "url": "https://denverlibrary.libcal.com/event/16255344",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Club de Lectura de Cuentos Cortos",
-      "description": "¡En este club de lectura vamos a leer y discutir un cuento corto en español! No necesita preparar nada, solamente venga listo para leer mientras disfruta de un cafecito. Conversaremos acerca del cuento, ¡y de otros temas! *Le podemos enviar el cuento antes de la reunión, envíenos un correo electrónico a jcasiano@denverlibrary.org O joaromero@denverlibrary.org",
-      "start": "2026-12-01T16:00:00",
-      "location": "Rodolfo \"Corky\" Gonzales Eugene R. Lucero Conference Room",
-      "url": "https://denverlibrary.libcal.com/event/16200153",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Computer Basics: Getting Started",
-      "description": "A learner with no prior knowledge of computer use learns how to use the mouse to navigate around a Windows PC. This will be cancelled if no attendees arrive within the first 15 minutes.",
-      "start": "2026-12-01T16:00:00",
-      "location": "Large Computer Classroom",
-      "url": "https://denverlibrary.libcal.com/event/17593507",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create: Holiday Ornaments",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-01T16:30:00",
-      "location": "Valdez-Perry Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15739555",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Little Kids Create",
-      "description": "Young children and their caregivers will immerse themselves in creative experiences. Programs include process art, creative play, and other sensory experiences. Activities change weekly. Please be on time and dress for mess (just in case!)",
-      "start": "2026-12-01T16:30:00",
-      "location": "Pauline Robinson: Warren D. Alexander Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17381596",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Advisory Board",
-      "description": "Teen Advisory Board (TAB) is a group of teens who meet to give librarians guidance about better serving teens and creating library program ideas for our community. Each meeting is different depending on the goals of the TAB. There are usually snacks! Ideal for ages 13-18 If you are interested in joining, please fill out this form .",
-      "start": "2026-12-01T16:30:00",
-      "url": "https://denverlibrary.libcal.com/event/15691839",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Growing Through Grief",
-      "description": "Gather with others who have suffered a death loss for an open, supportive discussion about grief. A facilitator from the HeartLight Center will lead us in connecting with others and in learning about the grief process. Although this group can be a helpful if you are newly bereaved, it is open to anyone at any point on the grief journey, no matter how long ago or how recently the loss occurred. Registration is encouraged, visit the Heartlight Center .",
-      "start": "2026-12-01T17:30:00",
-      "location": "Woodbury Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15762349",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime at Washington Park Rec Center",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups at the Washington Park Recreation Center.",
-      "start": "2026-12-02T10:00:00",
-      "location": "Offsite: See Event Location Map",
-      "url": "https://denverlibrary.libcal.com/event/16637748",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-12-02T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15739043",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15624125",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for kids ages 0-5 and their grown ups. Play and social time immediately following storytime.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Woodbury Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15601691",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes, and fun for children from 0-5 years old and their grownups.",
-      "start": "2026-12-02T10:30:00",
-      "url": "https://denverlibrary.libcal.com/event/16166756",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Learning Lab: Balance Fun",
-      "description": "Explore early learning activities beyond traditional storytimes! Weekly experiential programming focusing on art, STEM, movement, fun and more. This week: Early learners will build essential motor skills in a supportive environment by navigating a balance course. Children will gain focus and confidence while working through this engaging physical activity. All activities are suitable for children from birth through preschool with their caregivers.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Montbello Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16788079",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Spanish/English Bilingual Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. . Cuentos, canciones y rimas en español e inglés para niños de 0 a 5 años y adultos. Habrá tiempo para jugar y convivir después del cuentacuentos.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Bear Valley Large Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16140077",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Decker Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15575158",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Ross-Cherry Creek Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15670738",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Little Kids Create",
-      "description": "Young children and their caregivers will immerse themselves in creative experiences. Programs include process art, creative play, and other sensory experiences. Activities change weekly. This learning lab is for children ages 3-5 Please be on time and dress for mess (just in case!) Limit 20 children. No registration required.",
-      "start": "2026-12-02T10:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15956360",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Stay & Play",
-      "description": "Free play & socialization time for children and families after storytime.",
-      "start": "2026-12-02T11:00:00",
-      "url": "https://denverlibrary.libcal.com/event/16294758",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Microsoft Excel: Basics",
-      "description": "Excel spreadsheets allow you to easily store, organize and modify data. Learn the basics of Excel (such as inserting text, basic formulas, AutoFill and more) by creating a personal budget. This will be cancelled if no attendees arrive within the first 15 minutes.",
-      "start": "2026-12-02T11:00:00",
-      "location": "Large Computer Classroom",
-      "url": "https://denverlibrary.libcal.com/event/17593530",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Matinee Movie Club for People 50+",
-      "description": "Matinee Movie Club for people 50+ Do you love movies? Do you love talking about movies? Join the Matinee Movie Club at the Sie FilmCenter every 1st Wednesday afternoon for a film screening followed by a library-led discussion. This month we will see Bitter Christmas The film narrates the close relationship between reality and fiction, inspiration and life, and explores the limits of autofiction and stories within stories. This movie is primarily in Spanish, with English subtitles. As a bonus, DRCOG ,(Denver Regional Council of Governments) will be there to answer any questions about their Network of Care Directory and Resources for the eight-county region they serve. REGISTER BELOW: Registration will open one week before the event at 9am and close at 9am on the day of the event. Registrants can check in with library staff up to 30 minutes before showtime to receive their free admission. Click here if you'd like to be added to the email reminder list.",
-      "start": "2026-12-02T12:00:00",
-      "location": "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206",
-      "url": "https://denverlibrary.libcal.com/event/15787206",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game ON!",
-      "description": "Come for the games and stay for the community. We provide a safe and fun after-school environment for teens to play computer, video, VR (where available) or tabletop games. Team up with friends or fly solo. All are welcome to try out the Nintendo Switch, PS5, Xbox Series X, or Oculus VR, or challenge friends to ping-pong, billiards, foosball, or a board game.",
-      "start": "2026-12-02T14:00:00",
-      "location": "Hadley Teen Space",
-      "url": "https://denverlibrary.libcal.com/event/15909490",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Move to the Music",
-      "description": "Join us for a high-energy, imagination-filled experience that encourages kids to express themselves while building coordination, listening skills, and having fun! Geared toward ages 3-8, but siblings, friends, and caregivers of all ages are welcome to join the fun.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15824663",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Afterschool Kids Connection",
-      "description": "Dive into art projects, games, and activities. It's the perfect place to play, create, and make new friends.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Athmar Park Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17147622",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Bear Valley Large Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17401693",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Explore: My Art Workshop",
-      "description": "Kids explore cool ideas, try new things, and share what they discover with friends in a fun space. In this special Kids Explore, kids will learn how to emboss metal sheets and frame designs on cardstock.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16920588",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Los niños crean / Kids Create",
-      "description": "Este programa se ofrece en español inglés. Construye, crea y diseña con amigos usando materiales de arte y construcción. Prueba nuevas ideas y comparte tus creaciones en un espacio divertido y amigable. Se proporcionarán todos los materiales. Todos los niños son bienvenidos bajo la supervisión de un adulto. --- This program is offered in Spanish and English. Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space. All materials will be provided. All kids are welcome with adult supervision.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Westwood Open Program Area",
-      "url": "https://denverlibrary.libcal.com/event/17277515",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game Together",
-      "description": "Let the games begin! Explore games of all kinds with friends, families, and neighbors. Come play board games, video games, cards, and classics. Enjoy trying something new, meeting someone new, and connecting with library folks through the fun of games.",
-      "start": "2026-12-02T15:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15954586",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "LOTERIA MEXICANA",
-      "description": "Vengan a jugar a la lotería mexicana. ¡Diviértanse y ganen premios! Ideal para edades 50+ . Este programa es en español",
-      "start": "2026-12-02T16:30:00",
-      "location": "Rodolfo \"Corky\" Gonzales Collaborative Area",
-      "url": "https://denverlibrary.libcal.com/event/15959295",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tween Hangout: Game On",
-      "description": "Play games your way. Tweens pick the fun in this relaxed, no-pressure hangout!",
-      "start": "2026-12-02T16:30:00",
-      "location": "Pauline Robinson: Warren D. Alexander Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17231289",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Writing Workshop",
-      "description": "Love to write? Join Denver Writes every Wednesday to meet other writers, create, and share your stories. Drop in any time or attend each week! Ideal for ages 13-18.",
-      "start": "2026-12-02T16:30:00",
-      "location": "Smiley Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16248467",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime at Night!",
-      "description": "We are open late on Wednesdays, so let's get together for storytime! Bring your pajamas, stuffies, and add something new to your bedtime routine. Join us at NIGHT for stories, songs, rhymes and fun for children, 0-5 years old. and their grownups.",
-      "start": "2026-12-02T18:00:00",
-      "location": "Westwood Open Program Area",
-      "url": "https://denverlibrary.libcal.com/event/17277430",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime",
-      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups. Stay to play and socialize afterwards!",
-      "start": "2026-12-03T10:15:00",
-      "location": "Park Hill Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15687859",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups. Doors will open at 10 a.m. Space is limited.",
-      "start": "2026-12-03T10:15:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15717736",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Bilingual Storytime with DCPA",
-      "description": "Denver Center for the Performing Arts (DCPA) invites you to experience Doreen Cronin's Click, Clack, Moo through theatrical play. DCPA's Book Stars program encourages students to use their bodies, voices, and imaginations to let this story come to life. Participants will laugh at the silly antics of farmyard cows as they learn to type...and make demands. Bilingual program - presented in English and Spanish. Denver Center for Performing Arts (DCPA) te invita a la biblioteca para celebrar el libro ilustrado, Click, Clack, Moo , por Doreen Cronin, mediante una obra teatral. Deja que esta historia cobre vida en este programa \"Book Stars\" de DCPA, un programa que anima a los estudiantes a usar sus cuerpos, voces e imaginación. Los participantes se reirán de las travesuras chistosas de las vacas de corral mientras aprenden a escribir ... y hacer demandas. Programa bilingüe - presentado en inglés y español.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Central Children's Library",
-      "url": "https://denverlibrary.libcal.com/event/15704745",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "CANCELED: Family Storytime",
-      "description": "CANCELED Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15904482",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cuentacuentos para la familia",
-      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16191902",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
-      "start": "2026-12-03T10:30:00",
-      "location": "Athmar Park Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16495750",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Spanish/English Bilingual Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups.. Cuentos, canciones y rimas en español e inglés para niños de 0 a 5 años y adultos.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Virginia Village Mead Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17361027",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Smiley Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15726471",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Art Works! Preschool Arts & Crafts",
-      "description": "Young children will engage in play-based, exploratory art experiences that encourage creativity. We’ll share a book and talk about simple art concepts before we create. This class is ideal for ages 2 - 5. Please dress for mess! Limit 30 children. No registration required.",
-      "start": "2026-12-03T10:30:00",
-      "location": "Woodbury Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16492246",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Niños Creativos",
-      "description": "Niños y sus familias explorarán nuevos materiales y crearán juntos. Ideal para edades desde el nacimiento hasta los 5 años.",
-      "start": "2026-12-03T11:00:00",
-      "url": "https://denverlibrary.libcal.com/event/15794388",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Memories in the Making",
-      "description": "Explore your artistic talents in this watercolor class designed specifically for people experiencing dementia or other cognitive changes, along with their friends, family members, and care partners. Whether you are new to painting or have years of experience, our instructor Jody will guide you through imaginative and vibrant watercolor projects in a warm, inviting environment where everyone can explore their artistic talents. Supplies and snacks are provided. No registration required, drop in attendance welcome.",
-      "start": "2026-12-03T13:30:00",
-      "location": "Hadley Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15940234",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-03T15:30:00",
-      "location": "Ross-Cherry Creek Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15669662",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Game",
-      "description": "Relax and play games with friends at your own pace in a fun, kid-friendly space.",
-      "start": "2026-12-03T15:30:00",
-      "location": "Green Valley Ranch Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16920874",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Toddler Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 18 months to 36 months old and their grownups.",
-      "start": "2026-12-03T16:00:00",
-      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16647878",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. Includes free-play and coloring after stories!",
-      "start": "2026-12-03T16:00:00",
-      "location": "Blair-Caldwell Lobby, Floor 1",
-      "url": "https://denverlibrary.libcal.com/event/16046105",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Game On Teens",
-      "description": "Relax and play video games and board games with friends at your own pace in a fun, youth-friendly space.",
-      "start": "2026-12-03T16:00:00",
-      "location": "Montbello Community Room",
-      "url": "https://denverlibrary.libcal.com/event/16741873",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Advisory Board",
-      "description": "TEEN ADVISORY BOARD Teen Advisory Board (TAB) is a group of teens who meet monthly on Thursdays to give librarians guidance about better serving teens and creating library program ideas for our community. Each meeting is different depending on the goals of the TAB. There are usually snacks! Ideal for ages 13-18.",
-      "start": "2026-12-03T16:00:00",
-      "location": "Rodolfo \"Corky\" Gonzales Eugene R. Lucero Conference Room",
-      "url": "https://denverlibrary.libcal.com/event/16017551",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Getting Started with 3D Printing",
-      "description": "Curious about how 3D printing works, but don’t know where to start? Come learn how to find 3D models online, the basic principles of 3D printing, and how to use a “slicer” software to prepare a model for printing! You’ll leave class with a ready-to-print file you can come back and print anytime the ideaLAB is open. Registration is not required. This class is best suited for teens and adults, but all-ages are welcome.",
-      "start": "2026-12-03T16:00:00",
-      "location": "Large Computer Classroom",
-      "url": "https://denverlibrary.libcal.com/event/17605867",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Advisory Board",
-      "description": "TEEN ADVISORY BOARD Teen Advisory Board (TAB) is a group of teens who meet weekly on Thursdays to give librarians guidance about better serving teens and creating library program ideas for our community. Each meeting is different depending on the goals of the TAB. There are usually snacks! Ideal for ages 13-18.",
-      "start": "2026-12-03T16:00:00",
-      "location": "Sam Gary Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15718010",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teens Learn and Explore: StandUp for Kids",
-      "description": "Join us every Thursday from 4-6 PM in the Teen Library at Central to connect with StandUp for Kids: Denver . This free and confidential service helps connect youth to food, clothing, and hygiene resources and housing information. If you're moving between places, staying somewhere that feels unsafe, or worried about your next step in life, StandUp for Kids can help!",
-      "start": "2026-12-03T16:00:00",
-      "location": "Central Teen Library",
-      "url": "https://denverlibrary.libcal.com/event/16877649",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Afterschool Kids Connection: El Mariachi Juvenil de Bryant-Webster",
-      "description": "Dive into art projects, games, and activities. It's the perfect place to play, create, and make new friends.",
-      "start": "2026-12-03T16:30:00",
-      "location": "Pauline Robinson: Warren D. Alexander Community Room",
-      "url": "https://denverlibrary.libcal.com/event/17231297",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Create: El Sistema Music Class",
-      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
-      "start": "2026-12-03T16:30:00",
-      "location": "Valdez-Perry Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15739556",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
     {
       "title": "Baby Storytime",
       "description": "Stories, songs, rhymes and fun for children from 0-18 months old and their grownups.",
@@ -1269,6 +100,7 @@
       "start": "2026-12-04T13:00:00",
       "location": "Smiley Basement Community Room",
       "url": "https://denverlibrary.libcal.com/event/18018878",
+      "seatsRemaining": 3,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1279,6 +111,7 @@
       "start": "2026-12-04T14:30:00",
       "location": "Rockwell Meeting Room",
       "url": "https://denverlibrary.libcal.com/event/17605731",
+      "seatsRemaining": 0,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1419,6 +252,7 @@
       "start": "2026-12-06T14:30:00",
       "location": "Park View",
       "url": "https://denverlibrary.libcal.com/event/17779625",
+      "seatsRemaining": 46,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1528,6 +362,7 @@
       "start": "2026-12-07T19:00:00",
       "location": "Offsite: See Event Location Map",
       "url": "https://denverlibrary.libcal.com/event/16565530",
+      "seatsRemaining": 0,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1706,6 +541,7 @@
       "start": "2026-12-08T14:00:00",
       "location": "Gates Meeting Room",
       "url": "https://denverlibrary.libcal.com/event/16256038",
+      "seatsRemaining": 32,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1794,6 +630,7 @@
       "start": "2026-12-08T16:00:00",
       "location": "Central Teen Library",
       "url": "https://denverlibrary.libcal.com/event/17836205",
+      "seatsRemaining": 23,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1814,6 +651,7 @@
       "start": "2026-12-08T16:00:00",
       "location": "MS Teen Space",
       "url": "https://denverlibrary.libcal.com/event/17982946",
+      "seatsRemaining": 0,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1854,6 +692,16 @@
       "start": "2026-12-08T16:30:00",
       "location": "Central Community Room #242",
       "url": "https://denverlibrary.libcal.com/event/17821012",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Opening Reception - \"Echoes: Sovereign Space\" Art Exhibit",
+      "description": "Celebrate an evening of beautiful art and an opportunity to meet the wonderful artists featured in the fourth annual Echoes* art exhibit at Blair-Caldwell Library! This year's theme of Sovereign Space promises to engage viewers in explorations into spaces of autonomy and terrains of blackness through the imaginations of four Colorado artists. Echoes: Sovereign Space will be on display from November 23, 2026 - March 13, 2027! *The Echoes art exhibit was formally called the Black History Month Art Exhibition",
+      "start": "2026-12-08T18:00:00",
+      "location": "Blair-Caldwell Lobby, Floor 3",
+      "url": "https://denverlibrary.libcal.com/event/17844537",
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -1931,18 +779,18 @@
       "title": "Toddler Storytime",
       "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
       "start": "2026-12-09T10:30:00",
-      "location": "Decker Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15575159",
+      "location": "Ross-Cherry Creek Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15670739",
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
     },
     {
-      "title": "Toddler Time",
+      "title": "Toddler Storytime",
       "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
       "start": "2026-12-09T10:30:00",
-      "location": "Ross-Cherry Creek Basement Community Room",
-      "url": "https://denverlibrary.libcal.com/event/15670739",
+      "location": "Decker Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15575159",
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -2047,7 +895,7 @@
       "extractor": "rss"
     },
     {
-      "title": "Adult Craft Time",
+      "title": "Adult Craft Time December - Scrapbooking/Card Making",
       "description": "Each month we will work on a different craft! All supplies will be provided.",
       "start": "2026-12-09T15:30:00",
       "location": "Ross-Cherry Creek Basement Community Room",
@@ -2373,6 +1221,16 @@
       "extractor": "rss"
     },
     {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-11T10:00:00",
+      "location": "Ford-Warren Community Room #1",
+      "url": "https://denverlibrary.libcal.com/event/17625782",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
       "title": "Baby Storytime",
       "description": "Stories, songs, rhymes and fun for children from 0-18 months old and their grownups.",
       "start": "2026-12-11T10:15:00",
@@ -2443,16 +1301,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Family Storytime",
-      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
-      "start": "2026-12-11T11:00:00",
-      "location": "Ford-Warren Community Room #1",
-      "url": "https://denverlibrary.libcal.com/event/17625782",
-      "sourceName": "Denver Public Library",
-      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
-      "extractor": "rss"
-    },
-    {
       "title": "Stay and Play",
       "description": "Families have the opportunity to play and visit with their little ones.",
       "start": "2026-12-11T11:30:00",
@@ -2478,6 +1326,7 @@
       "start": "2026-12-11T13:00:00",
       "location": "Smiley Basement Community Room",
       "url": "https://denverlibrary.libcal.com/event/18018879",
+      "seatsRemaining": 3,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -2564,7 +1413,7 @@
     },
     {
       "title": "Woodbury Film Club",
-      "description": "Join us for a screening of a film on Kanopy, then stick around after for a discussion of the feature. Snacks provided. Ideal for ages 18 and up.",
+      "description": "Join us for a screening of Affliction (1997) on Kanopy, then stick around after for a discussion of the feature. Light snacks provided. Ideal for ages 18 and up.",
       "start": "2026-12-12T13:00:00",
       "location": "Woodbury Basement Community Room",
       "url": "https://denverlibrary.libcal.com/event/15575694",
@@ -2717,6 +1566,7 @@
       "description": "Hosted in partnership with the Alzheimer’s Association, this group offers comfort, reassurance, practical advice, and a community of people who are facing similar challenges. These meetings are for caregivers who provide care for those living with Alzheimer’s disease, dementia, or a related disorder. Registration is not required but encouraged.",
       "start": "2026-12-14T13:00:00",
       "url": "https://denverlibrary.libcal.com/event/16214603",
+      "seatsRemaining": 15,
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"
@@ -2973,6 +1823,1167 @@
       "start": "2026-12-15T16:00:00",
       "location": "Central Teen Library",
       "url": "https://denverlibrary.libcal.com/event/17431053",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create: Snow Globes",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-15T16:30:00",
+      "location": "Valdez-Perry Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15739559",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Level Up Tweens",
+      "description": "Try fun challenges and build mini projects with friends. Learn teamwork, leadership, and problem solving while having a great time.",
+      "start": "2026-12-15T16:30:00",
+      "location": "Park Hill Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15688791",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Little Kids Create",
+      "description": "Young children and their caregivers will immerse themselves in creative experiences. Programs include process art, creative play, and other sensory experiences. Activities change weekly. Please be on time and dress for mess (just in case!)",
+      "start": "2026-12-15T16:30:00",
+      "location": "Pauline Robinson: Warren D. Alexander Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17381650",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tween Hangout: Game On",
+      "description": "Play games your way. Tweens pick the fun in this relaxed, no-pressure hangout! Ideal for ages 9-13.",
+      "start": "2026-12-15T16:30:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17261833",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "The People Vs. Billionaires",
+      "description": "We (the People) are putting the Mega-Rich on trial. Come watch some of Denver’s brightest (comic) minds argue the case for or against the proverbial Billionaire, and YOU, the jury, will decide guilt or innocence. **No actual lawyers will be used in this performance** This is the third session of Money Trouble , a three part series presented by Denver Public Library & Warm Cookies of the Revolution Part 1: Stupid Questions/Stupid Talents – Is Money Real? October 20, 6:30-8:30 Part 2: Pie, Pie, and Pie Charts November 17, 6:30-8:30 Part 3: The People Vs. Billionaires December 15, 6:30-8:30 **Registration is required for each session, and spots are limited. Register below!** This program is for curious adults 18+ Questions? Email adultlife@denverlibrary.org This program takes place at Park Hill Branch Library. Click here to read about parking and accessibility at the branch.",
+      "start": "2026-12-15T18:30:00",
+      "url": "https://denverlibrary.libcal.com/event/17674923",
+      "seatsRemaining": 0,
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime at Washington Park Recreational Center",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups at the Washington Park Recreational Center.",
+      "start": "2026-12-16T10:00:00",
+      "location": "Washington Park Rec Center",
+      "url": "https://denverlibrary.libcal.com/event/18055915",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-16T10:15:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15739045",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15624127",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-16T10:30:00",
+      "location": "Bear Valley Large Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16140080",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 and their grown ups. Play and social time immediately following storytime.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Woodbury Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15601693",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes, and fun for children from 0-5 years old and their grownups.",
+      "start": "2026-12-16T10:30:00",
+      "url": "https://denverlibrary.libcal.com/event/16166758",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Learning Lab: Colossal Construction",
+      "description": "Explore early learning activities beyond traditional storytimes! Weekly experiential programming focusing on art, STEM, movement, fun and more. This week: Unleash creativity with giant Legos, soft foam blocks, and clear colorful Duplos, offering an exciting building experience perfect for little hands. This activity encourages problem-solving, spatial reasoning, and collaborative construction as children work together to design structures. All activities are suitable for children from birth through preschool with their caregivers.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Montbello Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16788120",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime",
+      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Ross-Cherry Creek Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15670740",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime",
+      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Decker Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15575160",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Little Kids Create",
+      "description": "Young children and their caregivers will immerse themselves in creative experiences. Programs include process art, creative play, and other sensory experiences. Activities change weekly. This learning lab is for children ages 3-5 Please be on time and dress for mess (just in case!) Limit 20 children. No registration required.",
+      "start": "2026-12-16T10:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15956364",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Stay & Play",
+      "description": "Free play & socialization time for children and families after storytime.",
+      "start": "2026-12-16T11:00:00",
+      "url": "https://denverlibrary.libcal.com/event/16294760",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Game ON!",
+      "description": "Come for the games and stay for the community. We provide a safe and fun after-school environment for teens to play computer, video, VR (where available) or tabletop games. Team up with friends or fly solo. All are welcome to try out the Nintendo Switch, PS5, Xbox Series X, or Oculus VR, or challenge friends to ping-pong, billiards, foosball, or a board game.",
+      "start": "2026-12-16T14:00:00",
+      "location": "Hadley Teen Space",
+      "url": "https://denverlibrary.libcal.com/event/15909492",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Move to the Music",
+      "description": "Join us for a high-energy, imagination-filled experience that encourages kids to express themselves while building coordination, listening skills, and having fun! Geared toward ages 3-8, but siblings, friends, and caregivers of all ages are welcome to join the fun.",
+      "start": "2026-12-16T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15824665",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Afterschool Kids Connection",
+      "description": "Dive into art projects, games, and activities. It's the perfect place to play, create, and make new friends.",
+      "start": "2026-12-16T15:30:00",
+      "location": "Athmar Park Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17147626",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-16T15:30:00",
+      "location": "Bear Valley Large Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17401696",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Game ON: Teen Trivia",
+      "description": "Come for trivia and stay for the community. We provide a safe and fun after-school environment for teens to compete in Jeopardy style questions. This month's categories are: Ancient Sports, Mythology, 2nd Place, International Holiday Helpers, and New Year's \"Eve\". Team up with friends or fly solo. Winner gets a free book! All are welcome. Ideal for ages 13-19.",
+      "start": "2026-12-16T15:30:00",
+      "location": "Central Teen Library",
+      "url": "https://denverlibrary.libcal.com/event/17482683",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Los niños crean / Kids Create",
+      "description": "Este programa se ofrece en español inglés. Construye, crea y diseña con amigos usando materiales de arte y construcción. Prueba nuevas ideas y comparte tus creaciones en un espacio divertido y amigable. Se proporcionarán todos los materiales. Todos los niños son bienvenidos bajo la supervisión de un adulto. --- This program is offered in Spanish and English. Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space. All materials will be provided. All kids are welcome with adult supervision.",
+      "start": "2026-12-16T15:30:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17277517",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Game ON: D&D Club",
+      "description": "Join us in the Community Room every month on the 3rd Wednesday for our ongoing teen Dungeons & Dragons campaign! All skill levels are welcome. Whether you are brand new or a returning adventurer, pre-made character sheets are available and new players can join at any session. This is a continuous campaign, so the story and our characters will grow together over time and level up collectively. Snacks will be available! Space is limited to 8 participants and is first come, first served. Ages 13-18 only.",
+      "start": "2026-12-16T15:30:00",
+      "url": "https://denverlibrary.libcal.com/event/15691822",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Explore",
+      "description": "Kids explore cool ideas, try new things, and share what they discover with friends in a fun space",
+      "start": "2026-12-16T15:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16920591",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Explore open-ended art, craft, and building materials. Kids collaborate, develop problem-solving skills, and spark imagination in a fun, supportive setting. Grown-ups are encouraged to join their younger participants or kids needing extra support for a fun, inclusive experience.",
+      "start": "2026-12-16T16:00:00",
+      "location": "Ford-Warren Community Room #1",
+      "url": "https://denverlibrary.libcal.com/event/17394761",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tween Hangout: Game On",
+      "description": "Play games your way. Tweens pick the fun in this relaxed, no-pressure hangout!",
+      "start": "2026-12-16T16:30:00",
+      "location": "Pauline Robinson: Warren D. Alexander Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17231293",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teen Writing Workshop",
+      "description": "Love to write? Join Denver Writes every Wednesday to meet other writers, create, and share your stories. Drop in any time or attend each week! Ideal for ages 13-18.",
+      "start": "2026-12-16T16:30:00",
+      "location": "Smiley Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16248469",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Customize a Hat with Cricut and Sublimation",
+      "description": "An ideaLAB program decided by popular vote! We will have trucker hats and all of the supplies for you to customize your hat with the Cricut and sublimation. This program is for all-ages, no registration required, but supplies are limited to 20 participants, first come first serve.",
+      "start": "2026-12-16T17:30:00",
+      "location": "Hadley ideaLAB",
+      "url": "https://denverlibrary.libcal.com/event/17442683",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime at Night!",
+      "description": "We are open late on Wednesdays, so let's get together for storytime! Bring your pajamas, stuffies, and add something new to your bedtime routine. Join us at NIGHT for stories, songs, rhymes and fun for children, 0-5 years old. and their grownups.",
+      "start": "2026-12-16T18:00:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17277432",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Schoolyard Beer Garden Book Club",
+      "description": "Join the Schoolyard community of readers for this monthly book club! Staff from Denver Public Library will help lead discussion, and provide updates on library news and resources. This month's title is The Dream Hotel by Laila Lalami. Happy Hour pricing for all book club attendees! More info at Schoolyard Book Club !",
+      "start": "2026-12-16T18:00:00",
+      "location": "Offsite: See Event Location Map",
+      "url": "https://denverlibrary.libcal.com/event/17005855",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED - Baby Storytime",
+      "description": "This event has been cancelled. Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups. Stay to play and socialize afterwards!",
+      "start": "2026-12-17T10:15:00",
+      "location": "Park Hill Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15687873",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cuentacuentos para la familia",
+      "description": "Cuentos, canciones, rimas y diversión para adultos mayores, niños de todas las edades, y sus padres o sus cuidadores.",
+      "start": "2026-12-17T10:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15704747",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cuentacuentos para la familia",
+      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores.",
+      "start": "2026-12-17T10:30:00",
+      "location": "Lena Archuleta Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16191904",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-17T10:30:00",
+      "location": "Athmar Park Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16495752",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
+      "start": "2026-12-17T10:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15904485",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime",
+      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
+      "start": "2026-12-17T10:30:00",
+      "location": "Smiley Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15726474",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Art Works! Preschool Arts & Crafts",
+      "description": "Young children will engage in play-based, exploratory art experiences that encourage creativity. We’ll share a book and talk about simple art concepts before we create. This class is ideal for ages 2 - 5. Please dress for mess! Limit 30 children. No registration required.",
+      "start": "2026-12-17T10:30:00",
+      "location": "Woodbury Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16492248",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Niños Creativos",
+      "description": "Niños y sus familias explorarán nuevos materiales y crearán juntos. Ideal para edades desde el nacimiento hasta los 5 años.",
+      "start": "2026-12-17T11:00:00",
+      "url": "https://denverlibrary.libcal.com/event/15794390",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Active Minds: Alaska",
+      "description": "Alaska is the largest and most sparsely populated U.S. state. Purchased from Russia in 1867, and admitted as the 49th state in 1959, it stands as a unique American frontier defined by its vast wilderness and extensive natural resource as well as the heritage of it indigenous Inuit people. Join Active Minds as we explore the story of the place that calls itself “The Last Frontier”. This program is brought to you by the Central Park Master Community Association , and Balfour Central Park .",
+      "start": "2026-12-17T13:00:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15778901",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Woodbury Book Club for Adults",
+      "description": "Join us as we chat about this month's reading selection: Miracle Creek by Angie Kim. No registration required. Ask a staff member to locate a copy for you. See you there! This book club will meet the third Thursday of each month from 1:00pm to 2:30pm.",
+      "start": "2026-12-17T13:00:00",
+      "location": "Woodbury Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15576014",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Creando juntos",
+      "description": "Creando Juntos es un espacio para adultos donde las personas pueden explorar su lado creativo y socializar con otras personas en un ambiente tranquilo y agradable mientras trabajan en una actividad guiada.",
+      "start": "2026-12-17T13:30:00",
+      "location": "Hadley Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15894188",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Afterschool Book Club",
+      "description": "Grab a book, enjoy snacks, and build literacy after school. Explore new ideas, create cool projects, and have fun with friends in library clubs.",
+      "start": "2026-12-17T15:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17373841",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-17T15:30:00",
+      "location": "Ross-Cherry Creek Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15669664",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 18 months to 36 months old and their grownups.",
+      "start": "2026-12-17T16:00:00",
+      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16647880",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. Includes free-play and coloring after stories!",
+      "start": "2026-12-17T16:00:00",
+      "location": "Blair-Caldwell Lobby, Floor 1",
+      "url": "https://denverlibrary.libcal.com/event/16046107",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Game On Kids",
+      "description": "Relax and play video games and board games with friends at your own pace in a fun, youth-friendly space.",
+      "start": "2026-12-17T16:00:00",
+      "location": "Montbello Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16741874",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Learn and Explore: Mythology Around the World",
+      "description": "Join us in the Teen Library on Thursday, December 17, from 4-5 PM for an hour of geeking out about mythology. You'll take a test to find out who your \"god parent\" is, design your own mythological creature, speed-date different types of mythology, and more! This program was designed by a Teen Advisory Board.",
+      "start": "2026-12-17T16:00:00",
+      "url": "https://denverlibrary.libcal.com/event/17939728",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teen Advisory Board",
+      "description": "TEEN ADVISORY BOARD Teen Advisory Board (TAB) is a group of teens who meet weekly on Thursdays to give librarians guidance about better serving teens and creating library program ideas for our community. Each meeting is different depending on the goals of the TAB. There are usually snacks! Ideal for ages 13-18.",
+      "start": "2026-12-17T16:00:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15718012",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Learn and Explore: StandUp for Kids",
+      "description": "Join us every Thursday from 4-6 PM in the Teen Library at Central to connect with StandUp for Kids: Denver . This free and confidential service helps connect youth to food, clothing, and hygiene resources and housing information. If you're moving between places, staying somewhere that feels unsafe, or worried about your next step in life, StandUp for Kids can help!",
+      "start": "2026-12-17T16:00:00",
+      "location": "Central Teen Library",
+      "url": "https://denverlibrary.libcal.com/event/16877651",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Afterschool Kids Connection: Cookie Decorating Party",
+      "description": "Dive into art projects, games, and activities. It's the perfect place to play, create, and make new friends.",
+      "start": "2026-12-17T16:30:00",
+      "location": "Pauline Robinson: Warren D. Alexander Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17231299",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-17T16:30:00",
+      "location": "Smiley Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15726562",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create: Slime",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-17T16:30:00",
+      "location": "Valdez-Perry Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15739560",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-18 months old and their grownups.",
+      "start": "2026-12-18T10:15:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17074225",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED - Toddler Storytime",
+      "description": "This event is cancelled. Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
+      "start": "2026-12-18T10:15:00",
+      "location": "Park Hill Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15688062",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grownups. Play and social time immediately follow the program.",
+      "start": "2026-12-18T10:30:00",
+      "location": "Bear Valley Large Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16053321",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups. Play and social time immediately following storytime.",
+      "start": "2026-12-18T10:30:00",
+      "location": "Woodbury Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15601791",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED: Storytime at Wellshire Presbyterian",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 and their grown ups.",
+      "start": "2026-12-18T10:30:00",
+      "location": "Offsite: See Event Location Map",
+      "url": "https://denverlibrary.libcal.com/event/16768626",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Learning Lab",
+      "description": "Explore early learning activities beyond traditional storytimes! Join us for Learning Lab at the Rodolfo \"Corky\" Gonzalez branch every Friday. Check back to see each week's planned activity All activities are suitable for children from birth through preschool with their caregivers.",
+      "start": "2026-12-18T10:30:00",
+      "location": "Rodolfo \"Corky\" Gonzales Lena Archuleta Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15646311",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime",
+      "description": "Stories, songs, rhymes and fun for toddlers ages 18-36 months and their grown ups.",
+      "start": "2026-12-18T10:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15507685",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-18T11:00:00",
+      "location": "Ford-Warren Community Room #1",
+      "url": "https://denverlibrary.libcal.com/event/17625783",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Stay and Play",
+      "description": "Families have the opportunity to play and visit with their little ones.",
+      "start": "2026-12-18T11:30:00",
+      "location": "Ford-Warren Community Room #1",
+      "url": "https://denverlibrary.libcal.com/event/17625809",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Make a Trio of Handmade Gifts",
+      "description": "In this three-part class, you will use three different mediums to create three small handmade items to give away…or gift to yourself. Working artist Ren Cannon guides us, starting with a block printing party to craft end-of-the-year greeting cards. Then, we will explore sculpting tiny sculptures with air dry clay, followed by an afternoon of drawing and painting. All supplies are provided and no prior art experience is required. Please register below for all three sessions.",
+      "start": "2026-12-18T13:00:00",
+      "location": "Smiley Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/18018880",
+      "seatsRemaining": 3,
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Lotería Mexicana",
+      "description": "Vengan a jugar a la lotería mexicana. ¡Diviértanse y ganen premios! Ideal para todas las edades. Este programa es en español.",
+      "start": "2026-12-18T13:30:00",
+      "url": "https://denverlibrary.libcal.com/event/17180822",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Laser Cutter Basics",
+      "description": "Want to make awesome things with laser cutters but don't know where to start? Join us for our Laser Basics class! We'll introduce you to what lasers can do, how to operate them safely, and how to create your own designs using vector graphics software. Best of all, you'll get a chance to cut one of your designs into wood on our Glowforge Pro laser cutter. Registration is highly encouraged as space is limited.",
+      "start": "2026-12-18T14:30:00",
+      "location": "Central ideaLAB",
+      "url": "https://denverlibrary.libcal.com/event/17606344",
+      "seatsRemaining": 10,
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Create Together: Fun Friday",
+      "description": "Join us for Fun Friday every Friday at Hadley - for kids of all ages! It’s the perfect space to express yourself, hang out and be creative! Explore open-ended art, craft, and building materials. Kids collaborate, develop problem-solving skills, and spark imagination in a fun, supportive setting. Grown-ups are encouraged to join their younger participants or kids needing extra support for a fun, inclusive experience.",
+      "start": "2026-12-18T15:30:00",
+      "location": "Hadley Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15893820",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Game",
+      "description": "Relax and play games with friends at your own pace in a fun, kid-friendly space.",
+      "start": "2026-12-18T15:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16920900",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups. Doors open at 10:15 a.m. Space is limited.",
+      "start": "2026-12-19T10:30:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17975901",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "No Strings Attached Book Chat",
+      "description": "Read whatever you want and attend whenever you can. Share a recent read, an old favorite, or anything in between. We will meet in person in the community room of the Park Hill branch library, located in the basement. Registration is not required for this event. See you soon! Email nostringsattached@denverlibrary.org if you'd like to be added to the email reminder list.",
+      "start": "2026-12-19T11:00:00",
+      "location": "Park Hill Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15687920",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups.",
+      "start": "2026-12-19T11:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/16943107",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tablero de visión personal / Vision Boards",
+      "description": "Este programa se ofrece únicamente en español. / This program is offered only in Spanish. ¡Comienza el año creando un tablero de visión personal! Usa imágenes, palabras y materiales creativos para hacer un collage que represente tus metas, sueños y objectivos que esperas lograr.",
+      "start": "2026-12-19T13:00:00",
+      "location": "Hadley Community Room",
+      "url": "https://denverlibrary.libcal.com/event/18046185",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Winterfest",
+      "description": "Join us for a wintry celebration at Green Valley Ranch library! Crafts, treats, and fun for the whole family!",
+      "start": "2026-12-19T13:30:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17700767",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Sewing Workshop | تعلّم الخياطة",
+      "description": "تتوفر ماكينات خياطة Sewing Machines Provided باللغة الإنجليزية، مترجمة إلى العربية December 19th 2026 3 PM - 5 PM 1500 S. Dahlia St. Denver, CO 80222",
+      "start": "2026-12-19T15:00:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/18033878",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Game On: Chess Meetup",
+      "description": "Do you enjoy playing chess, or have you always wanted to learn? Want to brush up on your technique? Join fellow players together in a casual and welcoming environment to share tips, tricks, play, and make new friends! All levels welcome.",
+      "start": "2026-12-19T15:30:00",
+      "location": "Central Teen Library",
+      "url": "https://denverlibrary.libcal.com/event/16491754",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "የአማርኛ ትረካዎች ለልጆች!",
+      "description": "This program is offered only in Amharic / ይህ ፕሮግራም የሚቀርበው በአማርኛ ብቻ ነው። የዴንቨር የሕዝብ ቤተ መጻሕፍት በየወሩ በአማርኛ ቋንቋ የትረካ ክፍለ ጊዜ፡ የኢትዮጵያ ባህሎችን እና ፊደሎችን ለማስተዋወቅ፣ ተረቶች፣ ትረካዎች፣ ዘፈኖች እና ጨዋታዎችን ለልጆች እና ቤተሰቦች ዝግጅት እንዲሳተፉ ተጋበዘዋል፡፡ በሁሉም ዕድሜ ክልል ያሉ ልጆች ተጋብዘዋል!",
+      "start": "2026-12-20T14:00:00",
+      "location": "Green Valley Ranch Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17767890",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Winter Puzzle Swap",
+      "description": "Give your finished puzzles a second life at our Puzzle Swap! Bring puzzles you've already completed and trade them for new-to-you favorites. No puzzle? No problem! We will have extras on hand so everyone can join the fun. Sip a delicious beverage as you browse, chat with fellow puzzle lovers, and discover your next great challenge.",
+      "start": "2026-12-20T14:00:00",
+      "location": "Sam Gary Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17916367",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Game ON: D&D One Shots",
+      "description": "Join us in the Central Teen Library on the third Sunday of the month from 2:30-4:30 for Dungeons and Dragons! Each month will feature a new adventure. Bring your own character or use a provided character sheet. All skill levels welcome! Registration is required.",
+      "start": "2026-12-20T14:30:00",
+      "url": "https://denverlibrary.libcal.com/event/15828036",
+      "seatsRemaining": 5,
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
+      "start": "2026-12-20T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15861459",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-20T16:00:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15903965",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-21T10:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15851400",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Gumdrop Bingo",
+      "description": "Join us for an hour of family fun! We'll cover our game boards with spiced gumdrops for the chance to win some fun wintry prizes.",
+      "start": "2026-12-21T16:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/17962655",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED Family Storytime",
+      "description": "This event has been canceled. Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-22T10:30:00",
+      "location": "Ross-Phyllis Bigpond Main Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17021818",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tour Central Library",
+      "description": "Join us any Tuesday for a guided tour of the Central Library. Learn about its architecture and visit public places you may not find on your own. Have you ever wondered about the white \"ribbon\" on the grand staircase or the giant wooden sculpture on level 5? What about the fossils hidden in plain sight? Join the tour and find out all about it! Duration: Tour is approximately an hour and a half and includes constant walking, standing, and using the elevators or stairs. Group Size: Space is limited. Please plan to arrive early, tours start promptly at the given time and late arrivals cannot be accommodated. Where to Meet : Meet in the center of the main hall on level 1, by the couch circle (see photo). Parking: Please note that there is no free parking near Central. The Cultural Center Complex Garage provides hourly parking for a fee. If you require any mobility accommodations or would like to schedule a group tour for 5+ people, please request a tour using this form .",
+      "start": "2026-12-22T10:30:00",
+      "url": "https://denverlibrary.libcal.com/event/16074568",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cuentacuentos para la familia / Quédense a jugar",
+      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores. Este programa se ofrece en español. Se invita a las familias a quedarse después del tiempo del cuento y jugar. Todas las familias son bienvenidas.",
+      "start": "2026-12-22T11:30:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17274636",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Memory Cafe: Parker Symphony Woodwind Quintet Performance",
+      "description": "Memory Cafe is a fun place to socialize, relax, and engage with people experiencing memory loss and other cognitive changes along with their friends, families, and care partners. Each cafe has a focus—such as music or art—to facilitate the main goal, which is a social connection for individuals with shared experiences. At the Memory Cafe, you can just be yourself without worrying about remembering or forgetting. Theme: Parker Symphony Woodwind Quintet Performance Description: Join us for an afternoon full of music by the Parker Symphony Woodwind Quintet! The Parker Symphony Woodwind Quintet is made up of members of the Parker Symphony Orchestra, who have performed around the Denver Metro area, including on stage at the PACE Center. The members of the group are: Lisa Meltzer - Flute Michael Vigliotti - Oboe Robert Nuñez - Clarinet Sue Miller-Curley - French Horn Tim Hoyman - Bassoon Parker Symphony Orchestra is a volunteer community orchestra that performs at the PACE center in Parker, Colorado, from October to May. Founded in 1994, our 2026-2027 season will mark our 33rd year. Formerly the South Suburban Community Orchestra, we became the Parker Symphony Orchestra in 2011. Our mission is to perform orchestral music that will educate, entertain, and inspire the people of Parker, our musicians, and the surrounding Denver-area communities. The PSO presents many great classical works every season. In the past 3 seasons, we have featured Beethoven’s Violin Concerto with Yumi Hwang-Williams (Concertmaster of the Colorado Symphony) as soloist, Tchaikovsky’s Fifth Symphony, Dvorak’s famous 9th Symphony, “From the New World”, Aaron Copland’s “Appalachian Spring”, Florence Price’s Symphony #1, George Gershwin’s “American in Paris”, as well as his “Rhapsody in Blue” featuring Katie Mahan as soloist. This program is designed specifically for individuals with memory loss or dementia and their care partner or family members. Attendance by groups is not part of our program model. If you are a service provider and would like to bring 3 or more people, please email olderadults@denverlibrary.org at least 2 business days before the program and we will let you know if we are able accommodate your group.",
+      "start": "2026-12-22T13:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/14959428",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tween Hangout: Takeover",
+      "description": "Claim the teen area for a special hangout! Meet other tweens and make new friends in a fun, welcoming space.",
+      "start": "2026-12-22T14:00:00",
+      "location": "Hadley Teen Space",
+      "url": "https://denverlibrary.libcal.com/event/15893363",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
+      "start": "2026-12-22T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15801137",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-22T16:00:00",
+      "url": "https://denverlibrary.libcal.com/event/15822747",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Preserving Legacies - Oral Histories",
+      "description": "Join us for a special conversation with preservation experts just before Kwanzaa to learn tips and receive personalized advice for creating and safeguarding treasured family oral history recordings, ensuring your family's stories remain vibrant for generations to come. Note: This Preserving Legacies program is occurring a week earlier than the normally scheduled last Tuesday of even months.",
+      "start": "2026-12-22T18:00:00",
+      "location": "Blair-Caldwell Archive and Research Room, Floor 2",
+      "url": "https://denverlibrary.libcal.com/event/16682522",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime at Washington Park Recreational Center",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups at the Washington Park Recreational Center.",
+      "start": "2026-12-23T10:00:00",
+      "location": "Washington Park Rec Center",
+      "url": "https://denverlibrary.libcal.com/event/18055916",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-23T10:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15624128",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-23T10:30:00",
+      "location": "Montbello Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16063065",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Move to the Music",
+      "description": "Join us for a high-energy, imagination-filled experience that encourages kids to express themselves while building coordination, listening skills, and having fun! Geared toward ages 3-8, but siblings, friends, and caregivers of all ages are welcome to join the fun.",
+      "start": "2026-12-23T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15824666",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Los niños crean / Kids Create",
+      "description": "Este programa se ofrece en español inglés. Construye, crea y diseña con amigos usando materiales de arte y construcción. Prueba nuevas ideas y comparte tus creaciones en un espacio divertido y amigable. Se proporcionarán todos los materiales. Todos los niños son bienvenidos bajo la supervisión de un adulto. --- This program is offered in Spanish and English. Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space. All materials will be provided. All kids are welcome with adult supervision.",
+      "start": "2026-12-23T15:30:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17277518",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teen Writing Workshop",
+      "description": "Love to write? Join Denver Writes every second and fourth Wednesday of each month to meet other writers, create, and share your stories. Drop in any time or attend each week! Ideal for ages 13-18.",
+      "start": "2026-12-23T16:00:00",
+      "location": "Woodbury Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16280615",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime at Night!",
+      "description": "We are open late on Wednesdays, so let's get together for storytime! Bring your pajamas, stuffies, and add something new to your bedtime routine. Join us at NIGHT for stories, songs, rhymes and fun for children, 0-5 years old. and their grownups.",
+      "start": "2026-12-23T18:00:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17277433",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED - Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups. Stay to play and socialize afterwards!",
+      "start": "2026-12-24T10:15:00",
+      "location": "Park Hill Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15687874",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "(CANCELLED) Cuentacuentos para la familia",
+      "description": "Cuentos, canciones, rimas y diversión para adultos mayores, niños de todas las edades, y sus padres o sus cuidadores.",
+      "start": "2026-12-24T10:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15704748",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELED/CANCELADO Cuentacuentos para la familia",
+      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores.",
+      "start": "2026-12-24T10:30:00",
+      "location": "Lena Archuleta Community Room",
+      "url": "https://denverlibrary.libcal.com/event/16191905",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "(CANCELLED) Niños Creativos",
+      "description": "Niños y sus familias explorarán nuevos materiales y crearán juntos. Ideal para edades desde el nacimiento hasta los 5 años.",
+      "start": "2026-12-24T11:00:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/17789640",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELED: Kids Create",
+      "description": "This event is canceled. Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-24T15:30:00",
+      "location": "Ross-Cherry Creek Basement Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15669666",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Explore: Saturday Morning Cartoons",
+      "description": "We are so back! Come in your PJs and enjoy some cereal while we watch cartoons from different decades every last Saturday of the month. This month, we are watching holiday specials from different backgrounds: Lloyd in Space (2001), Community (2009), and Rugrats (1991). From 11 am -12 pm in the Project Garage. For ages 13-19 years old.",
+      "start": "2026-12-26T11:00:00",
+      "location": "Central Teen Library",
+      "url": "https://denverlibrary.libcal.com/event/17489878",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0–18 months and their grown ups.",
+      "start": "2026-12-26T11:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/16943108",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Denver Zine Library Zine Club",
+      "description": "The Denver Zine club meets monthly at the Bob Ragland Branch on the last Saturday of every month from 3-4:30 PM. Each session, we collaborate on a community zine and chat about all things creative and zine-related. Whether you’re a seasoned zinester or just getting started, stop by—we’d love to see you there!",
+      "start": "2026-12-26T15:00:00",
+      "location": "Bob Ragland Community Room B",
+      "url": "https://denverlibrary.libcal.com/event/16501915",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
+      "start": "2026-12-27T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15861460",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-27T16:00:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15903966",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-28T10:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15851401",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "CANCELLED Family Storytime",
+      "description": "This event has been cancelled. Stories, songs, rhymes and fun for children from 0-5 years old and their grownups. .",
+      "start": "2026-12-29T10:30:00",
+      "location": "Ross-Phyllis Bigpond Main Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17021819",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cuentacuentos para la familia / Quédense a jugar",
+      "description": "Cuentos, canciones, rimas y diversión para niños de todas las edades, y sus padres o sus cuidadores. Este programa se ofrece en español. Se invita a las familias a quedarse después del tiempo del cuento y jugar. Todas las familias son bienvenidas.",
+      "start": "2026-12-29T11:30:00",
+      "location": "Westwood Open Program Area",
+      "url": "https://denverlibrary.libcal.com/event/17274637",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Memory Cafe: Air Dry Clay Sculpting",
+      "description": "Memory Cafe is a fun place to socialize, relax, and engage with people experiencing memory loss and other cognitive changes along with their friends, families, and care partners. Each cafe has a focus—such as music or art—to facilitate the main goal, which is a social connection for individuals with shared experiences. At the Memory Cafe, you can just be yourself without worrying about remembering or forgetting. Theme: Air Dry Clay Sculpting Description: Let's play with air dry clay! During this workshop, you will learn some basic ways to manipulate the materials of air dry clay to create one-of-a-kind sculptures that you can take home. This program is designed specifically for individuals with memory loss or dementia and their care partner or family members. Attendance by groups is not part of our program model. If you are a service provider and would like to bring 3 or more people, please email olderadults@denverlibrary.org at least 2 business days before the program and we will let you know if we are able accommodate your group.",
+      "start": "2026-12-29T13:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/14959426",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tour Central Library",
+      "description": "Join us any Tuesday for a guided tour of the Central Library. Learn about its architecture and visit public places you may not find on your own. Have you ever wondered about the white \"ribbon\" on the grand staircase or the giant wooden sculpture on level 5? What about the fossils hidden in plain sight? Join the tour and find out all about it! Duration: Tour is approximately an hour and a half and includes constant walking, standing, and using the elevators or stairs. Group Size: Space is limited. Please plan to arrive early, tours start promptly at the given time and late arrivals cannot be accommodated. Where to Meet : Meet in the center of the main hall on level 1, by the couch circle (see photo). Parking: Please note that there is no free parking near Central. The Cultural Center Complex Garage provides hourly parking for a fee. If you require any mobility accommodations or would like to schedule a group tour for 5+ people, please request a tour using this form .",
+      "start": "2026-12-29T13:30:00",
+      "url": "https://denverlibrary.libcal.com/event/16074767",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tween Hangout: Takeover",
+      "description": "Claim the teen area for a special hangout! Meet other tweens and make new friends in a fun, welcoming space.",
+      "start": "2026-12-29T14:00:00",
+      "location": "Hadley Teen Space",
+      "url": "https://denverlibrary.libcal.com/event/15893364",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes and fun for kids ages 0-5 years and their grown ups.",
+      "start": "2026-12-29T15:30:00",
+      "location": "Central Children's Library",
+      "url": "https://denverlibrary.libcal.com/event/15801138",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Create",
+      "description": "Build, make, and create with friends using art and building materials. Try new ideas and share your creations in a fun, friendly space.",
+      "start": "2026-12-29T16:00:00",
+      "url": "https://denverlibrary.libcal.com/event/15822748",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Stories, songs, rhymes and fun for babies ages 0-18 months and their grown ups.",
+      "start": "2026-12-30T10:30:00",
+      "location": "Virginia Village Mead Community Room",
+      "url": "https://denverlibrary.libcal.com/event/15624129",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Family Storytime",
+      "description": "Stories, songs, rhymes, and fun for children from 0-5 years old and their grownups.",
+      "start": "2026-12-30T10:30:00",
+      "url": "https://denverlibrary.libcal.com/event/18085865",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Learning Lab: Dynamic Movement",
+      "description": "Explore early learning activities beyond traditional storytimes! Weekly experiential programming focusing on art, STEM, movement, fun and more. This week: Explore body movement using colorful movement mats designed to encourage gross motor skills and imaginative play. Children will have the opportunity to engage with peers while developing body awareness. All activities are suitable for children from birth through preschool with their caregivers.",
+      "start": "2026-12-30T10:30:00",
+      "location": "Montbello Community Room",
+      "url": "https://denverlibrary.libcal.com/event/17657606",
+      "sourceName": "Denver Public Library",
+      "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens Create: Candle Making",
+      "description": "Learn how to make candles from scratch! We'll provide wax, dyes, scents, and decorations. Get creative with other creative teens in a safe & casual environment to make your own masterpiece or just experiment. Ideal for ages 13-19!",
+      "start": "2026-12-30T15:00:00",
+      "location": "Central Teen Library",
+      "url": "https://denverlibrary.libcal.com/event/17853067",
       "sourceName": "Denver Public Library",
       "sourceUrl": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "extractor": "rss"

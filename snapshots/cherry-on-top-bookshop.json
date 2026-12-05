@@ -1,35 +1,17 @@
 {
   "source": "Cherry On Top Bookshop",
   "sourceUrl": "https://luma.com/user/cotevents",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 9,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 10,
   "events": [
-    {
-      "title": "Merry & Cherry Holiday Festival",
-      "start": "2026-11-27T10:00:00",
-      "end": "2026-11-30T18:00:00",
-      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
-      "url": "https://luma.com/wkcltqxi",
-      "sourceName": "Cherry On Top Bookshop",
-      "sourceUrl": "https://luma.com/user/cotevents",
-      "extractor": "luma"
-    },
-    {
-      "title": "Lace & Lilies Wreath Workshop",
-      "start": "2026-12-03T18:00:00",
-      "end": "2026-12-03T19:30:00",
-      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
-      "url": "https://luma.com/valc5tur",
-      "sourceName": "Cherry On Top Bookshop",
-      "sourceUrl": "https://luma.com/user/cotevents",
-      "extractor": "luma"
-    },
     {
       "title": "Cherry Crafty Club: Glitzy Christmas Trees!",
       "start": "2026-12-07T17:30:00",
       "end": "2026-12-07T19:00:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/mf7i1e4w",
+      "soldOut": false,
+      "seatsRemaining": 15,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -40,6 +22,8 @@
       "end": "2026-12-08T19:00:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/o2sv3j59",
+      "soldOut": false,
+      "seatsRemaining": 9,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -50,6 +34,42 @@
       "end": "2026-12-13T17:00:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/ipda89hy",
+      "soldOut": false,
+      "sourceName": "Cherry On Top Bookshop",
+      "sourceUrl": "https://luma.com/user/cotevents",
+      "extractor": "luma"
+    },
+    {
+      "title": "Book Boyfriends' Night at Cherry on Top",
+      "start": "2026-12-21T17:30:00",
+      "end": "2026-12-21T19:30:00",
+      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
+      "url": "https://luma.com/a0ed942n",
+      "soldOut": false,
+      "sourceName": "Cherry On Top Bookshop",
+      "sourceUrl": "https://luma.com/user/cotevents",
+      "extractor": "luma"
+    },
+    {
+      "title": "The Great Book-Off: Best Read of 2026 at Cherry on Top",
+      "start": "2026-12-27T18:30:00",
+      "end": "2026-12-27T20:30:00",
+      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
+      "url": "https://luma.com/xhyb31nl",
+      "soldOut": false,
+      "seatsRemaining": 27,
+      "sourceName": "Cherry On Top Bookshop",
+      "sourceUrl": "https://luma.com/user/cotevents",
+      "extractor": "luma"
+    },
+    {
+      "title": "The Cherry Circle: Celebrating the New Year",
+      "start": "2026-12-30T18:30:00",
+      "end": "2026-12-30T21:00:00",
+      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
+      "url": "https://luma.com/3jz01idn",
+      "soldOut": false,
+      "seatsRemaining": 26,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -60,6 +80,8 @@
       "end": "2027-01-12T00:00:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/qnu0ham1",
+      "soldOut": false,
+      "seatsRemaining": 20,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -70,6 +92,7 @@
       "end": "2027-01-12T00:30:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/n4fooytx",
+      "soldOut": false,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -80,6 +103,7 @@
       "end": "2027-01-12T10:30:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/2e5qr0us",
+      "soldOut": false,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"
@@ -90,6 +114,8 @@
       "end": "2027-01-20T19:30:00",
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/4ygjm047",
+      "soldOut": false,
+      "seatsRemaining": 24,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"

@@ -1,7 +1,7 @@
 {
   "source": "The Romance Section",
   "sourceUrl": "https://www.eventbrite.com/o/the-romance-section-bookstore-120787193927",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
+  "capturedAt": "2026-12-05T03:16:28.760Z",
   "count": 1,
   "events": [
     {
@@ -11,6 +11,7 @@
       "end": "2026-12-09T19:30:00-07:00",
       "location": "1909 9th Street, Boulder, CO 80302",
       "url": "https://www.eventbrite.com/e/queer-romance-book-club-tickets-1997390415501",
+      "soldOut": false,
       "sourceName": "The Romance Section",
       "sourceUrl": "https://www.eventbrite.com/o/the-romance-section-bookstore-120787193927",
       "extractor": "eventbrite"

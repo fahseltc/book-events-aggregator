@@ -1,14 +1,25 @@
 {
   "source": "Spell Books",
   "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
-  "capturedAt": "2026-11-05T23:14:53.385Z",
-  "count": 1,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 2,
   "events": [
     {
-      "title": "A Court of Splintered Harmony Book Club",
-      "start": "2026-11-19T19:00:00",
+      "title": "ACOTAR 7 Release Party (Ticket Only)",
+      "start": "2027-01-11T22:00:00",
       "location": "Spell Books, Denver, CO",
-      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=100016504",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=101119028",
+      "seatsRemaining": 30,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "ACOTAR 7 Release Party (Includes Book)",
+      "start": "2027-01-11T22:00:00",
+      "location": "Spell Books, Denver, CO",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=101119411",
+      "seatsRemaining": 55,
       "sourceName": "Spell Books",
       "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
       "extractor": "acuity"

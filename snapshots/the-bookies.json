@@ -1,58 +1,15 @@
 {
   "source": "The Bookies",
   "sourceUrl": "https://thebookies.com/events",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 15,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 19,
   "events": [
-    {
-      "title": "Drop-In Mah Jongg",
-      "description": "Looking for new friends to play Mah Jongg? Stop by every Wednesday for our drop-in group. No reservations required. All are welcome. 11:30 am social 12-2 pm game play",
-      "start": "2026-11-25T11:30:00",
-      "end": "2026-11-25T14:00:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/5792520261125",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
-      "title": "The Great Holiday Book Fair",
-      "description": "Please join us for our 2nd annual Great Holiday Book Fair! Get your holiday shopping done EARLY and shop LOCAL! More than 25 authors will be in the store signing their books; including children's, YA, and adult fiction authors! We will have a coffee cart on site, fun activities, treats, and raffle prizes throughout the day. Participating authors: Anden Wilder Beth Anderson Bianca Schulze Carmela LaVigna Coyle Cheryl Lock Danielle Kucky Dustin Resch Haven Iverson Heather Preusser Jen Xu & Kate Rhodes Jo Renfro Jolene Gutiérrez Jordyn Jefferson Julie A. Stamm Julie Rowan-Zoch Katie Weaver Kelly Jeffers Lawrence Bub Lynn Becker Megan Duggan Melissa Taylor Nancy Banks Patty Cisneros Prevo Rich Moyer Ryan Rae Harbuck Stan Yan Thane Benson",
-      "start": "2026-11-28T10:00:00",
-      "end": "2026-11-28T14:00:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/6783520261128",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
     {
       "title": "Animal Cracker Story Time",
       "description": "Please join us every Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
-      "start": "2026-11-28T10:30:00",
-      "end": "2026-11-28T11:00:00",
-      "url": "https://thebookies.com/events/360220261128",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
-      "title": "Animal Cracker Story Time",
-      "description": "Please join us every Tuesday and Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
-      "start": "2026-12-01T10:30:00",
-      "end": "2026-12-01T11:00:00",
-      "url": "https://thebookies.com/events/360120261201",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
-      "title": "Denver Writes Creative Writing Club",
-      "description": "Kids and teens, ages 10-16, are invited to Denver Write's Creative Writing Club at the Bookies, Tuesdays at 4:30pm! Drop in, write and create!",
-      "start": "2026-12-01T16:30:00",
-      "end": "2026-12-01T18:30:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/621720261201",
+      "start": "2026-12-05T10:30:00",
+      "end": "2026-12-05T11:00:00",
+      "url": "https://thebookies.com/events/360220261205",
       "sourceName": "The Bookies",
       "sourceUrl": "https://thebookies.com/events",
       "extractor": "bookmanager"
@@ -69,17 +26,6 @@
       "extractor": "bookmanager"
     },
     {
-      "title": "Learn to Play Chess",
-      "description": "The Bookies is happy to host a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free.",
-      "start": "2026-12-05T14:00:00",
-      "end": "2026-12-05T17:00:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/4472220261205",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
       "title": "Sunday Afternoon Book Club",
       "description": "Please join us for The Bookies Sunday Book Club in a relaxed, friendly environment. Held each first Sunday of the month, this is simply a space for book-lovers to gather, share their thoughts, and read good books. Everyone is welcome! December's book is Time of the Child by Niall Williams.",
       "start": "2026-12-06T13:30:00",
@@ -91,9 +37,42 @@
       "extractor": "bookmanager"
     },
     {
+      "title": "Animal Cracker Story Time",
+      "description": "Please join us every Tuesday and Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
+      "start": "2026-12-08T10:30:00",
+      "end": "2026-12-08T11:00:00",
+      "url": "https://thebookies.com/events/360120261208",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Denver Writes Creative Writing Club",
+      "description": "Kids and teens, ages 10-16, are invited to Denver Write's Creative Writing Club at the Bookies, Tuesdays at 4:30pm! Drop in, write and create!",
+      "start": "2026-12-08T16:30:00",
+      "end": "2026-12-08T18:30:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/621720261208",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Drop-In Mah Jongg",
+      "description": "Looking for new friends to play Mah Jongg? Stop by every Wednesday for our drop-in group. No reservations required. All are welcome. 11:30 am social 12-2 pm game play",
+      "start": "2026-12-09T11:30:00",
+      "end": "2026-12-09T14:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/5792520261209",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
       "title": "Memorial Birthday Celebration for Bookies Founder",
-      "description": "Join us as we celebrate the memory of Bookies Bookstore founder, Sue Lubeck. Cake will be served. All are invited. Reservations are not required but can help us with planning.",
-      "start": "2026-12-10T14:00:00",
+      "description": "Join us as we celebrate the memory of Bookies Bookstore founder, Sue Lubeck. Cake will be served. All are invited. In honor of Sue, all purchases from our Teacher Registries will be 10% off on 12/10. Reservations are not required but can help us with planning.",
+      "start": "2026-12-10T14:30:00",
+      "end": "2026-12-10T17:00:00",
       "location": "The Bookies",
       "url": "https://thebookies.com/events/6835420261210",
       "sourceName": "The Bookies",
@@ -123,7 +102,7 @@
     },
     {
       "title": "Sapphic Salon Book Club",
-      "description": "Join us for our sapphic salon book club! We'll be discussing a new book each month. No RSVP needed. Every third Thursday of the month, at 6:30 pm. November's book is Hexcellent Chance to Fall in Love by Ann Rose",
+      "description": "Join us for our sapphic salon book club! We'll be discussing a new book each month. No RSVP needed. Every third Thursday of the month, at 6:30 pm. December's book is Cantoras by Caro De Robertis",
       "start": "2026-12-17T18:30:00",
       "end": "2026-12-17T20:00:00",
       "location": "Bookies Bookstore",
@@ -155,12 +134,78 @@
       "extractor": "bookmanager"
     },
     {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-01-09T14:00:00",
+      "end": "2027-01-09T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6906920270109",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
       "title": "Storytime with author Susan Wroble",
       "description": "Please join us for an evening storytime event as local author Susan Wroble reads her new children's book, The Dawn Chorus: Protecting Birdsong Around the World .",
       "start": "2027-01-27T17:00:00",
       "end": "2027-01-27T18:30:00",
       "location": "The Bookies",
       "url": "https://thebookies.com/events/6833820270127",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-01-30T14:00:00",
+      "end": "2027-01-30T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6906920270130",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-02-20T14:00:00",
+      "end": "2027-02-20T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6906920270220",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-03-06T14:00:00",
+      "end": "2027-03-06T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6907020270306",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-03-27T14:00:00",
+      "end": "2027-03-27T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6907120270327",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Learn to Play Chess",
+      "description": "The Bookies hosts a chess meetup with David Costantino for people of all ages and levels. Never played chess before? Come learn to play! Already play? Come make new friends who love the game! Beginner lessons are $10 and registration is required. Experienced players can play casual or blitz games for free . Upcoming 2027 meetups: Jan 9 Jan 30 Feb 20 March 6 March 27 April 10",
+      "start": "2027-04-10T14:00:00",
+      "end": "2027-04-10T17:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/6907220270410",
       "sourceName": "The Bookies",
       "sourceUrl": "https://thebookies.com/events",
       "extractor": "bookmanager"

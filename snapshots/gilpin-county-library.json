@@ -1,41 +1,9 @@
 {
   "source": "Gilpin County Library",
   "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
+  "capturedAt": "2026-12-05T03:16:28.760Z",
   "count": 345,
   "events": [
-    {
-      "title": "Halloween Storytime",
-      "description": "Join us for a special Halloween Storytime! We’ll read some of our favorite Halloween books and have a special trick-or-treat around the library. Children are encouraged to come dressed in their Halloween costumes!",
-      "start": "2026-10-28T10:00:00",
-      "end": "2026-10-28T11:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/70/1793203200000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Estate Planning Basics: Making Sure Your Assets Pass On to the Right People",
-      "description": "Most people make the mistake of believing that an Estate Plan is only necessary for the wealthy. But if you have any assets, property, or possessions, and if you don’t want the state to make decisions for you, Estate Planning is essential. The Estate Planning principles that are covered in this forum are things you can do on your OWN to ensure your assets are transferred to the right individuals. Below are important questions and topics that will be covered in this class – * How You Can Do This On Your Own * The Benefits of Estate Planning * What is a Will * What is Probate * How to Set Up Beneficiaries on Accounts & Property * Should I Establish a Trust",
-      "start": "2026-10-28T18:00:00",
-      "end": "2026-10-28T19:00:00",
-      "url": "https://tockify.com/library.gilpin/detail/60/1793232000000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Family Movie & Halloween Party",
-      "description": "Celebrate Halloween with us at the library! Wear your costume and join us for crafts and candy starting at 4 PM, followed by \"PAW Patrol: The Dino Movie\" (PG) at 4:30 PM. Bring a blanket and pillow, and enjoy free popcorn during the movie! Synopsis: The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island. 1h 29m. Free and open to all families.",
-      "start": "2026-10-30T16:00:00",
-      "end": "2026-10-30T18:30:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/145/1793397600000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
     {
       "title": "Free Build! with LEGO",
       "description": "Drop in to create and play! Kids can let their imaginations run free while they construct their own creations using LEGO bricks. Children under 8 years old must be accompanied by an adult. All materials are provided. LEGO bricks and creations will remain in the library after each program. 2 - 4 PM",
@@ -125,7 +93,7 @@
       "extractor": "ical"
     },
     {
-      "title": "Lunch Hour Book Discussion",
+      "title": "**Cancelled** Lunch Hour Book Discussion",
       "description": "Taking inspiration from his mother’s own Red Cross service, Luis Alberto Urrea has delivered an overlooked story of women’s heroism in World War II. With its affecting and uplifting portrait of friendship and valor in harrowing circumstances. Copies will be available at the Circulation desk. Please contact Jen Matthews at mailto:jmatthews@gilpincounty.org jmatthews@gilpincounty.org mailto:jmatthews@gilpincounty.org with any questions about this book club.",
       "start": "2026-12-03T12:30:00",
       "end": "2026-12-03T13:30:00",
@@ -219,6 +187,17 @@
       "end": "2027-01-21T18:30:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA, https://zoom.us/meeting/register/CpuAD5OCQa6txWRzTwQi-g#/registration",
       "url": "https://tockify.com/library.gilpin/detail/82/1800576000000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Lunch Hour Book Discussion",
+      "description": "Nigerian author Chimamanda Ngozi Adichie tells the story of Ifemelu and Obinze, young lovers separated by migration who navigate race, identity, and belonging across Nigeria, the United States, and the United Kingdom before reconnecting years later. Copies will be available at the Circulation desk. Please contact Jen Matthews at mailto:jmatthews@gilpincounty.org jmatthews@gilpincounty.org mailto:jmatthews@gilpincounty.org with any questions about this book club.",
+      "start": "2027-01-27T12:30:00",
+      "end": "2027-01-27T13:30:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/162/1801078200000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
@@ -3734,6 +3713,28 @@
       "end": "2031-11-19T11:00:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
       "url": "https://tockify.com/library.gilpin/detail/70/1952874000000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Children's Storytime",
+      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
+      "start": "2031-11-26T10:00:00",
+      "end": "2031-11-26T11:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/70/1953478800000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Children's Storytime",
+      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
+      "start": "2031-12-03T10:00:00",
+      "end": "2031-12-03T11:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/70/1954083600000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"

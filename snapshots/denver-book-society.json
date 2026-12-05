@@ -1,42 +1,9 @@
 {
   "source": "Denver Book Society",
   "sourceUrl": "https://thedenverbooksociety.com/events",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 15,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 14,
   "events": [
-    {
-      "title": "To Be Perfectly Queer Book Club",
-      "description": "A queer book club. This month we are discussing the contemporary lit \"Palaver\", by Bryan Washington. Come grab coffee/wine and chat!",
-      "start": "2026-11-22T16:00:00-07:00",
-      "end": "2026-11-22T18:00:00-07:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
-      "url": "https://www.eventbrite.com/e/to-be-perfectly-queer-book-club-tickets-2004039878223",
-      "sourceName": "Denver Book Society",
-      "sourceUrl": "https://www.eventbrite.com/e/to-be-perfectly-queer-book-club-tickets-2004039878223",
-      "extractor": "jsonld"
-    },
-    {
-      "title": "Live Music - sara & aaron",
-      "description": "Come on out to hear this Denver duo, with their many instruments, whimsical covers, & delightful originals!",
-      "start": "2026-11-28T17:00:00-07:00",
-      "end": "2026-11-28T19:00:00-07:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
-      "url": "https://www.eventbrite.com/e/live-music-sara-aaron-tickets-2004553811411",
-      "sourceName": "Denver Book Society",
-      "sourceUrl": "https://www.eventbrite.com/e/live-music-sara-aaron-tickets-2004554047116",
-      "extractor": "jsonld"
-    },
-    {
-      "title": "DBS Run Club",
-      "description": "Join us for a 3 mile run around City Park, then hang out with coffee and books at the store. All paces are welcome!",
-      "start": "2026-11-29T09:00:00-07:00",
-      "end": "2026-11-29T10:00:00-07:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
-      "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
-      "sourceName": "Denver Book Society",
-      "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203625021",
-      "extractor": "jsonld"
-    },
     {
       "title": "DBS x DCPA: Don't Let the Pigeon Drive the Bus 2nd Event",
       "description": "Join us for a lively story time featuring a reading of Mo Willems' beloved book and a special meet-and-greet with the Pigeon himself.",
@@ -55,8 +22,21 @@
       "end": "2026-12-06T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203626024",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "DBS Winter Gathering",
+      "description": "Share drinks & hors d'oeuvres with us to celebrate the season. Ticket includes 1 drink ticket 20% off all purchases!",
+      "start": "2026-12-07T18:00:00-07:00",
+      "end": "2026-12-07T20:00:00-07:00",
+      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
+      "url": "https://www.eventbrite.com/e/dbs-winter-gathering-tickets-2004620462767",
+      "soldOut": true,
+      "sourceName": "Denver Book Society",
+      "sourceUrl": "https://www.eventbrite.com/e/dbs-winter-gathering-tickets-2004620462767",
       "extractor": "jsonld"
     },
     {
@@ -66,6 +46,7 @@
       "end": "2026-12-09T19:30:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/abolitionist-book-club-part-ii-tickets-2003710807965",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/abolitionist-book-club-part-ii-tickets-2003710807965",
       "extractor": "jsonld"
@@ -77,6 +58,7 @@
       "end": "2026-12-12T12:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-x-dcpa-a-christmas-carol-tickets-2001035143982",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-x-dcpa-a-christmas-carol-tickets-2001035143982",
       "extractor": "jsonld"
@@ -88,6 +70,7 @@
       "end": "2026-12-13T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203588913",
       "extractor": "jsonld"
@@ -99,6 +82,7 @@
       "end": "2026-12-13T22:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203614991",
       "extractor": "jsonld"
@@ -110,6 +94,7 @@
       "end": "2026-12-15T19:30:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/fiction-book-club-never-whistle-at-night-tickets-2004963506821",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/fiction-book-club-never-whistle-at-night-tickets-2004963506821",
       "extractor": "jsonld"
@@ -121,6 +106,7 @@
       "end": "2026-12-17T19:30:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/philosophy-book-club-the-symposium-tickets-2004531961056",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/philosophy-book-club-the-symposium-tickets-2004531961056",
       "extractor": "jsonld"
@@ -132,6 +118,7 @@
       "end": "2026-12-20T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203589916",
       "extractor": "jsonld"
@@ -143,6 +130,7 @@
       "end": "2026-12-27T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203590919",
       "extractor": "jsonld"
@@ -154,6 +142,7 @@
       "end": "2027-01-03T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203591922",
       "extractor": "jsonld"
@@ -165,8 +154,21 @@
       "end": "2027-01-12T00:30:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/acotar-7-midnight-release-party-with-denver-book-society-tickets-2004965576010",
+      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/acotar-7-midnight-release-party-with-denver-book-society-tickets-2004965576010",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "To Be Perfectly Queer Book Club",
+      "description": "A queer book club. This month we are discussing the lesbian cannibal nun book 'The Starving Saints' by Caitlin Starling.",
+      "start": "2027-01-17T16:00:00-07:00",
+      "end": "2027-01-17T18:00:00-07:00",
+      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
+      "url": "https://www.eventbrite.com/e/to-be-perfectly-queer-book-club-tickets-2005493271361",
+      "soldOut": false,
+      "sourceName": "Denver Book Society",
+      "sourceUrl": "https://www.eventbrite.com/e/to-be-perfectly-queer-book-club-tickets-2005493271361",
       "extractor": "jsonld"
     }
   ]

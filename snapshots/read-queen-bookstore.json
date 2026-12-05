@@ -1,31 +1,9 @@
 {
   "source": "Read Queen Bookstore",
   "sourceUrl": "https://thereadqueen.com/events/",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 4,
+  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "count": 2,
   "events": [
-    {
-      "title": "Closed on Thanksgiving Day",
-      "description": "We’ll be closed on Thanksgiving Day.We will reopen on Friday, November 27th. Happy Thanksgiving!",
-      "start": "2026-11-26T07:00:00",
-      "end": "2026-11-26T19:00:00",
-      "location": "Read Queen Bookstore — 129 North Harrison Avenue, LAFAYETTE, CO, 80026",
-      "url": "https://thereadqueen.com/event/1854/",
-      "sourceName": "Read Queen Bookstore",
-      "sourceUrl": "https://thereadqueen.com/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Chai-der Monday",
-      "description": "Instead of Cyber Monday, let’s do Chai-der Monday!",
-      "start": "2026-11-30T07:00:00",
-      "end": "2026-11-30T19:00:00",
-      "location": "Read Queen Bookstore — 129 North Harrison Avenue, LAFAYETTE, CO, 80026",
-      "url": "https://thereadqueen.com/event/chai-der-monday/",
-      "sourceName": "Read Queen Bookstore",
-      "sourceUrl": "https://thereadqueen.com/events/",
-      "extractor": "tribe"
-    },
     {
       "title": "Closing early Dec 6th",
       "description": "We love our lil’ family here at the Bookstore! We will close at 5pm on Sunday, Dec 6th for our annual Staff Holiday Party. Happy Holidays!",
