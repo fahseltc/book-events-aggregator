@@ -1,138 +1,9 @@
 {
   "source": "Wolverine Farm Publick House",
   "sourceUrl": "https://www.wolverinefarm.org/events/",
-  "capturedAt": "2026-11-26T04:26:06.843Z",
-  "count": 69,
+  "capturedAt": "2026-12-09T04:25:28.764Z",
+  "count": 56,
   "events": [
-    {
-      "title": "Wolverine Farm Happy Hour 4-6pm (Wednesdays + Fridays)",
-      "description": "Happy hour!! $10 for a panini and can of beer, NA, or cider",
-      "start": "2026-11-25T16:00:00",
-      "end": "2026-11-25T18:00:00",
-      "url": "https://www.wolverinefarm.org/event/wolverine-farm-happy-hour-4-6pm-wednesdays-fridays-33/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Happy Thanksgiving!",
-      "description": "Wolverine Farm Letterpress & Publick House is closed to celebrate the holiday with our friends and family. Happy Thanksgiving!",
-      "start": "2026-11-26T00:00:00",
-      "end": "2026-11-26T00:00:00",
-      "url": "https://www.wolverinefarm.org/event/happy-thanksgiving-2026-11-26/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Wolverine Farm Happy Hour 4-6pm (Wednesdays + Fridays)",
-      "description": "Happy Hour at Wolverine!! $10 for a panini and can of beer, NA, or Cider.",
-      "start": "2026-11-27T16:00:00",
-      "end": "2026-11-27T18:00:00",
-      "url": "https://www.wolverinefarm.org/event/wolverine-farm-happy-hour-4-6pm-wednesdays-fridays-34/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Dead Pen Drawing Club",
-      "description": "Join us weekly on Monday nights at 6pm for Dead Pen Drawing Club.",
-      "start": "2026-11-30T18:00:00",
-      "end": "2026-11-30T21:00:00",
-      "url": "https://www.wolverinefarm.org/event/dead-pen-drawing-club-221/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Gulo Gulo Writing Workshop (Free)",
-      "description": "Join the Gulo Gulo Poetry folks in a free writing workshop, every First Tuesday of the month from 6-8pm.",
-      "start": "2026-12-01T18:00:00",
-      "end": "2026-12-01T20:00:00",
-      "url": "https://www.wolverinefarm.org/event/gulo-gulo-writing-workshop-free-46/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Wolverine Farm Happy Hour 4-6pm (Wednesdays + Fridays)",
-      "description": "Happy hour!! $10 for a panini and can of beer, NA, or cider",
-      "start": "2026-12-02T16:00:00",
-      "end": "2026-12-02T18:00:00",
-      "url": "https://www.wolverinefarm.org/event/wolverine-farm-happy-hour-4-6pm-wednesdays-fridays-35/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Residency Concert w/ DVNEHPPY + Friends",
-      "description": "Join us every First Wednesday for live music with our Fall Resident Musician, DVNEHPPY. Residency concerts are meant to encourage collaboration, experimentation, and support our local blooming music scene. Music starts at 6pm, suggested donation is $15-20. DVNEHPPY (pronounced divine-hippy) is a dynamic rap/hip-hop artist based in Fort Collins, CO known for his distinctive fusion of hip-hop, lo-fi, and experimental sounds. Originally born & raised in Houma, Louisiana, his roots are deeply embedded in the Southern Louisiana scene. His new album titled ‘LIFE OF THE PARTY’ showcases an artistic evolution in a more 80’s dance/modern hip-hop music inspired light. . DVNEHPPY’s journey has seen him share the stage with music legends such as Digable Planets, Rebirth Brass Band, Soulja Boy, TWISTA, Slum Village, Cousin Stizz, and Open Mike Eagle along with supporting rising stars like Come Back To Earth (Mac Miller Tribute Band), Dear Silas, Marlon Craft, & Lewsid. He’s also performed at legendary festivals across the country like UMS (Underground Music Showcase), FoCoMX, & Fete Du Void in Louisiana. Catch Divine at the Publick House every First Wednesday: 10/7, 11/4, 12/2",
-      "start": "2026-12-02T18:00:00",
-      "end": "2026-12-02T20:00:00",
-      "url": "https://www.wolverinefarm.org/event/residency-concert-w-dvnehppy-friends-2/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Upstairs Closed 4-6:30pm",
-      "description": "The Upstairs will be closed for a private event. The Downstairs will remain open for business.",
-      "start": "2026-12-03T16:00:00",
-      "end": "2026-12-03T18:30:00",
-      "url": "https://www.wolverinefarm.org/event/upstairs-closed-4-630pm/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Wolverine Farm Happy Hour 4-6pm (Wednesdays + Fridays)",
-      "description": "Happy Hour at Wolverine!! $10 for a panini and can of beer, NA, or Cider.",
-      "start": "2026-12-04T16:00:00",
-      "end": "2026-12-04T18:00:00",
-      "url": "https://www.wolverinefarm.org/event/wolverine-farm-happy-hour-4-6pm-wednesdays-fridays-36/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "First Friday at the Publick House",
-      "start": "2026-12-04T18:00:00",
-      "end": "2026-12-04T21:00:00",
-      "url": "https://www.wolverinefarm.org/event/first-friday-at-the-publick-house-78/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Anti-MFA: A Writing Workshop for the Rest of Us",
-      "description": "1 st Sundays from 1 pm to 4 pm at Wolverine Farm Why should the University get to monopolize knowledge, community, and resources? Why should graduate students and professors have all the fun? If we’re going to become serious writers—if we’re going to succeed—we need to come together on a regular basis to read, discuss, and advance our work. Think of this as a step up from a critique group—something with a bit more commitment, consistency, and intention. Each month, writers will submit work for feedback along with some published work for us to read and discuss. Then, each participant will prepare in whatever way they have the desire or capacity for—reading ahead of time, leaving comments, writing a letter, or just showing up the day of. Whatever we end up doing, the point here is to support each other as a community of writers, and what that support looks like is entirely up to you. # # # Meetings: Please note: while this workshop is poetry focused, all genres are welcome. The more the merrier. You also do not have to be a writer or share your own work to participate. Depending on how many people participate, there may not be enough time for everyone to receive feedback. Schedules will be determined from meeting to meeting. Priority will be given to folks who have not received feedback at a previous meeting. If there are a lot of us, we may end up splitting into smaller groups. We’ll just have to see. If you’re interested in participating, email focopoetlaureate@gmail.com or just show up.",
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T16:00:00",
-      "url": "https://www.wolverinefarm.org/event/anti-mfa-a-writing-workshop-for-the-rest-of-us-2/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Dead Pen Drawing Club",
-      "description": "Join us weekly on Monday nights at 6pm for Dead Pen Drawing Club.",
-      "start": "2026-12-07T18:00:00",
-      "end": "2026-12-07T21:00:00",
-      "url": "https://www.wolverinefarm.org/event/dead-pen-drawing-club-222/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
-      "title": "Tight Knit Fiber Art Meet up",
-      "description": "“Tight Knit is a fun and cozy meet up for all types of fiber artists. Gather around and work on your current projects while gaining inspiration by this ever growing community of fiber folk!”",
-      "start": "2026-12-07T18:00:00",
-      "end": "2026-12-07T20:00:00",
-      "url": "https://www.wolverinefarm.org/event/tight-knit-fiber-art-meet-up-8/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
     {
       "title": "Gulo Gulo Poetry Collective Editing Meet up",
       "description": "Check out the Gulo Gulo edit/critique group, open to all! gulogulopoetry@gmail.com for details",
@@ -364,21 +235,21 @@
       "extractor": "tribe"
     },
     {
-      "title": "Queer Writes",
-      "description": "Queer Writes is an LGBTQ+ writing group in Fort Collins. There will be prompts and activities to help get you started on something new, but you can also bring your own work in-progress (creative writing, your dissertation, or that hard to compose email). Get creative, express yourself, and get feedback if you want it!",
-      "start": "2026-12-28T18:00:00",
-      "end": "2026-12-28T20:00:00",
-      "url": "https://www.wolverinefarm.org/event/queer-writes-36/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
       "title": "Dead Pen Drawing Club",
       "description": "Join us weekly on Monday nights at 6pm for Dead Pen Drawing Club.",
       "start": "2026-12-28T18:00:00",
       "end": "2026-12-28T21:00:00",
       "url": "https://www.wolverinefarm.org/event/dead-pen-drawing-club-225/",
+      "sourceName": "Wolverine Farm Publick House",
+      "sourceUrl": "https://www.wolverinefarm.org/events/",
+      "extractor": "tribe"
+    },
+    {
+      "title": "Queer Writes",
+      "description": "Queer Writes is an LGBTQ+ writing group in Fort Collins. There will be prompts and activities to help get you started on something new, but you can also bring your own work in-progress (creative writing, your dissertation, or that hard to compose email). Get creative, express yourself, and get feedback if you want it!",
+      "start": "2026-12-28T18:00:00",
+      "end": "2026-12-28T20:00:00",
+      "url": "https://www.wolverinefarm.org/event/queer-writes-36/",
       "sourceName": "Wolverine Farm Publick House",
       "sourceUrl": "https://www.wolverinefarm.org/events/",
       "extractor": "tribe"
@@ -433,21 +304,21 @@
       "extractor": "tribe"
     },
     {
-      "title": "Tight Knit Fiber Art Meet up",
-      "description": "“Tight Knit is a fun and cozy meet up for all types of fiber artists. Gather around and work on your current projects while gaining inspiration by this ever growing community of fiber folk!”",
-      "start": "2027-01-04T18:00:00",
-      "end": "2027-01-04T20:00:00",
-      "url": "https://www.wolverinefarm.org/event/tight-knit-fiber-art-meet-up-9/",
-      "sourceName": "Wolverine Farm Publick House",
-      "sourceUrl": "https://www.wolverinefarm.org/events/",
-      "extractor": "tribe"
-    },
-    {
       "title": "Dead Pen Drawing Club",
       "description": "Join us weekly on Monday nights at 6pm for Dead Pen Drawing Club.",
       "start": "2027-01-04T18:00:00",
       "end": "2027-01-04T21:00:00",
       "url": "https://www.wolverinefarm.org/event/dead-pen-drawing-club-226/",
+      "sourceName": "Wolverine Farm Publick House",
+      "sourceUrl": "https://www.wolverinefarm.org/events/",
+      "extractor": "tribe"
+    },
+    {
+      "title": "Tight Knit Fiber Art Meet up",
+      "description": "“Tight Knit is a fun and cozy meet up for all types of fiber artists. Gather around and work on your current projects while gaining inspiration by this ever growing community of fiber folk!”",
+      "start": "2027-01-04T18:00:00",
+      "end": "2027-01-04T20:00:00",
+      "url": "https://www.wolverinefarm.org/event/tight-knit-fiber-art-meet-up-9/",
       "sourceName": "Wolverine Farm Publick House",
       "sourceUrl": "https://www.wolverinefarm.org/events/",
       "extractor": "tribe"

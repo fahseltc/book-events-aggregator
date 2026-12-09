@@ -1,9 +1,18 @@
 // Fetch layer: plain HTTP first, with an optional headless-render fallback
 // behind a lazy interface so the heavy dependency is only required when used.
 
-const DEFAULT_UA =
+// Browser User-Agent for plain HTTP fetches. Shared: tribe.js imports it too.
+// Some hosts filter on the claimed Chrome version, in BOTH directions. Measured
+// Dec 2026 from a home IP:
+//   Chrome/125 and /131: shopatmatter.com -> HTTP 520; burningthroughpages.org
+//     and wolverinefarm.org drop the connection ("fetch failed", UND_ERR_SOCKET).
+//   Chrome/142: edgewaterbooksofcolorado.com -> HTTP 403.
+//   Chrome/138 and /140: all four OK.
+// If a source suddenly fails like that, re-test several versions against the
+// picky hosts above before changing this.
+export const DEFAULT_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
-  '(KHTML, like Gecko) Chrome/125.0 Safari/537.36';
+  '(KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
 
 /**
  * Fetch a URL's HTML over plain HTTP.
