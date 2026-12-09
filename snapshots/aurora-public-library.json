@@ -1,363 +1,14 @@
 {
   "source": "Aurora Public Library",
   "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 500,
   "events": [
     {
-      "title": "Day of the Grinch",
-      "description": "Join us for a grinchy filled day! First 100 children receive a free book!",
-      "start": "2026-12-05T00:00:00",
-      "url": "https://auroraco.libnet.info/event/15723061",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Grinchy Crafts",
-      "description": "Create crafty whozits and whatzits, bobbles and thing-a-majigs! While supplies last.",
-      "start": "2026-12-05T00:00:00",
-      "url": "https://auroraco.libnet.info/event/15723124",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-05T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874474",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-05T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874600",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-05T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874719",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-05T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874319",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-05T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874545",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "All Ages Storytime",
-      "description": "Saturday, December 05 2026 10:15am - 10:45am",
-      "start": "2026-12-05T10:15:00",
-      "url": "https://auroraco.libnet.info/event/15665346",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Grinch Storytime",
-      "description": "Join us for a special reading of \"How the Grinch Stole Christmas!\" Registration opens 11/7 at 12 p.m. and closes 2 hours before the storytime.",
-      "start": "2026-12-05T10:30:00",
-      "url": "https://auroraco.libnet.info/event/15723159",
-      "seatsRemaining": 0,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Pictures with the Grinch",
-      "description": "Get your holiday picture taken with the Grinch!",
-      "start": "2026-12-05T10:30:00",
-      "url": "https://auroraco.libnet.info/event/15723170",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Early Literacy Playgroup",
-      "description": "Join us for a fun playgroup in the youth area.",
-      "start": "2026-12-05T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17605058",
-      "seatsRemaining": 15,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Sewing Certification",
-      "description": "Learn to use a sewing machine safely so you can be certified to reserve one for independent use at Hoffman. Patrons need only attend this certification once.(Ages 15+)",
-      "start": "2026-12-05T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17555784",
-      "seatsRemaining": 0,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "DeLaney Farm Open Day",
-      "description": "Tour the DeLaney Historic District to learn about early Auroras farming history and get in the holiday spirit.",
-      "start": "2026-12-05T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17704962",
-      "seatsRemaining": 145,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Grinch Storytime",
-      "description": "Join us for a special reading of \"How the Grinch Stole Christmas!\" Registration opens 11/7 at 12 p.m. and closes 2 hours before the storytime.",
-      "start": "2026-12-05T11:30:00",
-      "url": "https://auroraco.libnet.info/event/15723161",
-      "seatsRemaining": 0,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Pictures with the Grinch",
-      "description": "Get your holiday picture taken with the Grinch!",
-      "start": "2026-12-05T11:30:00",
-      "url": "https://auroraco.libnet.info/event/15723171",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cozy Cocoa Corner",
-      "description": "Take part in a tiny who-feast with warm drinks and sweet snacks.",
-      "start": "2026-12-05T12:00:00",
-      "url": "https://auroraco.libnet.info/event/15723208",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Visit Santa on the Trolley",
-      "description": "Visit Santa at the museum and take a photo!",
-      "start": "2026-12-05T12:00:00",
-      "url": "https://auroraco.libnet.info/event/17798651",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Grinch Movie",
-      "description": "Get ready for the holidays by watching \"The Grinch\" (PG, 2018)! Unlimited popcorn provided!",
-      "start": "2026-12-05T15:00:00",
-      "url": "https://auroraco.libnet.info/event/15723225",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "English Conversation Class",
-      "description": "Join us weekly every Saturday to practice speaking and listening with others in English. Classes are free and no registration is needed.",
-      "start": "2026-12-05T16:00:00",
-      "url": "https://auroraco.libnet.info/event/14503414",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Centennial House Open Days",
-      "description": "Tour the house while its decorated for the holidays!",
-      "start": "2026-12-06T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17705059",
-      "seatsRemaining": 52,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-07T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874546",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-07T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874320",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-07T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874601",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-07T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874475",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-07T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874720",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Baby Storytime - Ages 0-2",
-      "description": "Sing, read, and rhyme with babies ages 0-24 months and their caregivers.",
-      "start": "2026-12-07T10:30:00",
-      "url": "https://auroraco.libnet.info/event/14511020",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Monday Matinee",
-      "description": "Enjoy some of your favorite classic films with coffee and popcorn.",
-      "start": "2026-12-07T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17510333",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "English Conversation Class",
-      "description": "Join us weekly every Monday to practice speaking and listening with others in English. Classes are free and no registration is needed.",
-      "start": "2026-12-07T16:30:00",
-      "url": "https://auroraco.libnet.info/event/14502441",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874721",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874476",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874547",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874602",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874321",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "MVL Tots Tunes",
-      "description": "Children and caregivers enjoy songs, movement, and musical instruments together.",
-      "start": "2026-12-08T10:30:00",
-      "url": "https://auroraco.libnet.info/event/14511942",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Library For All",
-      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
-      "start": "2026-12-08T10:30:00",
-      "url": "https://auroraco.libnet.info/event/14893881",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Tots Tunes",
-      "description": "Develop early literacy and motor skills through music and movement.",
-      "start": "2026-12-08T10:30:00",
-      "url": "https://auroraco.libnet.info/event/15472239",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tots Tunes",
-      "description": "Come make some music and boogey to dance tunes! For ages 0-6 and their caregivers.",
-      "start": "2026-12-08T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17555311",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Music Playgroup",
-      "description": "Freeform playgroup.",
-      "start": "2026-12-08T11:00:00",
-      "url": "https://auroraco.libnet.info/event/15472262",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "STEAM Club",
-      "description": "Explore science, technology, engineering, art, or math! 12/1 Floor is Lava 12/8 LEGOs & Bee Bots 12/15 Arapahoe 4H: Gift Launcher",
-      "start": "2026-12-08T16:30:00",
-      "url": "https://auroraco.libnet.info/event/15472281",
-      "seatsRemaining": 6,
+      "start": "2026-12-09T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874603",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -366,7 +17,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-09T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874722",
+      "url": "https://auroraco.libnet.info/event/17874548",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -384,15 +35,6 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-09T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874603",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-09T10:00:00",
       "url": "https://auroraco.libnet.info/event/17874477",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
@@ -402,7 +44,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-09T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874548",
+      "url": "https://auroraco.libnet.info/event/17874722",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -439,7 +81,7 @@
       "description": "Join AARP for a presentation about vulnerabilities that scammers try and target, and what you can do to remain vigilant.",
       "start": "2026-12-09T11:00:00",
       "url": "https://auroraco.libnet.info/event/17491439",
-      "seatsRemaining": 33,
+      "seatsRemaining": 31,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -463,16 +105,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Read and Play",
-      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
-      "start": "2026-12-09T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17605003",
-      "seatsRemaining": 15,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Teen Fiber Arts Club",
       "description": "Bring your knitting, crochet, cross stitch, any and all fiber and textile art for an after-school chillout hour! Introduction to knitting and crochet available for beginners.",
       "start": "2026-12-09T16:00:00",
@@ -483,11 +115,11 @@
       "extractor": "rss"
     },
     {
-      "title": "Teen STEAM",
-      "description": "A place for teens to explore science, technology, engineering, art, and math! December: origami animals",
-      "start": "2026-12-09T16:30:00",
-      "url": "https://auroraco.libnet.info/event/15759475",
-      "seatsRemaining": 14,
+      "title": "Read and Play",
+      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
+      "start": "2026-12-09T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17605003",
+      "seatsRemaining": 15,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -508,15 +140,6 @@
       "start": "2026-12-09T16:40:00",
       "url": "https://auroraco.libnet.info/event/17605102",
       "seatsRemaining": 18,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-10T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874723",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -553,6 +176,15 @@
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-10T10:00:00",
       "url": "https://auroraco.libnet.info/event/17874549",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-10T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874723",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -598,7 +230,27 @@
       "description": "Explore STEAM with your preschooler!",
       "start": "2026-12-10T16:00:00",
       "url": "https://auroraco.libnet.info/event/17108564",
-      "seatsRemaining": 8,
+      "seatsRemaining": 4,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Book Gifting Party",
+      "description": "Come wrap gently used books for the bookworm in your life. Decorate the packages with stickers, stamps, and ribbon!",
+      "start": "2026-12-10T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17639450",
+      "seatsRemaining": 13,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Hiring a Contractor",
+      "description": "Get tips on hiring the right contractor from local experts!",
+      "start": "2026-12-10T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17197233",
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -613,21 +265,11 @@
       "extractor": "rss"
     },
     {
-      "title": "Hiring a Contractor",
-      "description": "Get tips on hiring the right contractor from local experts!",
-      "start": "2026-12-10T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17197233",
-      "seatsRemaining": 10,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Book Gifting Party",
-      "description": "Come wrap gently used books for the bookworm in your life. Decorate the packages with stickers, stamps, and ribbon!",
-      "start": "2026-12-10T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17639450",
-      "seatsRemaining": 14,
+      "title": "Haunted Gingerbread Houses",
+      "description": "Make a creepy, candy-covered abode that you can take home and eat!",
+      "start": "2026-12-10T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17630566",
+      "seatsRemaining": 0,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -637,16 +279,6 @@
       "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
       "start": "2026-12-10T16:30:00",
       "url": "https://auroraco.libnet.info/event/17581384",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Haunted Gingerbread Houses",
-      "description": "Make a creepy, candy-covered abode that you can take home and eat!",
-      "start": "2026-12-10T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17630566",
-      "seatsRemaining": 0,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -766,7 +398,7 @@
       "description": "A Cozy Mystery Book Club",
       "start": "2026-12-11T12:00:00",
       "url": "https://auroraco.libnet.info/event/17857780",
-      "seatsRemaining": 13,
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -785,7 +417,7 @@
       "description": "Use a sewing machine, take a 10-minute Cricut slot, or bring a project you're working on and hang out in the Makerspace! For ages 12 and up.",
       "start": "2026-12-11T15:00:00",
       "url": "https://auroraco.libnet.info/event/17290021",
-      "seatsRemaining": 10,
+      "seatsRemaining": 8,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -818,6 +450,16 @@
       "extractor": "rss"
     },
     {
+      "title": "Kasama Market",
+      "description": "Join this free event to shop, eat and celebrate the holidays!",
+      "start": "2026-12-11T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17799457",
+      "seatsRemaining": 199,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "In-Be-TWEEN: Cozy Coloring and Hot Cocoa",
       "description": "Spend a cozy winter evening at the library with coloring and hot cocoa!",
       "start": "2026-12-11T16:00:00",
@@ -837,16 +479,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Kasama Market",
-      "description": "Join this free event to shop, eat and celebrate the holidays!",
-      "start": "2026-12-11T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17799457",
-      "seatsRemaining": 199,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Radio Play: A Christmas Carol",
       "description": "Enjoy different take on everyones favorite Christmas ghost story, Dicken's A Christmas Carol.",
       "start": "2026-12-12T05:30:00",
@@ -859,7 +491,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-12T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874725",
+      "url": "https://auroraco.libnet.info/event/17874606",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -877,7 +509,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-12T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874606",
+      "url": "https://auroraco.libnet.info/event/17874725",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -924,7 +556,7 @@
       "description": "Gain life-saving technical skills with hands-on fire extinguisher training. Browse library resources on emergency response and build self-sufficiency with Aurora Fire.",
       "start": "2026-12-12T11:00:00",
       "url": "https://auroraco.libnet.info/event/15603916",
-      "seatsRemaining": 3,
+      "seatsRemaining": 2,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -964,7 +596,7 @@
       "description": "Title: \"The Haunting of Room 904\" by Erika T. Wurth Location: Cerebral Brewing - 9990 E Colfax Ave, Aurora, CO 80010",
       "start": "2026-12-12T13:00:00",
       "url": "https://auroraco.libnet.info/event/17834734",
-      "seatsRemaining": 13,
+      "seatsRemaining": 12,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1042,15 +674,6 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-14T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874326",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-14T10:00:00",
       "url": "https://auroraco.libnet.info/event/17874607",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
@@ -1060,7 +683,16 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-14T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874481",
+      "url": "https://auroraco.libnet.info/event/17874552",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-14T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874326",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1078,7 +710,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-14T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874552",
+      "url": "https://auroraco.libnet.info/event/17874481",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1133,6 +765,15 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-15T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874608",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-15T10:00:00",
       "url": "https://auroraco.libnet.info/event/17874482",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
@@ -1142,7 +783,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-15T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874553",
+      "url": "https://auroraco.libnet.info/event/17874327",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1160,16 +801,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-15T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874608",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-15T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874327",
+      "url": "https://auroraco.libnet.info/event/17874553",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1261,7 +893,7 @@
       "description": "Explore science, technology, engineering, art, or math! 12/1 Floor is Lava 12/8 LEGOs & Bee Bots 12/15 Arapahoe 4H: Gift Launcher",
       "start": "2026-12-15T16:30:00",
       "url": "https://auroraco.libnet.info/event/15472282",
-      "seatsRemaining": 16,
+      "seatsRemaining": 10,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1271,7 +903,7 @@
       "description": "Four actors perform a live rendition of the classic Charles Dickens story.",
       "start": "2026-12-15T18:30:00",
       "url": "https://auroraco.libnet.info/event/17717286",
-      "seatsRemaining": 2,
+      "seatsRemaining": 3,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1280,7 +912,25 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-16T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874728",
+      "url": "https://auroraco.libnet.info/event/17874609",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-16T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874328",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cozy Craft-A-Day",
+      "description": "Enjoy a different self-paced craft each day in Hoffmans makerspace! - Paper Stars - Paper House Lanterns - Pine Cone Gnomes - Painted Medallions",
+      "start": "2026-12-16T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17555609",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1307,25 +957,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-16T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874609",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cozy Craft-A-Day",
-      "description": "Enjoy a different self-paced craft each day in Hoffmans makerspace! - Paper Stars - Paper House Lanterns - Pine Cone Gnomes - Painted Medallions",
-      "start": "2026-12-16T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17555609",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-16T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874328",
+      "url": "https://auroraco.libnet.info/event/17874728",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1410,16 +1042,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-17T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874729",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-17T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874484",
+      "url": "https://auroraco.libnet.info/event/17874329",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1429,6 +1052,24 @@
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-17T10:00:00",
       "url": "https://auroraco.libnet.info/event/17874610",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-17T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874729",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-17T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874555",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1446,16 +1087,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-17T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874329",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-17T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874555",
+      "url": "https://auroraco.libnet.info/event/17874484",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1501,7 +1133,7 @@
       "description": "Explore STEAM with your preschooler!",
       "start": "2026-12-17T16:00:00",
       "url": "https://auroraco.libnet.info/event/17108565",
-      "seatsRemaining": 11,
+      "seatsRemaining": 6,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1558,16 +1190,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-18T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874556",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Cozy Craft-A-Day",
-      "description": "Enjoy a different self-paced craft each day in Hoffmans makerspace! - Paper Stars - Paper House Lanterns - Pine Cone Gnomes - Painted Medallions",
-      "start": "2026-12-18T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17555611",
+      "url": "https://auroraco.libnet.info/event/17874730",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1585,7 +1208,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-18T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874730",
+      "url": "https://auroraco.libnet.info/event/17874556",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1600,6 +1223,15 @@
       "extractor": "rss"
     },
     {
+      "title": "C.A.F.E. Series: Cancer and Community a Forum for Exchange",
+      "description": "Pull up a chair. Lets talk cancer research together, with CUs Cancer Center.",
+      "start": "2026-12-18T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17322492",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-18T10:00:00",
@@ -1609,10 +1241,10 @@
       "extractor": "rss"
     },
     {
-      "title": "C.A.F.E. Series: Cancer and Community a Forum for Exchange",
-      "description": "Pull up a chair. Lets talk cancer research together, with CUs Cancer Center.",
+      "title": "Cozy Craft-A-Day",
+      "description": "Enjoy a different self-paced craft each day in Hoffmans makerspace! - Paper Stars - Paper House Lanterns - Pine Cone Gnomes - Painted Medallions",
       "start": "2026-12-18T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17322492",
+      "url": "https://auroraco.libnet.info/event/17555611",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1649,7 +1281,7 @@
       "description": "Come enjoy some adult coloring books, coffee, tea and other warm beverages.",
       "start": "2026-12-18T11:00:00",
       "url": "https://auroraco.libnet.info/event/17491579",
-      "seatsRemaining": 15,
+      "seatsRemaining": 14,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1685,7 +1317,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-19T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874486",
+      "url": "https://auroraco.libnet.info/event/17874331",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1703,7 +1335,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-19T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874612",
+      "url": "https://auroraco.libnet.info/event/17874486",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1721,7 +1353,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-19T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874331",
+      "url": "https://auroraco.libnet.info/event/17874612",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1756,21 +1388,21 @@
       "extractor": "rss"
     },
     {
-      "title": "DIY Glitter Jars",
-      "description": "Take a moment to de-stress this holiday season by making a calming glitter jar for yourself or someone else!",
+      "title": "Winter Pirate Circus",
+      "description": "Avast, ye mateys! Join Spoon Circus for a pirate-themed performance followed by hot chocolate and cider.",
       "start": "2026-12-19T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17120063",
-      "seatsRemaining": 3,
+      "url": "https://auroraco.libnet.info/event/17643500",
+      "seatsRemaining": 39,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Winter Pirate Circus",
-      "description": "Avast, ye mateys! Join Spoon Circus for a pirate-themed performance followed by hot chocolate and cider.",
+      "title": "DIY Glitter Jars",
+      "description": "Take a moment to de-stress this holiday season by making a calming glitter jar for yourself or someone else!",
       "start": "2026-12-19T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17643500",
-      "seatsRemaining": 45,
+      "url": "https://auroraco.libnet.info/event/17120063",
+      "seatsRemaining": 1,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1789,25 +1421,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-21T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874487",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-21T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874732",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-21T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874332",
+      "url": "https://auroraco.libnet.info/event/17874558",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1825,7 +1439,25 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-21T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874558",
+      "url": "https://auroraco.libnet.info/event/17874332",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-21T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874732",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-21T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874487",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1852,16 +1484,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-22T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874333",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Season of Giving",
-      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
-      "start": "2026-12-22T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874614",
+      "url": "https://auroraco.libnet.info/event/17874733",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1888,7 +1511,16 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-22T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874733",
+      "url": "https://auroraco.libnet.info/event/17874614",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Season of Giving",
+      "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
+      "start": "2026-12-22T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17874333",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1915,7 +1547,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-23T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874489",
+      "url": "https://auroraco.libnet.info/event/17874615",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1924,7 +1556,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-23T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874560",
+      "url": "https://auroraco.libnet.info/event/17874489",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1942,7 +1574,7 @@
       "title": "Season of Giving",
       "description": "Spread holiday cheer to the Aurora community through Aurora Public Library's Season of Giving, running from November 23rd through December 23rd!",
       "start": "2026-12-23T10:00:00",
-      "url": "https://auroraco.libnet.info/event/17874615",
+      "url": "https://auroraco.libnet.info/event/17874560",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -1972,7 +1604,7 @@
       "description": "Join us for a fun playgroup in the youth area.",
       "start": "2026-12-26T10:30:00",
       "url": "https://auroraco.libnet.info/event/17605069",
-      "seatsRemaining": 15,
+      "seatsRemaining": 14,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2098,15 +1730,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-01-05T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034045",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Storytime",
       "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
       "start": "2027-01-05T10:30:00",
@@ -2203,7 +1826,7 @@
       "description": "A free, monthly gathering for adults grieving a loss, offering connection, support, and moments of warmth along the way.",
       "start": "2027-01-06T10:30:00",
       "url": "https://auroraco.libnet.info/event/17627769",
-      "seatsRemaining": 7,
+      "seatsRemaining": 6,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2213,7 +1836,7 @@
       "description": "Learn the basics of computer use and navigation or improve your skills!",
       "start": "2027-01-06T15:00:00",
       "url": "https://auroraco.libnet.info/event/17835491",
-      "seatsRemaining": 6,
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2233,7 +1856,7 @@
       "description": "Make a Perler bead (or \"melty bead\") project to take home and keep from a multitude of video game or pop culture patterns.",
       "start": "2027-01-06T16:30:00",
       "url": "https://auroraco.libnet.info/event/17857968",
-      "seatsRemaining": 15,
+      "seatsRemaining": 12,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2253,6 +1876,15 @@
       "description": "Blood Drive from 11-4 PM",
       "start": "2027-01-07T09:00:00",
       "url": "https://auroraco.libnet.info/event/17684637",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Clases de Computación Básica",
+      "description": "Renacer Community Development y la biblioteca de Aurora los invita a participar en nuestras clases gratuitas de computación Básica. 8 semanas, una clase por semana.",
+      "start": "2027-01-07T10:00:00",
+      "url": "https://auroraco.libnet.info/event/18119293",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2285,21 +1917,21 @@
       "extractor": "rss"
     },
     {
-      "title": "Teen Advisory Group (TAG)",
-      "description": "Help make teen voices heard at the library while earning volunteer hours! Eat snacks and make new friends too.",
+      "title": "Cookies & Card Games",
+      "description": "A cozy winter social event where we eat cookies and learn silly card games.",
       "start": "2027-01-07T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17104714",
-      "seatsRemaining": 29,
+      "url": "https://auroraco.libnet.info/event/17857980",
+      "seatsRemaining": 15,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Cookies & Card Games",
-      "description": "A cozy winter social event where we eat cookies and learn silly card games.",
+      "title": "Teen Advisory Group (TAG)",
+      "description": "Help make teen voices heard at the library while earning volunteer hours! Eat snacks and make new friends too.",
       "start": "2027-01-07T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17857980",
-      "seatsRemaining": 16,
+      "url": "https://auroraco.libnet.info/event/17104714",
+      "seatsRemaining": 29,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2327,7 +1959,7 @@
       "description": "Come enjoy some adult coloring books, coffee, tea and other warm beverages.",
       "start": "2027-01-08T11:00:00",
       "url": "https://auroraco.libnet.info/event/17749879",
-      "seatsRemaining": 12,
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2346,7 +1978,7 @@
       "description": "Use a sewing machine, take a 10-minute Cricut slot, or bring a project you're working on and hang out in the Makerspace! For ages 12 and up.",
       "start": "2027-01-08T15:00:00",
       "url": "https://auroraco.libnet.info/event/17290022",
-      "seatsRemaining": 11,
+      "seatsRemaining": 9,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2356,15 +1988,6 @@
       "description": "Hang out after school and make new crafts every other week! Open to kids 6-11.",
       "start": "2027-01-08T15:30:00",
       "url": "https://auroraco.libnet.info/event/17817322",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Monthly Art Club",
-      "description": "Make art and socialize at the library! Feel free to bring in any personal projects if youd like to work on that instead.",
-      "start": "2027-01-08T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17778720",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2384,6 +2007,15 @@
       "description": "Stop in for some friendly games of chess! Beginners to masters are welcome. Chess sets are provided.",
       "start": "2027-01-08T16:00:00",
       "url": "https://auroraco.libnet.info/event/17543111",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Monthly Art Club",
+      "description": "Make art and socialize at the library! Feel free to bring in any personal projects if youd like to work on that instead.",
+      "start": "2027-01-08T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17778720",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2418,21 +2050,21 @@
       "extractor": "rss"
     },
     {
-      "title": "Genealogy 101",
-      "description": "Have you always wanted to organize your family tree? Work with the Aurora Genealogical Society to uncover the absolute basics of researching and organizing your family history.",
+      "title": "Adult Dungeons & Dragons",
+      "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-01-09T14:00:00",
-      "url": "https://auroraco.libnet.info/event/17817855",
-      "seatsRemaining": 11,
+      "url": "https://auroraco.libnet.info/event/17765255",
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Adult Dungeons & Dragons",
-      "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
+      "title": "Genealogy 101",
+      "description": "Have you always wanted to organize your family tree? Work with the Aurora Genealogical Society to uncover the absolute basics of researching and organizing your family history.",
       "start": "2027-01-09T14:00:00",
-      "url": "https://auroraco.libnet.info/event/17765255",
-      "seatsRemaining": 6,
+      "url": "https://auroraco.libnet.info/event/17817855",
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2448,19 +2080,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Vision Boards & Planner Party",
-      "description": "Create your 2027 vision board and get some planning in! Supplies provided.",
+      "title": "English Conversation Class",
+      "description": "Practice speaking and listening with others in English. Free walk-in classes.",
       "start": "2027-01-09T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17706596",
+      "url": "https://auroraco.libnet.info/event/17133981",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "English Conversation Class",
-      "description": "Practice speaking and listening with others in English. Free walk-in classes.",
+      "title": "Vision Boards & Planner Party",
+      "description": "Create your 2027 vision board and get some planning in! Supplies provided.",
       "start": "2027-01-09T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17133981",
+      "url": "https://auroraco.libnet.info/event/17706596",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2476,19 +2108,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Baby Storytime",
-      "description": "Sing, read, and rhyme with babies ages 0-23 months and their caregivers.",
+      "title": "Monday Matinee",
+      "description": "Enjoy some of your favorite classic films with coffee and popcorn.",
       "start": "2027-01-11T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17309624",
+      "url": "https://auroraco.libnet.info/event/17641958",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Monday Matinee",
-      "description": "Enjoy some of your favorite classic films with coffee and popcorn.",
+      "title": "Baby Storytime",
+      "description": "Sing, read, and rhyme with babies ages 0-23 months and their caregivers.",
       "start": "2027-01-11T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17641958",
+      "url": "https://auroraco.libnet.info/event/17309624",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2513,15 +2145,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-01-12T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034046",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Tallyn's Reach Library For All",
       "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
       "start": "2027-01-12T10:30:00",
@@ -2531,10 +2154,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Movies & Cocoa",
-      "description": "Enjoy some beloved family films with a cupful of hot chocolate.",
+      "title": "Storytime",
+      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
       "start": "2027-01-12T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17953970",
+      "url": "https://auroraco.libnet.info/event/17420852",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2549,10 +2172,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Storytime",
-      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
+      "title": "Movies & Cocoa",
+      "description": "Enjoy some beloved family films with a cupful of hot chocolate.",
       "start": "2027-01-12T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17420852",
+      "url": "https://auroraco.libnet.info/event/17953970",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2577,20 +2200,20 @@
       "extractor": "rss"
     },
     {
-      "title": "LEGO Club",
-      "description": "Use building blocks to complete a challenge or design your own creation!",
+      "title": "Seed Cleaning",
+      "description": "Join us for a hands-on seed cleaning event to get your newly harvested seeds ready for storage. Seed library will also take returning/donated seeds.",
       "start": "2027-01-12T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17034815",
-      "seatsRemaining": 33,
+      "url": "https://auroraco.libnet.info/event/17535069",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Seed Cleaning",
-      "description": "Join us for a hands-on seed cleaning event to get your newly harvested seeds ready for storage. Seed library will also take returning/donated seeds.",
+      "title": "LEGO Club",
+      "description": "Use building blocks to complete a challenge or design your own creation!",
       "start": "2027-01-12T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17535069",
+      "url": "https://auroraco.libnet.info/event/17034815",
+      "seatsRemaining": 33,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2619,7 +2242,7 @@
       "description": "Decorate miniature treasure chests with all manner of delightful decoupage paper.",
       "start": "2027-01-13T11:00:00",
       "url": "https://auroraco.libnet.info/event/17749875",
-      "seatsRemaining": 12,
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2635,6 +2258,15 @@
       "extractor": "rss"
     },
     {
+      "title": "Stroke Support Gathering",
+      "description": "Join UC Health for a free gathering that is open to anyone that has been affected by a stroke!",
+      "start": "2027-01-13T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17556419",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "Read and Play",
       "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
       "start": "2027-01-13T16:00:00",
@@ -2645,20 +2277,11 @@
       "extractor": "rss"
     },
     {
-      "title": "Stroke Support Gathering",
-      "description": "Join UC Health for a free gathering that is open to anyone that has been affected by a stroke!",
-      "start": "2027-01-13T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17556419",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Sticker Painting",
       "description": "Its like paint-by-numbers, but with stickers. Piece together a picture in this fun and relaxing craft.",
       "start": "2027-01-13T16:30:00",
       "url": "https://auroraco.libnet.info/event/17857986",
-      "seatsRemaining": 11,
+      "seatsRemaining": 8,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2692,11 +2315,21 @@
       "extractor": "rss"
     },
     {
+      "title": "Central Library Teen Alliance: New Year Celebration",
+      "description": "Thursday, January 14 2027 4:30pm - 5:30pm",
+      "start": "2027-01-14T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18125254",
+      "seatsRemaining": 30,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "KPOP Keychain Craft",
       "description": "Meet other KPOP fans, make keychains and buttons, try Korean snacks, and more!",
       "start": "2027-01-14T16:30:00",
       "url": "https://auroraco.libnet.info/event/17857989",
-      "seatsRemaining": 18,
+      "seatsRemaining": 17,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2766,15 +2399,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Art Trading Cards",
-      "description": "Make and trade freestyle or prompted works of miniature art!",
-      "start": "2027-01-15T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17853558",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Chess Club",
       "description": "Stop in for some friendly games of chess! Beginners to masters are welcome. Chess sets are provided.",
       "start": "2027-01-15T16:00:00",
@@ -2789,6 +2413,15 @@
       "start": "2027-01-15T16:00:00",
       "url": "https://auroraco.libnet.info/event/17855676",
       "seatsRemaining": 15,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Art Trading Cards",
+      "description": "Make and trade freestyle or prompted works of miniature art!",
+      "start": "2027-01-15T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17853558",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2837,7 +2470,7 @@
       "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-01-16T14:00:00",
       "url": "https://auroraco.libnet.info/event/17765256",
-      "seatsRemaining": 6,
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2862,10 +2495,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-01-19T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034047",
+      "title": "Tallyn's Reach Library For All",
+      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
+      "start": "2027-01-19T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17844354",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2898,10 +2531,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Library For All",
-      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
-      "start": "2027-01-19T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17844354",
+      "title": "Tallyn's Reach Music Playgroup",
+      "description": "Freeform playgroup.",
+      "start": "2027-01-19T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17348751",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2911,15 +2544,6 @@
       "description": "Following Storytime, join us for a freeform craft or activity during play group time, and connect with other parents and caregivers!",
       "start": "2027-01-19T11:00:00",
       "url": "https://auroraco.libnet.info/event/17420925",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Music Playgroup",
-      "description": "Freeform playgroup.",
-      "start": "2027-01-19T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17348751",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -2939,7 +2563,7 @@
       "description": "Bring in an old t-shirt and turn it into a tote bag! Decorative supplies to follow.",
       "start": "2027-01-19T16:00:00",
       "url": "https://auroraco.libnet.info/event/17855855",
-      "seatsRemaining": 15,
+      "seatsRemaining": 13,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3033,17 +2657,7 @@
       "description": "Make creatures using a special clay that dries quickly into figurines you get to keep.",
       "start": "2027-01-20T16:30:00",
       "url": "https://auroraco.libnet.info/event/17858022",
-      "seatsRemaining": 15,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Nourish & Thrive",
-      "description": "On this episode, we're talking nutrition and energy and making our own protein balls!",
-      "start": "2027-01-20T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17960308",
-      "seatsRemaining": 20,
+      "seatsRemaining": 12,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3054,6 +2668,16 @@
       "start": "2027-01-20T16:30:00",
       "url": "https://auroraco.libnet.info/event/17743119",
       "seatsRemaining": 10,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Nourish & Thrive",
+      "description": "On this episode, we're talking nutrition and energy and making our own protein balls!",
+      "start": "2027-01-20T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17960308",
+      "seatsRemaining": 20,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3129,7 +2753,7 @@
       "description": "Diamond art is like a paint-by-number, but with tiny plastic gems instead of paint. Stop by and make a sparkly keychain or two to keep in this relaxing craft. Plus there will be snacks!",
       "start": "2027-01-21T16:30:00",
       "url": "https://auroraco.libnet.info/event/17858025",
-      "seatsRemaining": 16,
+      "seatsRemaining": 15,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3175,7 +2799,7 @@
       "description": "Come enjoy some adult coloring books, coffee, tea and other warm beverages.",
       "start": "2027-01-22T11:00:00",
       "url": "https://auroraco.libnet.info/event/17749880",
-      "seatsRemaining": 12,
+      "seatsRemaining": 11,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3213,7 +2837,7 @@
       "description": "Use a sewing machine, take a 10-minute Cricut slot, or bring a project you're working on and hang out in the Makerspace! For ages 12 and up.",
       "start": "2027-01-22T15:00:00",
       "url": "https://auroraco.libnet.info/event/17290023",
-      "seatsRemaining": 11,
+      "seatsRemaining": 9,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3318,7 +2942,7 @@
       "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-01-23T14:00:00",
       "url": "https://auroraco.libnet.info/event/17765257",
-      "seatsRemaining": 6,
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3334,19 +2958,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Baby Storytime",
-      "description": "Sing, read, and rhyme with babies ages 0-23 months and their caregivers.",
+      "title": "Monday Matinee",
+      "description": "Enjoy some of your favorite classic films with coffee and popcorn.",
       "start": "2027-01-25T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17309625",
+      "url": "https://auroraco.libnet.info/event/17641940",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Monday Matinee",
-      "description": "Enjoy some of your favorite classic films with coffee and popcorn.",
+      "title": "Baby Storytime",
+      "description": "Sing, read, and rhyme with babies ages 0-23 months and their caregivers.",
       "start": "2027-01-25T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17641940",
+      "url": "https://auroraco.libnet.info/event/17309625",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3399,19 +3023,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-01-26T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034048",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Tots Tunes",
-      "description": "Develop early literacy and motor skills through music and movement.",
+      "title": "Storytime",
+      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
       "start": "2027-01-26T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17348729",
+      "url": "https://auroraco.libnet.info/event/17420854",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3426,6 +3041,15 @@
       "extractor": "rss"
     },
     {
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
+      "start": "2027-01-26T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17348729",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "Tots Tunes: Block & Play",
       "description": "Develop problem-solving and fine motor skills while fostering creativity and imagination! Come play with a variety of blocks and interact with others.",
       "start": "2027-01-26T10:30:00",
@@ -3435,10 +3059,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Storytime",
-      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
-      "start": "2027-01-26T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17420854",
+      "title": "Tallyn's Reach Music Playgroup",
+      "description": "Freeform playgroup.",
+      "start": "2027-01-26T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17348753",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3448,15 +3072,6 @@
       "description": "Following Storytime, join us for a freeform craft or activity during play group time, and connect with other parents and caregivers!",
       "start": "2027-01-26T11:00:00",
       "url": "https://auroraco.libnet.info/event/17420926",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Music Playgroup",
-      "description": "Freeform playgroup.",
-      "start": "2027-01-26T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17348753",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3499,21 +3114,21 @@
       "extractor": "rss"
     },
     {
-      "title": "STEAM Club",
-      "description": "Explore science, technology, engineering, art, or math!",
-      "start": "2027-01-26T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17348803",
-      "seatsRemaining": 20,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Pokemon Creation Station",
       "description": "Make your own Pokemon creature out of clay!",
       "start": "2027-01-26T16:30:00",
       "url": "https://auroraco.libnet.info/event/17855864",
       "seatsRemaining": 18,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "STEAM Club",
+      "description": "Explore science, technology, engineering, art, or math!",
+      "start": "2027-01-26T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17348803",
+      "seatsRemaining": 20,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3537,20 +3152,20 @@
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Learn & Play",
-      "description": "Enjoy educational toys and music as you connect with others!",
-      "start": "2027-01-27T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17348840",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Book Page Blackout Poetry",
       "description": "A classic method to write poems by blacking out all but a few select words from old book pages.",
       "start": "2027-01-27T11:00:00",
       "url": "https://auroraco.libnet.info/event/17750071",
       "seatsRemaining": 8,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Learn & Play",
+      "description": "Enjoy educational toys and music as you connect with others!",
+      "start": "2027-01-27T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17348840",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3589,7 +3204,7 @@
       "description": "Draw or trace a design onto special plastic paper then watch it melt and shrink into a hard plastic keychain you can keep!",
       "start": "2027-01-27T16:30:00",
       "url": "https://auroraco.libnet.info/event/17858055",
-      "seatsRemaining": 15,
+      "seatsRemaining": 12,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3650,16 +3265,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Tinker Tots Workshop",
-      "description": "Explore STEAM with your preschooler!",
-      "start": "2027-01-28T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17349137",
-      "seatsRemaining": 12,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Dungeons & Dragons",
       "description": "Adventure awaits! Join our table and take part in the world's most popular tabletop roleplaying game!",
       "start": "2027-01-28T16:00:00",
@@ -3670,11 +3275,30 @@
       "extractor": "rss"
     },
     {
+      "title": "Tinker Tots Workshop",
+      "description": "Explore STEAM with your preschooler!",
+      "start": "2027-01-28T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17349137",
+      "seatsRemaining": 12,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Adult Writing Group",
+      "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
+      "start": "2027-01-28T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17714547",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "Teen Advisory Group",
       "description": "Advise library staff on what events would be fun for teens while earning volunteer time.",
       "start": "2027-01-28T16:30:00",
       "url": "https://auroraco.libnet.info/event/17858063",
-      "seatsRemaining": 18,
+      "seatsRemaining": 17,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3685,15 +3309,6 @@
       "start": "2027-01-28T16:30:00",
       "url": "https://auroraco.libnet.info/event/17743163",
       "seatsRemaining": 29,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Adult Writing Group",
-      "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
-      "start": "2027-01-28T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17714547",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3717,20 +3332,20 @@
       "extractor": "rss"
     },
     {
-      "title": "Winter Watercolors",
-      "description": "Learn about painting a winter scene and the challenges of painting a snowy landscape.",
+      "title": "Tallyn's Reach Baby Playgroup",
+      "description": "Join a freeform playgroup for babies 23-months-old and younger and their caregivers. Registration is not required for this program.",
       "start": "2027-01-29T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17749987",
-      "seatsRemaining": 0,
+      "url": "https://auroraco.libnet.info/event/17349207",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Baby Playgroup",
-      "description": "Join a freeform playgroup for babies 23-months-old and younger and their caregivers. Registration is not required for this program.",
+      "title": "Winter Watercolors",
+      "description": "Learn about painting a winter scene and the challenges of painting a snowy landscape.",
       "start": "2027-01-29T11:00:00",
-      "url": "https://auroraco.libnet.info/event/17349207",
+      "url": "https://auroraco.libnet.info/event/17749987",
+      "seatsRemaining": 0,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3745,11 +3360,11 @@
       "extractor": "rss"
     },
     {
-      "title": "Read and Play",
-      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
+      "title": "In-Be-TWEEN: Chip Taste Test",
+      "description": "Taste chips from around the world and guess their flavor and where they are from!",
       "start": "2027-01-29T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17855678",
-      "seatsRemaining": 15,
+      "url": "https://auroraco.libnet.info/event/18125394",
+      "seatsRemaining": 30,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3759,6 +3374,16 @@
       "description": "Stop in for some friendly games of chess! Beginners to masters are welcome. Chess sets are provided.",
       "start": "2027-01-29T16:00:00",
       "url": "https://auroraco.libnet.info/event/17543114",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Read and Play",
+      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
+      "start": "2027-01-29T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17855678",
+      "seatsRemaining": 15,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3815,7 +3440,7 @@
       "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-01-30T14:00:00",
       "url": "https://auroraco.libnet.info/event/17765258",
-      "seatsRemaining": 6,
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3830,19 +3455,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Persistence and Grit: Lives of Colorado Women Homesteaders",
-      "description": "An author talk from the author of \"Colorado Women Homesteaders\"",
+      "title": "English Conversation Class",
+      "description": "Practice speaking and listening with others in English. Free walk-in classes.",
       "start": "2027-01-30T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17799283",
+      "url": "https://auroraco.libnet.info/event/17134005",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "English Conversation Class",
-      "description": "Practice speaking and listening with others in English. Free walk-in classes.",
+      "title": "Persistence and Grit: Lives of Colorado Women Homesteaders",
+      "description": "An author talk from the author of \"Colorado Women Homesteaders\"",
       "start": "2027-01-30T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17134005",
+      "url": "https://auroraco.libnet.info/event/17799283",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3866,10 +3491,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-02-02T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034049",
+      "title": "Storytime",
+      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
+      "start": "2027-02-02T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17420855",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
+      "start": "2027-02-02T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17542636",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3893,19 +3527,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Tots Tunes",
-      "description": "Develop early literacy and motor skills through music and movement.",
-      "start": "2027-02-02T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17542636",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Storytime",
-      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
-      "start": "2027-02-02T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17420855",
+      "title": "Safety First: Fire Safety Resources From Aurora Fire Rescue",
+      "description": "Visit Aurora Fire Rescue's Community Risk Reduction table to access valuable resources to help protect your home and family from fire hazards and other emergencies.",
+      "start": "2027-02-02T11:00:00",
+      "url": "https://auroraco.libnet.info/event/18013951",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -3915,15 +3540,6 @@
       "description": "Following Storytime, join us for a freeform craft or activity during play group time, and connect with other parents and caregivers!",
       "start": "2027-02-02T11:00:00",
       "url": "https://auroraco.libnet.info/event/17420927",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Safety First: Fire Safety Resources From Aurora Fire Rescue",
-      "description": "Visit Aurora Fire Rescue's Community Risk Reduction table to access valuable resources to help protect your home and family from fire hazards and other emergencies.",
-      "start": "2027-02-02T11:00:00",
-      "url": "https://auroraco.libnet.info/event/18013951",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4015,15 +3631,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Between the Notes",
-      "description": "Free tutoring on cello, viola, violin, saxophone, trumpet, or french horn from teen players to elementary aged children. Registration required.",
-      "start": "2027-02-03T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17542771",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "Read and Play",
       "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
       "start": "2027-02-03T16:00:00",
@@ -4034,10 +3641,19 @@
       "extractor": "rss"
     },
     {
-      "title": "MVL Kids Craft - February",
-      "description": "Crafts for children ages 6-18 every Wednesday afternoon at Mission Viejo Library.",
+      "title": "Between the Notes",
+      "description": "Free tutoring on cello, viola, violin, saxophone, trumpet, or french horn from teen players to elementary aged children. Registration required.",
+      "start": "2027-02-03T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17542771",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Lunar New Year Craft",
+      "description": "Make paper dragon puppets and decorate scratch art goats.",
       "start": "2027-02-03T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17306225",
+      "url": "https://auroraco.libnet.info/event/18103611",
       "seatsRemaining": 25,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
@@ -4063,19 +3679,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Storytime (MVL)",
-      "description": "Come listen to stories, learn rhymes and sing songs.",
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
       "start": "2027-02-04T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17314783",
+      "url": "https://auroraco.libnet.info/event/17542637",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Tots Tunes",
-      "description": "Develop early literacy and motor skills through music and movement.",
+      "title": "Storytime (MVL)",
+      "description": "Come listen to stories, learn rhymes and sing songs.",
       "start": "2027-02-04T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17542637",
+      "url": "https://auroraco.libnet.info/event/17314783",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4100,10 +3716,10 @@
       "extractor": "rss"
     },
     {
-      "title": "MVL Teen Program - February",
-      "description": "Teen programs every Thursday afternoon at Mission Viejo Library.",
+      "title": "The Amazing Digital Circus Minifigs",
+      "description": "Chat with other The Amazing Digital Circus and/or D&D fans as we try to engineer D&D miniatures of favorite characters using clay, cardboard, generic mini bases and paint pens.",
       "start": "2027-02-04T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17306234",
+      "url": "https://auroraco.libnet.info/event/18103710",
       "seatsRemaining": 20,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
@@ -4229,7 +3845,7 @@
       "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-02-06T14:00:00",
       "url": "https://auroraco.libnet.info/event/17765259",
-      "seatsRemaining": 6,
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4272,6 +3888,16 @@
       "extractor": "rss"
     },
     {
+      "title": "STOP the BLEED",
+      "description": "Learn life-saving skills that can make the difference in an emergency. This hands-on class teaches how to recognize bleeding, apply pressure, pack wounds, and use a tourniquet until help arrives.",
+      "start": "2027-02-08T15:00:00",
+      "url": "https://auroraco.libnet.info/event/18112641",
+      "seatsRemaining": 25,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "English Conversation Class",
       "description": "Practice speaking and listening with others in English. Free walk-in classes.",
       "start": "2027-02-08T16:30:00",
@@ -4281,19 +3907,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Tots Tunes - Ages 2-5",
-      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
-      "start": "2027-02-09T10:15:00",
-      "url": "https://auroraco.libnet.info/event/17034050",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tallyn's Reach Tots Tunes",
-      "description": "Develop early literacy and motor skills through music and movement.",
+      "title": "MVL Tots Tunes",
+      "description": "Children and caregivers enjoy songs, movement, and musical instruments together.",
       "start": "2027-02-09T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17542638",
+      "url": "https://auroraco.libnet.info/event/17312321",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4308,19 +3925,19 @@
       "extractor": "rss"
     },
     {
-      "title": "Tallyn's Reach Library For All",
-      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
       "start": "2027-02-09T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17844357",
+      "url": "https://auroraco.libnet.info/event/17542638",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "MVL Tots Tunes",
-      "description": "Children and caregivers enjoy songs, movement, and musical instruments together.",
+      "title": "Tallyn's Reach Library For All",
+      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
       "start": "2027-02-09T10:30:00",
-      "url": "https://auroraco.libnet.info/event/17312321",
+      "url": "https://auroraco.libnet.info/event/17844357",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4354,15 +3971,6 @@
       "extractor": "rss"
     },
     {
-      "title": "Safety First: Fire Safety Resources From Aurora Fire Rescue",
-      "description": "Visit Aurora Fire Rescue's Community Risk Reduction table to access valuable resources to help protect your home and family from fire hazards and other emergencies.",
-      "start": "2027-02-09T16:00:00",
-      "url": "https://auroraco.libnet.info/event/18013953",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
       "title": "LEGO Club",
       "description": "Use building blocks to complete a challenge or design your own creation!",
       "start": "2027-02-09T16:00:00",
@@ -4373,11 +3981,20 @@
       "extractor": "rss"
     },
     {
+      "title": "Safety First: Fire Safety Resources From Aurora Fire Rescue",
+      "description": "Visit Aurora Fire Rescue's Community Risk Reduction table to access valuable resources to help protect your home and family from fire hazards and other emergencies.",
+      "start": "2027-02-09T16:00:00",
+      "url": "https://auroraco.libnet.info/event/18013953",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
       "title": "Pin Banners",
       "description": "Sew and decorate your own banner to hang collectible pins from. Supplies provided. Ages 8 and older only.",
       "start": "2027-02-09T16:30:00",
       "url": "https://auroraco.libnet.info/event/18094292",
-      "seatsRemaining": 19,
+      "seatsRemaining": 20,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4401,10 +4018,10 @@
       "extractor": "rss"
     },
     {
-      "title": "Between the Notes",
-      "description": "Free tutoring on cello, viola, violin, saxophone, trumpet, or french horn from teen players to elementary aged children. Registration required.",
+      "title": "Stroke Support Gathering",
+      "description": "Join UC Health for a free gathering that is open to anyone that has been affected by a stroke!",
       "start": "2027-02-10T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17542772",
+      "url": "https://auroraco.libnet.info/event/17556513",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4420,10 +4037,20 @@
       "extractor": "rss"
     },
     {
-      "title": "Stroke Support Gathering",
-      "description": "Join UC Health for a free gathering that is open to anyone that has been affected by a stroke!",
+      "title": "Between the Notes",
+      "description": "Free tutoring on cello, viola, violin, saxophone, trumpet, or french horn from teen players to elementary aged children. Registration required.",
       "start": "2027-02-10T16:00:00",
-      "url": "https://auroraco.libnet.info/event/17556513",
+      "url": "https://auroraco.libnet.info/event/17542772",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Lovebird Snack Craft",
+      "description": "Make a nest for a pair of pink Peeps in this tasty snack craft.",
+      "start": "2027-02-10T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18103621",
+      "seatsRemaining": 25,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4434,16 +4061,6 @@
       "start": "2027-02-10T16:30:00",
       "url": "https://auroraco.libnet.info/event/17849743",
       "seatsRemaining": 10,
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "MVL Kids Craft - February",
-      "description": "Crafts for children ages 6-18 every Wednesday afternoon at Mission Viejo Library.",
-      "start": "2027-02-10T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17306226",
-      "seatsRemaining": 25,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4505,20 +4122,30 @@
       "extractor": "rss"
     },
     {
-      "title": "MVL Teen Program - February",
-      "description": "Teen programs every Thursday afternoon at Mission Viejo Library.",
+      "title": "Adult Writing Group",
+      "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
       "start": "2027-02-11T16:30:00",
-      "url": "https://auroraco.libnet.info/event/17306235",
+      "url": "https://auroraco.libnet.info/event/18079279",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Magic Potion Craft",
+      "description": "Using a special rheoscopic fluid that you can see as it swirls, mix together colors and glitter to create something that looks magical.",
+      "start": "2027-02-11T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18103728",
       "seatsRemaining": 20,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Adult Writing Group",
-      "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
+      "title": "Central Library Teen Alliance: Indoor Propogation Boxes",
+      "description": "Join special guest Goddess Carroll in designing propagation boxes!",
       "start": "2027-02-11T16:30:00",
-      "url": "https://auroraco.libnet.info/event/18079279",
+      "url": "https://auroraco.libnet.info/event/18125306",
+      "seatsRemaining": 30,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4565,7 +4192,17 @@
       "description": "Use a sewing machine, take a 10-minute Cricut slot, or bring a project you're working on and hang out in the Makerspace! For ages 12 and up.",
       "start": "2027-02-12T15:00:00",
       "url": "https://auroraco.libnet.info/event/17290024",
-      "seatsRemaining": 11,
+      "seatsRemaining": 9,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Taxes 101: What You Need to Know",
+      "description": "Colorado Legal services will be hosting a presentation on taxes! Join us to learn more about Taxes and if you qualify for free tax preparation.",
+      "start": "2027-02-12T16:00:00",
+      "url": "https://auroraco.libnet.info/event/18008601",
+      "seatsRemaining": 35,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4585,16 +4222,6 @@
       "description": "Make art and socialize at the library! Feel free to bring in any personal projects if youd like to work on that instead.",
       "start": "2027-02-12T16:00:00",
       "url": "https://auroraco.libnet.info/event/17858067",
-      "sourceName": "Aurora Public Library",
-      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
-      "extractor": "rss"
-    },
-    {
-      "title": "Taxes 101: What You Need to Know",
-      "description": "Colorado Legal services will be hosting a presentation on taxes! Join us to learn more about Taxes and if you qualify for free tax preparation.",
-      "start": "2027-02-12T16:00:00",
-      "url": "https://auroraco.libnet.info/event/18008601",
-      "seatsRemaining": 35,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4629,20 +4256,20 @@
       "extractor": "rss"
     },
     {
-      "title": "Adult Dungeons & Dragons",
-      "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
+      "title": "Power Couples Presentation with Chocolate Tasting",
+      "description": "Discover couple goals from Aurora, and then taste chocolate. A great date-night event",
       "start": "2027-02-13T14:00:00",
-      "url": "https://auroraco.libnet.info/event/17765260",
-      "seatsRemaining": 6,
+      "url": "https://auroraco.libnet.info/event/17799367",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
     },
     {
-      "title": "Power Couples Presentation with Chocolate Tasting",
-      "description": "Discover couple goals from Aurora, and then taste chocolate. A great date-night event",
+      "title": "Adult Dungeons & Dragons",
+      "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
       "start": "2027-02-13T14:00:00",
-      "url": "https://auroraco.libnet.info/event/17799367",
+      "url": "https://auroraco.libnet.info/event/17765260",
+      "seatsRemaining": 5,
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"
@@ -4672,6 +4299,393 @@
       "description": "Practice speaking and listening with others in English. Free walk-in classes.",
       "start": "2027-02-13T16:00:00",
       "url": "https://auroraco.libnet.info/event/17134007",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Storytime",
+      "description": "Weekly Storytime for ages 0-8, followed by Learn & Play",
+      "start": "2027-02-16T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17420857",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "MVL Tots Tunes",
+      "description": "Children and caregivers enjoy songs, movement, and musical instruments together.",
+      "start": "2027-02-16T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17312323",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
+      "start": "2027-02-16T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17542640",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Library For All",
+      "description": "A weekly, themed library experience for adults with I/DD and caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
+      "start": "2027-02-16T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17844358",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Music Playgroup",
+      "description": "Freeform playgroup.",
+      "start": "2027-02-16T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17542678",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Learn & Play",
+      "description": "Following Storytime, join us for a freeform craft or activity during play group time, and connect with other parents and caregivers!",
+      "start": "2027-02-16T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17420929",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Safety First: Fire Safety Resources From Aurora Fire Rescue",
+      "description": "Visit Aurora Fire Rescue's Community Risk Reduction table to access valuable resources to help protect your home and family from fire hazards and other emergencies.",
+      "start": "2027-02-16T11:00:00",
+      "url": "https://auroraco.libnet.info/event/18013952",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Herbal Heating Pads",
+      "description": "Use our Makerspace sewing machines to craft your own herbal heating pad for the cold season. Supplies provided.",
+      "start": "2027-02-16T16:00:00",
+      "url": "https://auroraco.libnet.info/event/18098894",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Herbalism Club",
+      "description": "Dig into the wonderful world of herbs! Join Cici and Erin as we explore plants, sip teas, create herbal goodies, and uncover nature-inspired ways to support health and wellness.",
+      "start": "2027-02-16T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17843062",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime - Ages 0-2",
+      "description": "Sing, read, and rhyme with babies ages 0-24 months and their caregivers.",
+      "start": "2027-02-17T10:15:00",
+      "url": "https://auroraco.libnet.info/event/17034531",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Daytime Booklovers Book Club",
+      "description": "Join us the 3rd Wednesday of every month for a lively book discussion. Feb book: The Christie Affair, by Nina de Gramont",
+      "start": "2027-02-17T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17138542",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Learn & Play",
+      "description": "Enjoy educational toys and music as you connect with others!",
+      "start": "2027-02-17T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17542750",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "STOP the Bleed Training",
+      "description": "This hands-on class (with certification) teaches how to recognize and treat life-threatening bleeding until professional help arrives.",
+      "start": "2027-02-17T11:00:00",
+      "url": "https://auroraco.libnet.info/event/18058834",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Read and Play",
+      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
+      "start": "2027-02-17T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17714866",
+      "seatsRemaining": 15,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Between the Notes",
+      "description": "Free tutoring on cello, viola, violin, saxophone, trumpet, or french horn from teen players to elementary aged children. Registration required.",
+      "start": "2027-02-17T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17542773",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Nourish & Thrive",
+      "description": "On this episode, we're discussing sleep and energy and bedtime snacks!",
+      "start": "2027-02-17T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17960432",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Clay Club",
+      "description": "Make creatures using a special clay that dries quickly into figurines you get to keep.",
+      "start": "2027-02-17T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18103632",
+      "seatsRemaining": 25,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Building Readers",
+      "description": "Build up literacy skills from preschool age to third grade with games and interactive learning activities.",
+      "start": "2027-02-17T16:40:00",
+      "url": "https://auroraco.libnet.info/event/17714887",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Toddler Storytime - Ages 2-3",
+      "description": "Develop early literacy skills through reading, singing, and rhyming. Designed for ages 2-3 and their caregivers.",
+      "start": "2027-02-18T10:15:00",
+      "url": "https://auroraco.libnet.info/event/17034637",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Tots Tunes",
+      "description": "Develop early literacy and motor skills through music and movement.",
+      "start": "2027-02-18T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17542641",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Storytime (MVL)",
+      "description": "Come listen to stories, learn rhymes and sing songs.",
+      "start": "2027-02-18T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17314844",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Music Playgroup",
+      "description": "Freeform playgroup.",
+      "start": "2027-02-18T11:00:00",
+      "url": "https://auroraco.libnet.info/event/17542679",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Emotion in Motion",
+      "description": "A fun, interactive class where children explore emotions, build emotional awareness, and discover simple ways to navigate big feelings through art, movement, and play.",
+      "start": "2027-02-18T15:00:00",
+      "url": "https://auroraco.libnet.info/event/18032240",
+      "seatsRemaining": 15,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Adult Writing Group",
+      "description": "Come together with writers of all genres for a weekly writing group. All writing projects welcome! Peer workshop will take place the final Thursday of each month.",
+      "start": "2027-02-18T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18079280",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "How to Survive Getting Poisoned",
+      "description": "Learn about poison from an expert from the Rocky Mountain Poison Center and see if you'd survive in a series of fun quiz games.",
+      "start": "2027-02-18T16:30:00",
+      "url": "https://auroraco.libnet.info/event/18103764",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tots Tunes - Ages 2-5",
+      "description": "Develop early literacy skills through music and movement. Together, you'll dance and move with your child!",
+      "start": "2027-02-19T10:15:00",
+      "url": "https://auroraco.libnet.info/event/17034690",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Coffee & Coloring",
+      "description": "Come enjoy some adult coloring books, coffee, tea and other warm beverages.",
+      "start": "2027-02-19T11:00:00",
+      "url": "https://auroraco.libnet.info/event/18058799",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Mysteries with a Cup of Tea Bookclub",
+      "description": "A Cozy Mystery Book Club",
+      "start": "2027-02-19T12:00:00",
+      "url": "https://auroraco.libnet.info/event/17857820",
+      "seatsRemaining": 20,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tallyn's Reach Library For All",
+      "description": "A weekly, themed library experience for teens with I/DD and their caregivers. Build literacy and life skills through group reading, writing, games, and community knowledge-sharing.",
+      "start": "2027-02-19T14:30:00",
+      "url": "https://auroraco.libnet.info/event/17629048",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Mahjong",
+      "description": "Join us for free open-play Mahjong.",
+      "start": "2027-02-19T16:00:00",
+      "url": "https://auroraco.libnet.info/event/18088271",
+      "seatsRemaining": 16,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Read and Play",
+      "description": "Enjoy a storytime and play with early literacy toys in the youth play space.",
+      "start": "2027-02-19T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17855681",
+      "seatsRemaining": 15,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "All Ages Storytime",
+      "description": "Develop early literacy skills through reading, singing, and rhyming.",
+      "start": "2027-02-20T10:15:00",
+      "url": "https://auroraco.libnet.info/event/17034895",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Black Cowboys of Colorado",
+      "description": "Discover the history of Black cowboys in Colorado and around the world at this presentation by Emmy award winning public historian Acoma Gaither, Associate Curator of Black History at History Colorado",
+      "start": "2027-02-20T10:30:00",
+      "url": "https://auroraco.libnet.info/event/18104611",
+      "seatsRemaining": 40,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Early Literacy Playgroup",
+      "description": "Join us for a fun playgroup in the youth area.",
+      "start": "2027-02-20T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17714803",
+      "seatsRemaining": 15,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Adult Dungeons & Dragons",
+      "description": "Join us for 8 weeks of magic and mystery as we journey through a classic D&D adventure!",
+      "start": "2027-02-20T14:00:00",
+      "url": "https://auroraco.libnet.info/event/17765261",
+      "seatsRemaining": 5,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Library For All: Bingo",
+      "description": "Calling all adults with I/DD and their caregivers! Come play bingo, build connections, and win prizes! Program designed for adults with I/DD, however everyone is welcome!",
+      "start": "2027-02-22T10:00:00",
+      "url": "https://auroraco.libnet.info/event/17778542",
+      "seatsRemaining": 40,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Baby Storytime",
+      "description": "Sing, read, and rhyme with babies ages 0-24 months and their caregivers.",
+      "start": "2027-02-22T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17311216",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Block of the Month",
+      "description": "Every month create a new quilt block! Participants are encouraged to bring their own machine. Ages 13+",
+      "start": "2027-02-22T15:00:00",
+      "url": "https://auroraco.libnet.info/event/15101516",
+      "seatsRemaining": 6,
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Read to a Therapy Dog",
+      "description": "What better way to practice reading aloud than with a friendly dog? Call Tallyn's Reach Library (TRL) at 303.627.3050 to register for a 15-minute session. Registration begins on the 1st of each month.",
+      "start": "2027-02-22T16:00:00",
+      "url": "https://auroraco.libnet.info/event/17435474",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "English Conversation Class",
+      "description": "Practice speaking and listening with others in English. Free walk-in classes.",
+      "start": "2027-02-22T16:30:00",
+      "url": "https://auroraco.libnet.info/event/17133781",
+      "sourceName": "Aurora Public Library",
+      "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tots Tunes: Block & Play",
+      "description": "Develop problem-solving and fine motor skills while fostering creativity and imagination! Come play with a variety of blocks and interact with others.",
+      "start": "2027-02-23T10:30:00",
+      "url": "https://auroraco.libnet.info/event/17310003",
       "sourceName": "Aurora Public Library",
       "sourceUrl": "https://auroraco.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
       "extractor": "rss"

@@ -1,33 +1,9 @@
 {
   "source": "Cherry On Top Bookshop",
   "sourceUrl": "https://luma.com/user/cotevents",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 10,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 8,
   "events": [
-    {
-      "title": "Cherry Crafty Club: Glitzy Christmas Trees!",
-      "start": "2026-12-07T17:30:00",
-      "end": "2026-12-07T19:00:00",
-      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
-      "url": "https://luma.com/mf7i1e4w",
-      "soldOut": false,
-      "seatsRemaining": 15,
-      "sourceName": "Cherry On Top Bookshop",
-      "sourceUrl": "https://luma.com/user/cotevents",
-      "extractor": "luma"
-    },
-    {
-      "title": "Sound Bath Journey: Restore, Release & Rebalance",
-      "start": "2026-12-08T17:30:00",
-      "end": "2026-12-08T19:00:00",
-      "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
-      "url": "https://luma.com/o2sv3j59",
-      "soldOut": false,
-      "seatsRemaining": 9,
-      "sourceName": "Cherry On Top Bookshop",
-      "sourceUrl": "https://luma.com/user/cotevents",
-      "extractor": "luma"
-    },
     {
       "title": "Storytime with Mrs. Claus",
       "start": "2026-12-13T16:00:00",
@@ -81,7 +57,7 @@
       "location": "Cherry On Top Bookshop, 119 E Mountain Ave, Fort Collins, CO 80524, USA",
       "url": "https://luma.com/qnu0ham1",
       "soldOut": false,
-      "seatsRemaining": 20,
+      "seatsRemaining": 15,
       "sourceName": "Cherry On Top Bookshop",
       "sourceUrl": "https://luma.com/user/cotevents",
       "extractor": "luma"

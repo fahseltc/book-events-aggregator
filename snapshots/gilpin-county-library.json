@@ -1,20 +1,9 @@
 {
   "source": "Gilpin County Library",
   "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 345,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 343,
   "events": [
-    {
-      "title": "Free Build! with LEGO",
-      "description": "Drop in to create and play! Kids can let their imaginations run free while they construct their own creations using LEGO bricks. Children under 8 years old must be accompanied by an adult. All materials are provided. LEGO bricks and creations will remain in the library after each program. 2 - 4 PM",
-      "start": "2026-11-06T14:00:00",
-      "end": "2026-11-06T16:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/149/1793998800000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
     {
       "title": "Gilpin Stitchers Club",
       "description": "The local “crafters” will be meeting at the library this month to work on various projects. Drop by the meeting room anytime and bring your unfinished project. Projects are not limited to those working only on quilting and needlework. Anyone working on a craft is welcome to join!",
@@ -198,17 +187,6 @@
       "end": "2027-01-27T13:30:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
       "url": "https://tockify.com/library.gilpin/detail/162/1801078200000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Children's Storytime",
-      "description": "Enjoy a special Music Storytime with The Blue Tutu Band on Wednesday, November 4, at 10 AM! Families can look forward to a morning of music, stories, and creativity. The program is a fun opportunity for young children and their caregivers to experience storytime in a new way. All families are welcome!",
-      "start": "2026-11-04T10:00:00",
-      "end": "2026-11-04T11:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/70/1793811600000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"

@@ -1,140 +1,9 @@
 {
   "source": "Douglas County Libraries",
   "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 112,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 116,
   "events": [
-    {
-      "title": "Booked for the Holidays",
-      "description": "Join us each month for a hands-on DIY experience for adults and teens!",
-      "start": "2026-12-05T13:30:00",
-      "url": "https://go.dcl.org/event/17014039",
-      "seatsRemaining": 0,
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-06T10:00:00",
-      "url": "https://go.dcl.org/event/16891991",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Brain Health Fitness",
-      "description": "Adults, drop-in for movement, music and seated exercises designed to promote creativity, memory and imagination, and stimulate cognitive skills.",
-      "start": "2026-12-07T13:30:00",
-      "url": "https://go.dcl.org/event/14715412",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Active Minds",
-      "description": "Step back into the 1920s, a decade of economic growth, cultural transformation, and bold new ideas.",
-      "start": "2026-12-07T14:00:00",
-      "url": "https://go.dcl.org/event/17290293",
-      "seatsRemaining": 21,
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14646121",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14646063",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14452845",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14458026",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14503715",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coffee Chat",
-      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community. Meets by fireplace.",
-      "start": "2026-12-08T08:00:00",
-      "url": "https://go.dcl.org/event/14505533",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Recording Studio Orientation",
-      "description": "Orientation for the Recording Studio at Douglas County Libraries in Parker.",
-      "start": "2026-12-08T10:00:00",
-      "url": "https://go.dcl.org/event/15150472",
-      "seatsRemaining": 0,
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tech Tutoring Workshop",
-      "description": "Learn about Cloud vs Hard Storage. Tech tutoring from 12pm-12:30pm.",
-      "start": "2026-12-08T11:00:00",
-      "url": "https://go.dcl.org/event/14548404",
-      "seatsRemaining": 12,
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Sensory Stories",
-      "description": "Enjoy read-aloud stories paired with sensory activities that may include movement, simple crafts, music and interactive experiences. Designed for neurodiverse adults and their caregivers. Drop in.",
-      "start": "2026-12-08T13:30:00",
-      "url": "https://go.dcl.org/event/17470822",
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
-    {
-      "title": "Booked for the Holidays",
-      "description": "This class is for adults and teens. Get creative this holiday season with Zamarron Designs!",
-      "start": "2026-12-08T18:00:00",
-      "url": "https://go.dcl.org/event/17443437",
-      "seatsRemaining": 0,
-      "sourceName": "Douglas County Libraries",
-      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
-      "extractor": "rss"
-    },
     {
       "title": "Coffee Chat",
       "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
@@ -149,7 +18,7 @@
       "description": "Adults. Discover great new reads at an afternoon of book talks, featuring door prizes and refreshments. Registration required.",
       "start": "2026-12-09T13:00:00",
       "url": "https://go.dcl.org/event/14220476",
-      "seatsRemaining": 4,
+      "seatsRemaining": 2,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -177,7 +46,7 @@
       "description": "Orientation for the Recording Studio at Douglas County Libraries in Parker.",
       "start": "2026-12-09T17:00:00",
       "url": "https://go.dcl.org/event/15150267",
-      "seatsRemaining": 0,
+      "seatsRemaining": 1,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -206,7 +75,7 @@
       "description": "Adults meet the second Wednesday of each month to discuss young adult titles from various genres.",
       "start": "2026-12-09T18:30:00",
       "url": "https://go.dcl.org/event/15007156",
-      "seatsRemaining": 19,
+      "seatsRemaining": 18,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -254,7 +123,7 @@
       "description": "Take the first step toward becoming a volunteer tutor in the Adult Literacy Program. Adults. Registration required.",
       "start": "2026-12-10T16:00:00",
       "url": "https://go.dcl.org/event/15721874",
-      "seatsRemaining": 5,
+      "seatsRemaining": 6,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -320,7 +189,7 @@
       "description": "Experience the serenity of Yin Yoga with Dayna Zielke, a seasoned Yin Instructor from Yogi Colorado.",
       "start": "2026-12-14T14:00:00",
       "url": "https://go.dcl.org/event/16899965",
-      "seatsRemaining": 16,
+      "seatsRemaining": 12,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -330,7 +199,7 @@
       "description": "Adults meet the second Monday of each month to discuss romance, romantasy, fantasy, and science fiction.",
       "start": "2026-12-14T18:00:00",
       "url": "https://go.dcl.org/event/14646660",
-      "seatsRemaining": 19,
+      "seatsRemaining": 17,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -495,7 +364,7 @@
       "description": "Orientation for the Recording Studio at Douglas County Libraries in Parker",
       "start": "2026-12-16T17:00:00",
       "url": "https://go.dcl.org/event/15150188",
-      "seatsRemaining": 1,
+      "seatsRemaining": 0,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -655,7 +524,7 @@
       "description": "Adults and Teens ages 15+ meet monthly to learn and play Dungeons & Dragons. No experience necessary.",
       "start": "2026-12-21T17:00:00",
       "url": "https://go.dcl.org/event/15032787",
-      "seatsRemaining": 3,
+      "seatsRemaining": 2,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -904,7 +773,7 @@
       "description": "Orientation for the Recording Studio at Douglas County Libraries in Parker",
       "start": "2026-12-30T17:00:00",
       "url": "https://go.dcl.org/event/15150189",
-      "seatsRemaining": 3,
+      "seatsRemaining": 2,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -968,7 +837,7 @@
       "description": "Strengthen and tone your entire core with this dynamic mat Pilates class that blends mindful movement, flowing sequences, and a touch of dance fundamentals.",
       "start": "2027-01-04T14:00:00",
       "url": "https://go.dcl.org/event/17626184",
-      "seatsRemaining": 25,
+      "seatsRemaining": 20,
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -995,7 +864,7 @@
       "title": "Coffee Chat",
       "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
       "start": "2027-01-05T08:00:00",
-      "url": "https://go.dcl.org/event/17348358",
+      "url": "https://go.dcl.org/event/18018694",
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -1013,7 +882,7 @@
       "title": "Coffee Chat",
       "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
       "start": "2027-01-05T08:00:00",
-      "url": "https://go.dcl.org/event/18018694",
+      "url": "https://go.dcl.org/event/17849555",
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -1022,7 +891,7 @@
       "title": "Coffee Chat",
       "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
       "start": "2027-01-05T08:00:00",
-      "url": "https://go.dcl.org/event/17849555",
+      "url": "https://go.dcl.org/event/17348358",
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"
@@ -1042,6 +911,173 @@
       "start": "2027-01-05T10:00:00",
       "url": "https://go.dcl.org/event/17734976",
       "seatsRemaining": 3,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Brain Health Fitness",
+      "description": "Adults, drop-in for movement, music and seated exercises designed to promote creativity, memory and imagination, and stimulate cognitive skills.",
+      "start": "2027-01-05T13:30:00",
+      "url": "https://go.dcl.org/event/17322548",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Dungeons & Dragons Gaming and Book Club",
+      "description": "Adults and Teens 15+ meet monthly to learn and play Dungeons & Dragons. No experience necessary.",
+      "start": "2027-01-05T16:30:00",
+      "url": "https://go.dcl.org/event/17347121",
+      "seatsRemaining": 10,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Inklings",
+      "description": "Adults meet monthly to discuss fiction and nonfiction titles.",
+      "start": "2027-01-05T18:00:00",
+      "url": "https://go.dcl.org/event/17300109",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Coffee Chat",
+      "description": "Drop in for coffee and conversation with other adults and retirees. Some chats will include visits from experts in the community.",
+      "start": "2027-01-06T08:00:00",
+      "url": "https://go.dcl.org/event/17348445",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Play & Connect",
+      "description": "Adults. Enjoy favorite tabletop games and discover new ones.",
+      "start": "2027-01-06T10:00:00",
+      "url": "https://go.dcl.org/event/17491310",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Brain Health Fitness",
+      "description": "Adults, drop in for movement, music, and seated exercises designed to promote creativity, memory and imagination, and to stimulate cognitive skills.",
+      "start": "2027-01-06T13:30:00",
+      "url": "https://go.dcl.org/event/17219229",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Brain Health Fitness",
+      "description": "Adults, drop in for movement, music and seated exercises designed to promote creativity, memory and imagination, and stimulate cognitive skills.",
+      "start": "2027-01-06T13:30:00",
+      "url": "https://go.dcl.org/event/17822745",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Sensory Stories",
+      "description": "Enjoy read-aloud stories paired with sensory activities that may include movement, simple crafts, music and interactive experiences.",
+      "start": "2027-01-06T13:30:00",
+      "url": "https://go.dcl.org/event/17347434",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "ESL Book Club",
+      "description": "Adults who are intermediate or advanced English speakers meet on the first Wednesday of each month to discuss essays, novels, and memoirs relating to immigrant experiences. Registration required.",
+      "start": "2027-01-06T17:30:00",
+      "url": "https://go.dcl.org/event/17415422",
+      "seatsRemaining": 9,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "The Book Was Better",
+      "description": "Adults meet the first Wednesday of the month to compare a film with its original novel.",
+      "start": "2027-01-06T18:00:00",
+      "url": "https://go.dcl.org/event/17300405",
+      "seatsRemaining": 10,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Book Banter",
+      "description": "Adults meet the first Wednesday of each month to discuss fiction and nonfiction titles. Meets upstairs in the event hall.",
+      "start": "2027-01-06T18:30:00",
+      "url": "https://go.dcl.org/event/17332466",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Readers' Roost",
+      "description": "Adults meet the first Thursday of each month to discuss fiction and nonfiction titles. Meets in upstairs event hall.",
+      "start": "2027-01-07T11:30:00",
+      "url": "https://go.dcl.org/event/17335601",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Brain Health Fitness",
+      "description": "Adults, drop in for movement, music, and seated exercises designed to promote creativity, memory and imagination, and to stimulate cognitive skills.",
+      "start": "2027-01-07T13:30:00",
+      "url": "https://go.dcl.org/event/17822542",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Sensory Stories",
+      "description": "Enjoy read-aloud stories paired with sensory activities that may include movement, simple crafts, music and interactive experiences. Designed for neurodiverse adults and their caregivers. Drop in.",
+      "start": "2027-01-07T13:30:00",
+      "url": "https://go.dcl.org/event/17522967",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Doodle & Draw Together",
+      "description": "Whether you're a seasoned artist or a first-timer, we'd love to doodle with you!",
+      "start": "2027-01-07T15:30:00",
+      "url": "https://go.dcl.org/event/17613845",
+      "seatsRemaining": 21,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Practice Your English",
+      "description": "Intermediate to advanced English learners ages 18 and up gather for informal conversation on everyday topics. Facilitated by a fluent English speaker.",
+      "start": "2027-01-07T17:30:00",
+      "url": "https://go.dcl.org/event/17283084",
+      "seatsRemaining": 12,
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Mystery Loves Company",
+      "description": "Adults. Mystery lovers meet the first Thursday of each month to discuss a new book. Meets upstairs in the event hall.",
+      "start": "2027-01-07T18:30:00",
+      "url": "https://go.dcl.org/event/17415439",
+      "sourceName": "Douglas County Libraries",
+      "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+      "extractor": "rss"
+    },
+    {
+      "title": "Great Books - Virtual Book Club",
+      "description": "Join Great Book Discussion group. Meets the 1st and 3rd Thursdays each month online.",
+      "start": "2027-01-07T19:00:00",
+      "url": "https://go.dcl.org/event/17357473",
       "sourceName": "Douglas County Libraries",
       "sourceUrl": "https://go.dcl.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiQWR1bHRzIl0sInR5cGVzIjpbIkFydHMsIENyYWZ0cywgSG9iYmllcywgQ3VsdHVyZSIsIkJvb2sgQ2x1YiIsIkJvb2tzLCBBdXRob3JzICYgV3JpdGluZyIsIkJ1c2luZXNzICYgVGVjaG5vbG9neSIsIkNhbXAgRENMIiwiRENMIFB1YmxpYyBNZWV0aW5nIiwiRVNMLCBMaXRlcmFjeSAmIENpdGl6ZW5zaGlwIiwiSGVhbHRoLCBXZWxsbmVzcyAmIENvb2tpbmciLCJIaXN0b3J5LCBDdXJyZW50IEV2ZW50cyAmIENpdmljcyIsIkludGVybmFsIEV2ZW50IiwiUHJvbW90ZWQgUGFpZCBFdmVudCIsIlNpZ25hdHVyZSBFdmVudCIsIlNvY2lhbCAmIEVudGVydGFpbm1lbnQiLCJTVEVNIiwiU3VtbWVyIFJlYWRpbmciXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
       "extractor": "rss"

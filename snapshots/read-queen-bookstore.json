@@ -1,19 +1,9 @@
 {
   "source": "Read Queen Bookstore",
   "sourceUrl": "https://thereadqueen.com/events/",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 2,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 1,
   "events": [
-    {
-      "title": "Closing early Dec 6th",
-      "description": "We love our lil’ family here at the Bookstore! We will close at 5pm on Sunday, Dec 6th for our annual Staff Holiday Party. Happy Holidays!",
-      "start": "2026-12-06T17:00:00",
-      "end": "2026-12-06T22:00:00",
-      "url": "https://thereadqueen.com/event/closing-early-dec-6th/",
-      "sourceName": "Read Queen Bookstore",
-      "sourceUrl": "https://thereadqueen.com/events/",
-      "extractor": "tribe"
-    },
     {
       "title": "2nd Friday Fun",
       "description": "colorful art with latte",

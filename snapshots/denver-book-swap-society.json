@@ -1,21 +1,9 @@
 {
   "source": "Denver Book Swap Society",
   "sourceUrl": "https://www.eventbrite.com/o/denver-book-swap-society-60447580723",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 5,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 4,
   "events": [
-    {
-      "title": "Terrarium OR Macrame Workshop & Book Swap (Denver)",
-      "description": "$10 TICKET REQUIRED to reserve your spot (you'll pay for the terrarium or macrame you choose to build on-site)",
-      "start": "2026-12-04T18:00:00-07:00",
-      "end": "2026-12-04T21:00:00-07:00",
-      "location": "Inks & Drinks — 8920 Westminster Boulevard, Westminster, CO 80031",
-      "url": "https://www.eventbrite.com/e/terrarium-or-macrame-workshop-book-swap-denver-tickets-2002077769503",
-      "soldOut": true,
-      "sourceName": "Denver Book Swap Society",
-      "sourceUrl": "https://www.eventbrite.com/o/denver-book-swap-society-60447580723",
-      "extractor": "eventbrite"
-    },
     {
       "title": "Holiday Pottery Painting & Book Swap (Denver)",
       "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",

@@ -1,7 +1,7 @@
 {
   "source": "Spell Books",
   "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 2,
   "events": [
     {
@@ -19,7 +19,7 @@
       "start": "2027-01-11T22:00:00",
       "location": "Spell Books, Denver, CO",
       "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=101119411",
-      "seatsRemaining": 55,
+      "seatsRemaining": 53,
       "sourceName": "Spell Books",
       "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
       "extractor": "acuity"

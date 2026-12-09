@@ -1,821 +1,9 @@
 {
   "source": "Jefferson County Public Library",
   "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 742,
   "events": [
-    {
-      "title": "Holiday Celebration: Golden Candlelight",
-      "description": "Get in the holiday spirit with your friends and neighbors at Golden Library. Enjoy holiday treats, stories, balloon artists Dan Lego and Corey Alexander, and holiday tunes from The Rocky Mountain Ukulele Orchestra.",
-      "start": "2026-12-04T19:00:00",
-      "end": "2026-12-04T20:30:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6aebcecd377296003a512e52",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T09:15:00",
-      "end": "2026-12-05T09:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3ea66f29b90618e00026d",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T09:15:00",
-      "end": "2026-12-05T09:45:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4188166c3387a9d087e3e",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Cybersecurity Awareness",
-      "description": "Concerned about cyberattacks or identity theft? Come learn how to stay safe on the internet and protect yourself from cybercriminals! Personal device not required.",
-      "start": "2026-12-05T10:00:00",
-      "end": "2026-12-05T11:30:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6acd4b79f4d1423e2ce301a6",
-      "soldOut": true,
-      "seatsRemaining": 0,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Family Time",
-      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T10:15:00",
-      "end": "2026-12-05T10:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4789f5c04bc0fc064140c",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Let's Dance",
-      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T10:15:00",
-      "end": "2026-12-05T10:45:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f472795c04bc0fc06413ad",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T11:15:00",
-      "end": "2026-12-05T11:45:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3ef60f29b90618e000396",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Cuentacuentos en espanol / Spanish Story Time",
-      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-05T11:15:00",
-      "end": "2026-12-05T11:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44e135c04bc0fc06411dd",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "TCG Club",
-      "description": "Looking to get into trading card games (TCG) or enjoy friendly competition? Come to the TCG Club and meet other players of Magic the Gathering, Pokémon, Yu-Gi-Oh and other games! Get into the game with cards provided by us or bring your own. This program is for teens in grades 6 – 12 and meets on the first Saturday of each month (except for July 11).",
-      "start": "2026-12-05T12:00:00",
-      "end": "2026-12-05T14:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a1e287a748daf857d5a8ca3",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Yarn 'n' Stitch",
-      "description": "This fun and relaxing drop-in program is perfect for all fiber arts enthusiasts! Whether you knit, crochet, embroidery, sew, or cross stitch, this program will connect you with like-minded people while you work on your projects. Chat with other crafters and swap tips, tricks, patterns and more! All skill levels are welcome. Please bring your own supplies.",
-      "start": "2026-12-05T12:30:00",
-      "end": "2026-12-05T14:30:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69439c07571fb4d550be58dc",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Build a Tree Workshop",
-      "description": "Lakewood Library’s annual tree contest is just around the corner. Whether you’re still brainstorming or mid-tree assembly this workshop has something for you. We’ll have a variety of tools and materials, including a laser cutting station. For more details on the tree contest, ask our staff—and get ready to take your entry to the next level!",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T15:00:00",
-      "location": "Lakewood Library, W. 20th Ave., Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a983dd7e1fb8f13578b9d92",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Virtual: Dungeons & Dragons for Beginners",
-      "description": "Do you love epic fantasy adventure? Dungeons and Dragons is a tabletop role-playing fantasy game where a dice roll can change your future. If you are a seasoned adventurer, roll initiative with other heroes! Suitable for ages 12-18. This quest meets on the first and third Saturday each month. Registration is required and is for both sessions of the month. Zoom log-in instructions will be emailed out approximately 30 minutes before the start of the program. For your security, please do not include your last name or only use your last initial when you register. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate in this online program. If you are joining us for the first time, please fill out the 5 th edition character sheet or print a copy to fill out. Watch this video if you have not used a character sheet before and want additional instructions for how to create your sheet. New to D&D? Our Dungeon Masters will guide you through the session and answer questions. Check out the Player’s Handbook at the Library or dive in — no prep needed!",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T16:30:00",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a469506296ea565de302ae6",
-      "soldOut": false,
-      "seatsRemaining": 17,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Kid Chefs",
-      "description": "See what’s cooking at the Conifer Library! We will be joined by chef Laura Estrada to help teach kids to make chicken noodle soup and mug cakes. This cooking class is for school-aged kids, and an adult must be present. Registration is required.",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T14:30:00",
-      "location": "Conifer Library, Main St., Unit 100, Conifer",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ae20a6be06996003a867511",
-      "soldOut": false,
-      "seatsRemaining": 6,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Holiday Open House",
-      "description": "Celebrate the season with cookies, crafts and live music at Wheat Ridge Library’s Holiday Open House!",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T15:00:00",
-      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6afcac50ec8cc5003a249ecd",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Paws for Reading",
-      "description": "Read with a four-legged friend from the Denver Pet Partners therapy program! Animals, such as dogs, cats and bunnies, are the perfect reading companions because they create a relaxed, comfortable and safe environment for sharing books. Children must be able to read independently and are encouraged to share a favorite book. Registration is recommended and reserves a 15-minute session with a furry friend. Register online at jeffcolibrary.org. Patrons can also register by calling 303-235-5275 or visiting the front desk. .",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T15:00:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69461d5e1e64afd01e50060d",
-      "soldOut": false,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Teen Open Art Studio",
-      "description": "Express your creative side and learn new skills at our Teen Open Art Studio! Bring a project to work on or try something new. Each month will feature different activities you can try, no registration required.",
-      "start": "2026-12-05T14:00:00",
-      "end": "2026-12-05T16:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69439a8c8d33cc4900c62098",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Holiday Happy Hour",
-      "description": "Celebrate the season with entertainment, crafts and refreshments for all ages at Arvada Library's Holiday Open House! Featuring music by guitarist Aaron Summerfield: aaronsummerfield.com.",
-      "start": "2026-12-05T14:00:00",
-      "end": "2026-12-05T16:00:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6aebd005de685359098e1863",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Discovery Play",
-      "description": "Join us for some hands-on fun! Strengthen your child's STEAM (Science, Technology, Engineering, Art, and Math) skills in this self-paced program. Enjoy quality time while you learn and discover together with interactive activities.",
-      "start": "2026-12-05T15:30:00",
-      "end": "2026-12-05T16:30:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f47086f29b90618e000aed",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Teen After Hours: Holiday Movie Party!",
-      "description": "Build a gingerbread house, enjoy snacks and watch a festive holiday movie with friends! These After-hours events are for the 12 – 18 crowd. There's always something fun happening when the library shuts down!",
-      "start": "2026-12-05T17:00:00",
-      "end": "2026-12-05T19:00:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad11536a85a2c00337fc70e",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Teen After Hours: ¡Noche de Película Festiva!",
-      "description": "¡Arma una casa de jengibre, disfruta de snacks y pasa el rato con amigos mientras ves una película festiva! Este evento de Teen After Hours, es para adolescentes de 12 a 18 años. ¡Siempre hay algo divertido cuando la biblioteca cierra sus puertas!",
-      "start": "2026-12-05T17:00:00",
-      "end": "2026-12-05T19:00:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad11580901b02002cc2b145",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Crafternoon",
-      "description": "Do you like to craft? Whether you like to knit, crochet, embroider, cross stich, quilt or journal, this program is for you! Settle in for a few hours of relaxing with a favorite craft, listening to music and sipping coffee or tea. Drinks and snacks as well as yarn, knitting needles and crochet hooks provided. Stay tuned, you may also have an opportunity to learn something new from an experienced crafter!",
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T15:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a307ee390cc4e3a790e6134",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Finals Relief",
-      "description": "Prepare for your exams and recharge your batteries at the library! We will have cozy study spots, tasty snacks, and 3D pens to help you unwind. This event is for students in grades 6 through 12.",
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T16:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6aebd79ede685359098e19f5",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Create Space Hangout: D&D Dice Boxes",
-      "description": "Level up your dice game at the library! Design and laser-cut a custom wooden D&D dice box that's sure to impress your party. Come ready to create at this intermediate workshop. All materials provided.",
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T15:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ae20bdce06996003a86758d",
-      "soldOut": true,
-      "seatsRemaining": 0,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Coffee and Create: Glass Succulents",
-      "description": "Join us once a month for Coffee and Create — the perfect blend of art and inspiration. All supplies are provided, and all skill levels are welcome. Let’s sip, create, and connect! Today's Theme: Glass Succulents -- Combine sea glass and watercolor backgrounds.",
-      "start": "2026-12-06T13:30:00",
-      "end": "2026-12-06T15:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6953294ccba30d92b60b10df",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Holiday Open House",
-      "description": "Celebrate the season at our festive holiday open house with light refreshments, crafts for the kids and live music! Listen to a performance by harpist Erin Newton, followed by the Rocky Mountain Ukulele Orchestra. Wear your favorite holiday sweater and enjoy community fun!",
-      "start": "2026-12-06T14:00:00",
-      "end": "2026-12-06T16:00:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad116db901b02002cc2b192",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Gelli Printing",
-      "description": "Explore the creative possibilities of gelli printing and create a unique artwork with guidance from Center for the Arts Evergreen!",
-      "start": "2026-12-06T14:00:00",
-      "end": "2026-12-06T16:00:00",
-      "location": "Conifer Library, Main St., Unit 100, Conifer",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad11f87377296003a4c3b6d",
-      "soldOut": true,
-      "seatsRemaining": 0,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Cuentacuentos en espanol / Spanish Story Time",
-      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-06T14:15:00",
-      "end": "2026-12-06T14:45:00",
-      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f456be213814b1b525a806",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T09:15:00",
-      "end": "2026-12-07T09:45:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3e7fd66c3387a9d087786",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Preschool Time",
-      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T09:15:00",
-      "end": "2026-12-07T09:45:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44ad366c3387a9d088211",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Spice of the Season",
-      "description": "Do you love to cook and want to try new flavors and recipes? It’s time to get spicy and join the Spice of the Season Club! Each season we will feature a new spice and make it available in a take-home kit. Spice kits will be available the first Monday of the quarter (Jan, April, July and Oct). The kits will include a small sample of the spice, a brochure with the history of the spice, recipes from the JCPL collection, book recommendations and more. Additional recipes will be provided for each seasonal spice in the months between each spice drop. Spice kits will be available on the first Monday of each quarter, with a limited number available. ¿Te encanta cocinar y quisieras probar nuevos sabores y recetas? Participa en nuestro club del Sabor de la Temporada. Cada temporada tendremos una especie disponible para llevar a casa en un kit preparado. Los kits de especie estarán disponible el primer lunes de cada trimestre (enero, abril, julio y octubre.) Los kits incluyen una muestra de la especia, un folleto con información histórica de la especie, recetas, recomendaciones y más. Tendremos recetas adicionales para recoger en los meses entre el cambio de especie. Los kits de especia serán disponibles el primer lunes de cada temporada. Cantidades de kits disponibles serán limitadas.",
-      "start": "2026-12-07T10:00:00",
-      "end": "2026-12-07T20:00:00",
-      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69536038726b4a92b25106c8",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T10:15:00",
-      "end": "2026-12-07T10:45:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4139ccdd2f7e31fe3ce60",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Let's Dance",
-      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T10:15:00",
-      "end": "2026-12-07T10:45:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45fa6213814b1b525a896",
-      "soldOut": false,
-      "seatsRemaining": 6,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Cuentacuentos en Espanol / Spanish Story Time",
-      "description": "Venga con su familia a compartir cuentos, rimas y arte en español. Niños menores de 4 años deben estar acompañados por un adulto. Todos son bienvenidos. Bring your family for fun crafts, stories and rhymes in Spanish. Children under four must be accompanied by an adult. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T10:15:00",
-      "end": "2026-12-07T10:45:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45154213814b1b525a7b1",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Family Time",
-      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T11:15:00",
-      "end": "2026-12-07T11:45:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f48055fca21471b7f0e101",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T11:15:00",
-      "end": "2026-12-07T11:45:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4188166c3387a9d087e40",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Preschool Time",
-      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-07T11:15:00",
-      "end": "2026-12-07T11:45:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44479cdd2f7e31fe3d0de",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Library for All",
-      "description": "The library is more than a collection of books, it’s a place where everyone can learn, play and create. We welcome teens and adults with disabilities and their caregivers to make crafts, create art, play games and explore the library. Enjoy music, story times and guest speakers. Each program is tailored to the audience’s unique interests and ability levels.",
-      "start": "2026-12-07T13:00:00",
-      "end": "2026-12-07T14:00:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a2b1de22ea730c17ab637c9",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Virtual / Call In: Active Minds Mondays — Pearl Harbor",
-      "description": "You can always be connecting and learning! Check our website for weekly online Call In/Livestream events covering a variety of intriguing topics. Save your spot for any of the weekly zoom programs with the link, meeting ID and password below. For your security, please do not include your last name or only use your last initial when you register. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate. Link: Meeting Registration - Zoom Call 1.669.254.5252 or 646.828.7666 to join by phone. Meeting ID: 160 283 9630 Password: 268826 Today's Topic: Pearl Harbor Explore the events of December 7, 1941, from both the Japanese and U.S. perspectives. Learn how the attack was planned, executed and how it changed the course of World War II and American history.",
-      "start": "2026-12-07T14:00:00",
-      "end": "2026-12-07T15:00:00",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6aa9745c8cf597003f9401d8",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Tech for the Holidays: An Introduction to the World of Cameras",
-      "description": "Shopping for an aspirational photographer? Not sure about the different types of devices they may be using? Join us as we cover some of the major varieties of cameras, their differences, parts, and what you need to know before you get ready for the perfect shot!",
-      "start": "2026-12-07T14:00:00",
-      "end": "2026-12-07T15:30:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6acd4ff4a76c9f3e2ae7ef7a",
-      "soldOut": false,
-      "seatsRemaining": 4,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Paws for Reading",
-      "description": "Read with a four-legged friend from the Denver Pet Partners therapy program! Animals, such as dogs, cats and bunnies, are the perfect reading companions because they create a relaxed, comfortable and safe environment for sharing books. Children must be able to read independently and are encouraged to share a favorite book. Registration is recommended and reserves a 15-minute session with a furry friend. Register online at jeffcolibrary.org. Patrons can also register by calling 303-235-5275 or visiting the front desk.",
-      "start": "2026-12-07T15:00:00",
-      "end": "2026-12-07T17:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6946178a4be11d3d00d91425",
-      "soldOut": false,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Yarn 'n' Stitch",
-      "description": "Bring your fiber arts projects and connect with fellow fiber arts enthusiasts! Whether you knit, crochet, embroider, sew, cross stitch or weave on a little loom, this program will connect you with like-minded people while you work on your projects. Chat with other crafters and swap tips, tricks and patterns! All skill levels are welcome. Please bring your own supplies. Coffee, tea and snacks provided.",
-      "start": "2026-12-07T15:30:00",
-      "end": "2026-12-07T17:00:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a59555fe5d5fbb123bf1944",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Kids Club",
-      "description": "Explore a different activity every Monday afternoon. Have fun with books, STEAM, crafts, games and more! Perfect for kids in kindergarten through fifth grade.",
-      "start": "2026-12-07T16:00:00",
-      "end": "2026-12-07T16:45:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69532c05293fe254002af52f",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Kids Club: Full STEAM Ahead",
-      "description": "Looking for fun after school activities? Swing by Edgewater Library every Monday to investigate the world of STEAM: Science, Technology, Engineering, Art and Mathematics! Each month discover something new and on the last Monday of the month activity alternates between LEGO® and Keva Planks. Open to kids ages 6 – 11 with parental presence in the library. No registration required. Supplies provided for up to 20 participants. © 2018 The LEGO® Group. LEGO® is a trademark of the LEGO® Group of companies which does not sponsor, authorize or endorse this program.",
-      "start": "2026-12-07T16:00:00",
-      "end": "2026-12-07T17:00:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a46ffb87e16a03d00e9d81e",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Library Lounge: After-School Program for Middle Schoolers",
-      "description": "Looking for a fun, safe and inspiring place to hang out after school? Head to Conifer Library for an after-school program just for middle schoolers! Enjoy a mix of activities designed to spark creativity and connect with others — or simply relax, read or do homework. Snacks will be provided. Monthly Theme: Melted Bead Ornaments Please note: scheduled activities are subject to change.",
-      "start": "2026-12-07T16:00:00",
-      "end": "2026-12-07T17:00:00",
-      "location": "Conifer Library, Main St., Unit 100, Conifer",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6b06f8c53cb5e2009c1c8639",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "English as a Second Language Class / Clases de Aprendizaje de Inglés",
-      "description": "Are you ready to learn English as a second language or improve on skills you already have? In collaboration with the Learning Source, we are here to provide free English Language Acquisition classes and guide you on your journey! You’ll also have the chance to participate in English Conversation Circles to support your learning. Each language class will happen twice per week and the conversation circles will occur once per week. ¿Quieres aprender inglés como segundo idioma o mejorar tus habilidades que ya tienes? En colaboración con The Learning Source, te ofrecemos clases gratuita de inglés (ELA) para ayudarte en tu aprendizaje. También podrás participar en Círculos de Conversación en Inglés (ECC) para practicar y fortalecer tus habilidades. Las Clases de Inglés se ofrecerán dos veces por semana y los Círculos de Conversación en Inglés se realizarán una vez por semana.",
-      "start": "2026-12-07T17:30:00",
-      "end": "2026-12-07T20:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a8ca7422dac6e0037215edf",
-      "soldOut": true,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Intercambio Spanish Conversation Table",
-      "description": "Practice your Spanish with other friendly language learners. This is not an instructional course, but rather a great opportunity to chat and improve your skills through facilitated conversation. All ability levels are welcome. Habla español en un entorno amigable. Este no es un curso instructivo, sino una gran oportunidad para conversar y mejorar tus habilidades a través de una conversación facilitada. Todos los niveles son bienvenidos.",
-      "start": "2026-12-07T18:00:00",
-      "end": "2026-12-07T19:30:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69437e0d571fb4d550be5751",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "BYOB(ook) Group at Vinnola's Italian Market: Short Stories",
-      "description": "Take book club where stories and specialties come together at Vinnola's Italian Market & Deli! Pair good books with great company and savor every chapter. Meets at: Vinnola's Italian Market, 7750 W 38th Ave, Wheat Ridge, Colorado 80033 This Month's Theme: Short Stories",
-      "start": "2026-12-07T18:00:00",
-      "end": "2026-12-07T19:30:00",
-      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a3d73ef296ea565de2eb91e",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T09:15:00",
-      "end": "2026-12-08T09:45:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f408fe5c04bc0fc0640d73",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T09:15:00",
-      "end": "2026-12-08T09:45:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4139ccdd2f7e31fe3ce61",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Preschool Time",
-      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T09:15:00",
-      "end": "2026-12-08T09:45:00",
-      "location": "Lakewood Library, W. 20th Ave., Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f448895c04bc0fc064119a",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Create Space Tour",
-      "description": "The Create Space is the place to make your ideas a reality! Drop in for a tour of the space, watch equipment demos, and learn more about Creative Technology. Space in the room is limited, and children under the age of 14 must always be accompanied by an adult.",
-      "start": "2026-12-08T10:00:00",
-      "end": "2026-12-08T13:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6ae21fccfee2d21deb265798",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T10:15:00",
-      "end": "2026-12-08T10:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3ea66f29b90618e00026e",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Toddler Time",
-      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T10:15:00",
-      "end": "2026-12-08T10:45:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f41c6124bd39b0b5e914e0",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Preschool Time",
-      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T10:15:00",
-      "end": "2026-12-08T10:45:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44c16213814b1b525a76d",
-      "soldOut": false,
-      "seatsRemaining": 38,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Let's Dance",
-      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T10:15:00",
-      "end": "2026-12-08T10:45:00",
-      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45ef2213814b1b525a875",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Family Time",
-      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T10:30:00",
-      "end": "2026-12-08T11:00:00",
-      "location": "Conifer Library, Main St., Unit 100, Conifer",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f479ab24bd39b0b5e918ec",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Baby Time",
-      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T11:15:00",
-      "end": "2026-12-08T11:45:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3ef60f29b90618e000399",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Family Time",
-      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T11:15:00",
-      "end": "2026-12-08T11:45:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f48055fca21471b7f0e102",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Cuentacuentos en espanol / Spanish Story Time",
-      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T11:15:00",
-      "end": "2026-12-08T11:45:00",
-      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44d80fca21471b7f0de05",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Library for All",
-      "description": "The library is more than a collection of books, it’s a place where everyone can learn, play and create. We welcome adults with disabilities and their caregivers to make crafts, create art, play games and explore the library. Enjoy music, story times and guest speakers. Each program is tailored to the audience’s unique interests and ability levels.",
-      "start": "2026-12-08T13:00:00",
-      "end": "2026-12-08T14:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69439623ea69de6e00103da1",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Preschool Time",
-      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T13:15:00",
-      "end": "2026-12-08T13:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4457b5c04bc0fc0641130",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Tech for the Holidays: Online Shoppers' Guide",
-      "description": "Online shopping is something almost everyone does now, which makes finding the perfect deal easier—and sometimes harder. Come join us and learn about how to stay safe, strategies for searching, and resources for finding the best deal! Personal device not required.",
-      "start": "2026-12-08T14:00:00",
-      "end": "2026-12-08T15:30:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6acd5068f34d34366b3cb835",
-      "soldOut": false,
-      "seatsRemaining": 7,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Kids Club: Craft — Wood Peg Elves",
-      "description": "Looking for after-school fun? Drop in any Tuesday starting in July to learn with STEAM activities, get crafty, explore nature, build incredible LEGO® creations and connect with other kids. Perfect for kids in kindergarten to fifth grade. Come by whenever you like and please keep in mind space is limited. © 2018 The LEGO® Group. LEGO® is a trademark of the LEGO® Group of companies which does not sponsor, authorize or endorse this program.",
-      "start": "2026-12-08T15:30:00",
-      "end": "2026-12-08T17:00:00",
-      "location": "Lakewood Library, W. 20th Ave., Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a2c31d990cc4e3a790da5f4",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "After School Fun",
-      "description": "Have fun at the Library after school once a month! Explore Science, Technology, Engineering, Art and Math (STEAM) through crafts, games and other exciting activities.",
-      "start": "2026-12-08T16:00:00",
-      "end": "2026-12-08T16:45:00",
-      "location": "Columbine Library, W. Bowles Ave., Littleton",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6943726c7f0b8a3e004da43f",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Teen Advisory Board (TAB)",
-      "description": "The Teen Advisory Board (TAB) is a group of teens who help the library plan teen programming and volunteering. See yourself, your language and your family reflected in our events. JCPL is looking for a wide representation of teens to get involved at the library including bilingual volunteers. Speak with the Teen Librarian to see if TAB is currently recruiting. Interested 7th – 12th graders can apply online.",
-      "start": "2026-12-08T16:00:00",
-      "end": "2026-12-08T17:00:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/696094804a9fd98b7f76866a",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Teen Advisory Board (TAB)",
-      "description": "Our teens get involved - and we love it! Create and plan teen-specific Library events and services at the Golden Library with the Teen Advisory Board. See yourself, your language and your family reflected in JCPL programming. JCPL is looking for a wide representation of teens to get involved at the library, including bilingual volunteers. Apply by filling out the Volunteer Application on the Library home page or visit the Golden Library for more information.",
-      "start": "2026-12-08T16:30:00",
-      "end": "2026-12-08T17:30:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6953d409cba30d92b60b1794",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Ukulele Basics: Uke Can Do It",
-      "description": "Interested in trying out a ukulele? Already have one but not ready to join a group? Want to learn a few chords and a few chord progressions? This 30-minute, informal, bi-monthly session is an opportunity for anyone, beginner onward, to explore playing the ukulele in a relaxed, casual setting. A few ukuleles will be available to try. And you will be welcome to stay for our Ukulele Tuesday program, which starts immediately after this program.",
-      "start": "2026-12-08T17:15:00",
-      "end": "2026-12-08T17:45:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/695455246724c63d00e96510",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Intercambio Spanish Conversation Table",
-      "description": "Practice your Spanish with other friendly language learners! This is not an instructional course, but rather a great opportunity to chat and improve your skills through facilitated conversation. All ability levels are welcome. Practica tu español en un entorno amigable! Este no es un curso instructivo, sino una gran oportunidad para conversar y mejorar tus habilidades a través de una conversación facilitada. Todos los niveles son bienvenidos.",
-      "start": "2026-12-08T18:00:00",
-      "end": "2026-12-08T19:30:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69532d4c4a9fd98b7f74a6cc",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Ukulele Tuesdays",
-      "description": "Have an interest in playing the ukulele and want to learn more? Meet other ukulele enthusiasts and strum a few songs together in this informal opportunity to practice your instrument. This workshop is best suited for adults and teens. Loaners are available to use.",
-      "start": "2026-12-08T18:00:00",
-      "end": "2026-12-08T19:30:00",
-      "location": "Evergreen Library, County Road 73, Evergreen",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69544d746724c63d00e96391",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "English as a Second Language Conversation Circle / Círculos de Conversación en Inglés",
-      "description": "Are you ready to learn English as a second language or improve on skills you already have? In collaboration with the Learning Source, we are here to provide free English Language Acquisition classes and guide you on your journey! You’ll also have the chance to participate in English Conversation Circles to support your learning. Each language class will happen twice per week and the conversation circles will occur once per week. ¿Quieres aprender inglés como segundo idioma o mejorar tus habilidades que ya tienes? En colaboración con The Learning Source, te ofrecemos clases gratuita de inglés (ELA) para ayudarte en tu aprendizaje. También podrás participar en Círculos de Conversación en Inglés (ECC) para practicar y fortalecer tus habilidades. Las Clases de Inglés se ofrecerán dos veces por semana y los Círculos de Conversación en Inglés se realizarán una vez por semana. Monday and Tuesday will be at Colorado School of Mines, 924 16th St, Green Center Room GC 200 A, Golden, CO 80401 Wednesday will be held at the Golden Library, 1019 10th St, Golden, CO 80401 (except Nov 11th and Nov 18th will be held at Colorado School of Mines)",
-      "start": "2026-12-08T18:00:00",
-      "end": "2026-12-08T19:30:00",
-      "location": "Golden Library, 10th St., Golden",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a921e5636204e08fbb803bb",
-      "soldOut": true,
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Viajes por pagina: Spanish Book Club: Mujer de luz",
-      "description": "¡Viaja por las páginas de un buen libro! Acompáñanos cada mes a leer un libro en español y disfrutar de una conversación bilingüe. ¡Ya sea tu primer idioma o uno que estes aprendiendo no pierdas la oportunidad de visitar destinos nuevos o conocidos a través del español! Libros y snacks incluídos. Travel through the pages of a good book! Join us each month to read a book in Spanish and enjoy a bilingual conversation. Whether Spanish is your first language or one you’re learning, don’t miss the opportunity to explore new or familiar destinations through Spanish! Books and snacks provided This Month's Book: Mujer de luz Held at Edgewater Neighborhood Church 2497 Fenton St, Edgewater, CO 80214",
-      "start": "2026-12-08T18:00:00",
-      "end": "2026-12-08T19:00:00",
-      "location": "Edgewater Library, Harlan St., Edgewater",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a47080b0e851028002ef4b9",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
-      "title": "Family Time",
-      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
-      "start": "2026-12-08T18:15:00",
-      "end": "2026-12-08T18:45:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4789f5c04bc0fc064140d",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
     {
       "title": "Baby Time",
       "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
@@ -967,7 +155,7 @@
       "location": "Belmar Library, S. Allison Parkway, Lakewood",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6acd50cf295d793e2d1724a9",
       "soldOut": false,
-      "seatsRemaining": 9,
+      "seatsRemaining": 6,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -996,23 +184,23 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
-      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
-      "start": "2026-12-09T16:00:00",
-      "end": "2026-12-09T17:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a0500ee703c336300276dd4",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
       "title": "Create Space Design Lab",
       "description": "Are you curious about creative technology? Drop by our Design Lab to ask questions and practice creating digital designs for laser cutting, sublimation printing, die-cutting and 3D printing. Explore a variety of creative software, including Inkscape, Canva, Cricut Design Space and PrusaSlicer. Basic computer skills are recommended for this program.",
       "start": "2026-12-09T16:00:00",
       "end": "2026-12-09T17:00:00",
       "location": "Belmar Library, S. Allison Parkway, Lakewood",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6abfdc1f96ec3a003ad7c539",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
+      "start": "2026-12-09T16:00:00",
+      "end": "2026-12-09T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6a0500ee703c336300276dd4",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1194,17 +382,6 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Hard Times Writing Workshop",
-      "description": "Telling our stories can often help as we process our life experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all.",
-      "start": "2026-12-10T14:00:00",
-      "end": "2026-12-10T16:00:00",
-      "location": "Belmar Library, S. Allison Parkway, Lakewood",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6940af12d875af6300d0e243",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
       "title": "Tech for the Holidays: Holiday Card Making",
       "description": "Holiday season is here, which means at least one thing: it’s holiday card and letter season! Is the prospect stressing you out? Considering giving up? Come join us as we use Microsoft Word to make our own cards? Personal device not required, but bring a flash drive or your email login to save your work.",
       "start": "2026-12-10T14:00:00",
@@ -1213,6 +390,17 @@
       "url": "https://jeffcolibrary.bibliocommons.com/events/6acd5135295d793e2d1724b6",
       "soldOut": false,
       "seatsRemaining": 2,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Hard Times Writing Workshop",
+      "description": "Telling our stories can often help as we process our life experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all.",
+      "start": "2026-12-10T14:00:00",
+      "end": "2026-12-10T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6940af12d875af6300d0e243",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1351,7 +539,7 @@
       "location": "Belmar Library, S. Allison Parkway, Lakewood",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6acd4aefa66d123e2bd471ff",
       "soldOut": false,
-      "seatsRemaining": 9,
+      "seatsRemaining": 6,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1485,7 +673,7 @@
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6a1e2f3546d5f64f7dcda798",
       "soldOut": false,
-      "seatsRemaining": 38,
+      "seatsRemaining": 35,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1652,7 +840,7 @@
       "end": "2026-12-12T16:30:00",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6a4696384407827f8aa8e132",
       "soldOut": false,
-      "seatsRemaining": 19,
+      "seatsRemaining": 18,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1698,7 +886,7 @@
       "location": "Columbine Library, W. Bowles Ave., Littleton",
       "url": "https://jeffcolibrary.bibliocommons.com/events/694381b4d875af6300d11955",
       "soldOut": false,
-      "seatsRemaining": 7,
+      "seatsRemaining": 5,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -1803,7 +991,7 @@
       "location": "Golden Library, 10th St., Golden",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f45fa6213814b1b525a897",
       "soldOut": false,
-      "seatsRemaining": 27,
+      "seatsRemaining": 6,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -2114,8 +1302,8 @@
       "end": "2026-12-15T16:45:00",
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6aebd0e7de685359098e18a8",
-      "soldOut": false,
-      "seatsRemaining": 6,
+      "soldOut": true,
+      "seatsRemaining": 0,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -2318,7 +1506,7 @@
       "location": "Golden Library, 10th St., Golden",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f4609a66c3387a9d0882c7",
       "soldOut": false,
-      "seatsRemaining": 36,
+      "seatsRemaining": 31,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -2425,17 +1613,6 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
-      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
-      "start": "2026-12-16T16:00:00",
-      "end": "2026-12-16T17:00:00",
-      "location": "Standley Lake Library, Kipling St., Arvada",
-      "url": "https://jeffcolibrary.bibliocommons.com/events/6a0500ee703c336300276dd5",
-      "sourceName": "Jefferson County Public Library",
-      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
-      "extractor": "bibliocommons-rss"
-    },
-    {
       "title": "Create Space Design Lab",
       "description": "Are you curious about creative technology? Drop by our Design Lab to ask questions and practice creating digital designs for laser cutting, sublimation printing, die-cutting and 3D printing. Explore a variety of creative software, including Inkscape, Canva, Cricut Design Space and PrusaSlicer. Basic computer skills are recommended for this program.",
       "start": "2026-12-16T16:00:00",
@@ -2453,6 +1630,17 @@
       "end": "2026-12-16T17:00:00",
       "location": "Conifer Library, Main St., Unit 100, Conifer",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6a83684860ccaf01c01ee022",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
+      "start": "2026-12-16T16:00:00",
+      "end": "2026-12-16T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6a0500ee703c336300276dd5",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -2922,7 +2110,7 @@
       "location": "Columbine Library, W. Bowles Ave., Littleton",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69437c04b5ff4730005714f4",
       "soldOut": false,
-      "seatsRemaining": 27,
+      "seatsRemaining": 26,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -3068,7 +2256,7 @@
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6aebdd7b901b02002cc7a11a",
       "soldOut": false,
-      "seatsRemaining": 40,
+      "seatsRemaining": 25,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -3136,7 +2324,7 @@
       "location": "Golden Library, 10th St., Golden",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f45fa6213814b1b525a898",
       "soldOut": false,
-      "seatsRemaining": 38,
+      "seatsRemaining": 36,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -3463,7 +2651,7 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
+      "title": "Teen Hang Out",
       "description": "Take time to recharge with other teens. Hang out, do homework, make something, play games and relieve any stress. Watch your favorite shows and share your favorite music. Activities vary for each month of this summer hangout, snacks provided!",
       "start": "2026-12-22T15:00:00",
       "end": "2026-12-22T17:00:00",
@@ -3706,7 +2894,7 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
+      "title": "Teen Hang Out",
       "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
       "start": "2026-12-23T16:00:00",
       "end": "2026-12-23T17:00:00",
@@ -3814,7 +3002,7 @@
       "end": "2026-12-26T16:30:00",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6a4696384407827f8aa8e133",
       "soldOut": false,
-      "seatsRemaining": 19,
+      "seatsRemaining": 18,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -4195,7 +3383,7 @@
       "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6b0069b532ce6d08d54c4a07",
       "soldOut": false,
-      "seatsRemaining": 23,
+      "seatsRemaining": 17,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -4466,7 +3654,7 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
+      "title": "Teen Hang Out",
       "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each month, snacks provided!",
       "start": "2026-12-30T16:00:00",
       "end": "2026-12-30T17:00:00",
@@ -5010,6 +4198,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Advisory Board (TAB)",
+      "description": "Help create the teen programs, events and services you'd like to see at Columbine Library through the Teen Advisory Board (TAB)! If you're in grades 7 – 12, enjoy meeting new people and want to make a difference in your library and community, this is the perfect opportunity. Columbine TAB meets twice a month to plan programs and volunteer. Teens from diverse backgrounds are encouraged to participate. Must apply to join. Stop by or apply online at: https://jeffcolibrary.org/volunteer/volunteer-youth/",
+      "start": "2027-01-04T16:00:00",
+      "end": "2027-01-04T17:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b84fa2cc91003a54d985",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Puzzle Race: Free Agent",
       "description": "Race against the clock to complete a 500-piece puzzle in just 75 minutes! Sign up individually or with a partner to be placed on a team. Flex your brain, meet new friends, and piece it all together! The event kicks off with a free agent puzzle race before moving on to the team competition at 6:30pm. Already have a team? Sign up for the team race! Missed registration for the team competition? No problem! You can still register all members of your team for the free agent race instead.",
       "start": "2027-01-04T17:00:00",
@@ -5207,6 +4406,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Book Group (Tuesday Afternoon): Finding My Way",
+      "description": "Book some time to discuss great reads and connect with fellow book lovers at this monthly group! Monthly Theme: Finding My Way",
+      "start": "2027-01-05T13:00:00",
+      "end": "2027-01-05T14:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c4b0821b6e002c10caa6",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Mahjong for Everyone",
       "description": "Dating back to 19th-century China, Mahjong is a tile-based game that has since spread around the world. Learn how to play this game, where players draw and discard tiles to create a winning hand of 14 tiles. All are welcome, from beginners to experienced players. A beginner-friendly coach will be available during the first hour and a half of each session to help new players learn the game. Please bring a current Mahjong card, if you have one. Registration is required for each session. Location: Ken Caryl Ranch House, Shaffer Room at 7676 S Continental Divide Road, Littleton, CO 80127",
       "start": "2027-01-05T13:00:00",
@@ -5270,6 +4480,16 @@
       "end": "2027-01-05T18:45:00",
       "location": "Belmar Library, S. Allison Parkway, Lakewood",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f4792fdeee9abd8ee98cd7",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Virtual / Call In: Hard Times Writing Workshop",
+      "description": "Telling our stories can often help us process our experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all. Save your spot for this Zoom program using the link, meeting ID, and password provided below. Log-in instructions will be emailed out approximately 30 minutes before the start of the program. For security, please do not include your last name or only use your last initial when registering. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate in this online program. If you prefer to join by phone, call 1-669-254-5252 or 646-828-7666. Registration Link Meeting ID: 160 656 3069 Password: 052188",
+      "start": "2027-01-06T08:00:00",
+      "end": "2027-01-06T09:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b1830838c670c22398e9b29",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -5468,6 +4688,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each week, snacks provided!",
+      "start": "2027-01-06T16:00:00",
+      "end": "2027-01-06T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c2f0bc2a23003355a66b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Intro to 3D Printing",
       "description": "New to 3D printing? Discover the basics of this technology and gain experience using PrusaSlicer. Choose one design to print out and then take it home for pickup one week after class. Registration is required.",
       "start": "2027-01-06T16:00:00",
@@ -5615,6 +4846,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Hard Times Writing Workshop",
+      "description": "Sharing our stories can help us make sense of life’s experiences and discover new paths forward. In collaboration with Lighthouse Writers Workshop, we offer a supportive space for writers of all levels to explore their stories and connect with others.",
+      "start": "2027-01-07T14:00:00",
+      "end": "2027-01-07T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b439bc2a23003355a40c",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Cuentacuentos en espanol / Spanish Story Time",
       "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
       "start": "2027-01-07T15:30:00",
@@ -5655,6 +4897,17 @@
       "end": "2027-01-07T20:00:00",
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6b12e9bfa2cc91003a53f85f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Thursday Evening Book Group: Anita De Monte Laughs Last",
+      "description": "Book some time to connect with others and enjoy great reads at the Thursday Evening Book Group! Monthly Theme: Anita De Monte Laughs Last",
+      "start": "2027-01-07T18:00:00",
+      "end": "2027-01-07T19:30:00",
+      "location": "Lakewood Library, W. 20th Ave., Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17ca87821b6e002c10cb76",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -5783,12 +5036,36 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Silver Screen Classics: Marty",
+      "description": "Enjoy an afternoon of classic films from the 1930s–1960s, fresh popcorn and conversation with fellow movie lovers ages 50+. Today's Title: Marty",
+      "start": "2027-01-08T13:00:00",
+      "end": "2027-01-08T15:00:00",
+      "location": "Golden Library, 10th St., Golden",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b9bcbc2a23003355a559",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Junior Readers Book Club",
       "description": "Early readers unite! This book club is perfect for curious minds ages 5 through 8. Each month, we'll dive into a new story together. After the story, we'll chat about what happened and what might come next. The fun doesn't stop there! We'll also do an exciting activity inspired by the book. Stop by for laughter, learning and lots of fun.",
       "start": "2027-01-08T16:00:00",
       "end": "2027-01-08T16:30:00",
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6ad7bd9711bbf300684cb336",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Teen After Hours: Friday Flicks",
+      "description": "See which movies Standley Lake and Jeffco teens love the most! Wear comfy jammies, get cozy with blankets and squishies and invite your friends! Enjoy movies rated PG-13 and lower with provided snacks and drinks. Only teens in grades 6 – 12 are allowed into this program for safety and to encourage peer bonding. There's always something entertaining happening when the library shuts down!",
+      "start": "2027-01-08T18:00:00",
+      "end": "2027-01-08T20:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17bde512cb5700450d04e4",
+      "soldOut": false,
+      "seatsRemaining": 40,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -5929,6 +5206,32 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Self Defense for Teen Girls",
+      "description": "Build confidence in this self-defense workshop for teen girls led by instructors from Lane Academy of Martial Arts! Come ready to learn and engage with other teens in a safe and supportive environment. This event is only for teens in grades 6 – 12. There's always something fun happening when the library shuts down!",
+      "start": "2027-01-09T18:00:00",
+      "end": "2027-01-09T20:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b5d1a2cc91003a54d860",
+      "soldOut": false,
+      "seatsRemaining": 20,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Make Something: Draw Your Own Pet",
+      "description": "Always be creating! Make something one afternoon a month at our adult craft program. All supplies provided. Registration required. Monthly Theme: Draw Your Own Pet With Colored Pencil! Your special pet deserves a portrait! Create realistic drawings of your pet with Prismacolor® colored pencils while learning a variety of techniques with pet portrait artist Sandra Davis. Please note: print out and bring a photograph of your pet at approximately 8 x 10 inches.",
+      "start": "2027-01-10T13:00:00",
+      "end": "2027-01-10T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17beeabc2a23003355a60a",
+      "soldOut": false,
+      "seatsRemaining": 20,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Cuentacuentos en espanol / Spanish Story Time",
       "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
       "start": "2027-01-10T14:15:00",
@@ -6019,6 +5322,16 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Virtual / Call In: Active Minds Mondays — Cuba",
+      "description": "You can always be connecting and learning! Check our website for weekly online Call In/Livestream events covering a variety of intriguing topics. Save your spot for any of the weekly zoom programs with the link, meeting ID and password below. For your security, please do not include your last name or only use your last initial when you register. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate. Link: Meeting Registration - Zoom Call 1.669.254.5252 or 646.828.7666 to join by phone. Meeting ID: 160 283 9630 Password: 268826 Today's Topic: Cuba With U.S. policy toward Cuba currently at a potential inflection point, join Active Minds for a past, present and future look at our communist neighbor to the south. We will cover Castro’s revolution, the Bay of Pigs, the Cuban Missile Crisis, Guantánamo Bay and current implications of the change in U.S. policy.",
+      "start": "2027-01-11T14:00:00",
+      "end": "2027-01-11T15:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b181e4bef9084223853d559",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Paws for Reading",
       "description": "Read with a four-legged friend from the Denver Pet Partners therapy program! Animals, such as dogs, cats and bunnies, are the perfect reading companions because they create a relaxed, comfortable and safe environment for sharing books. Children must be able to read independently and are encouraged to share a favorite book. Registration is recommended and reserves a 15-minute session with a furry friend. Register online at jeffcolibrary.org. Patrons can also register by calling 303-235-5275 or visiting the front desk.",
       "start": "2027-01-11T15:30:00",
@@ -6042,6 +5355,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Advisory Board (TAB)",
+      "description": "Help create the teen programs, events and services you'd like to see at Columbine Library through the Teen Advisory Board (TAB)! If you're in grades 7 – 12, enjoy meeting new people and want to make a difference in your library and community, this is the perfect opportunity. Columbine TAB meets twice a month to plan programs and volunteer. Teens from diverse backgrounds are encouraged to participate. Must apply to join. Stop by or apply online at: https://jeffcolibrary.org/volunteer/volunteer-youth/",
+      "start": "2027-01-11T16:00:00",
+      "end": "2027-01-11T17:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b84fa2cc91003a54d986",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Alzheimer's and Dementia Caregiving Support Group",
       "description": "If you or someone you know is caring for someone affected by Alzheimer's disease or another form of dementia, help is available. The Standley Lake library and the Alzheimer's Association are partnering to offer this support group specifically for caregivers. Led by trained facilitators, this support group provides an opportunity for caregivers to share with each other concerns, coping techniques, and tips when caring for a loved one. Refreshments will be provided.",
       "start": "2027-01-11T18:00:00",
@@ -6059,6 +5383,19 @@
       "end": "2027-01-11T19:30:00",
       "location": "Columbine Library, W. Bowles Ave., Littleton",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6aa349498cf597003f930092",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "An Evening with Neal Shusterman",
+      "description": "What happens when right and wrong aren’t so clear? What if the future isn’t what you expected? New York Times bestselling author Neal Shusterman explores these questions and more through stories that challenge perspectives, spark conversation, and stay with readers long after the final page. From Challenger Deep , winner of the National Book Award, and Courage to Dream , a Sydney Taylor Honor Book, to Scythe , a Michael L. Printz Honor Book, Shusterman brings complex characters and thought-provoking dilemmas to the page. His Unwind Dystology has earned more than 30 domestic and international awards, while Dry and Roxy , co-written with his son Jarrod, explores real-world issues through gripping, high-stakes narratives. With a blend of psychological insight, dramatic tension, and sharp humor, his work connects with readers of all ages. With more than 50 award-winning books for children, teens, and adults, Shusterman received the 2024 Margaret A. Edwards Award and the ALAN Lifetime Achievement Award in recognition of his contributions to young adult literature. He also writes screenplays for film and television. Away from the page, he is the father of four children, each a talented writer and artist in their own right. Join us for an hour of Q&A with Neal Shusterman at Arvada High School. The Bookies will be onsite to sell a limited number of pre-signed copies of Rising Thunder, but please note that Mr. Shusterman will not be available for live autographs or signings.",
+      "start": "2027-01-11T18:00:00",
+      "end": "2027-01-11T19:00:00",
+      "location": "Arvada High School, West 65th Avenue, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b16c4ba6aa6bd003a333470",
+      "soldOut": false,
+      "seatsRemaining": 643,
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -6290,6 +5627,16 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Virtual / Call In: Hard Times Writing Workshop",
+      "description": "Telling our stories can often help us process our experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all. Save your spot for this Zoom program using the link, meeting ID, and password provided below. Log-in instructions will be emailed out approximately 30 minutes before the start of the program. For security, please do not include your last name or only use your last initial when registering. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate in this online program. If you prefer to join by phone, call 1-669-254-5252 or 646-828-7666. Registration Link Meeting ID: 160 656 3069 Password: 052188",
+      "start": "2027-01-13T08:00:00",
+      "end": "2027-01-13T09:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b1830838c670c22398e9b2a",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Baby Time",
       "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
       "start": "2027-01-13T09:15:00",
@@ -6457,6 +5804,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each week, snacks provided!",
+      "start": "2027-01-13T16:00:00",
+      "end": "2027-01-13T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c2f0bc2a23003355a66c",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Baby Time",
       "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
       "start": "2027-01-14T09:15:00",
@@ -6542,6 +5900,17 @@
       "end": "2027-01-14T10:45:00",
       "location": "Ken Caryl Ranch House, South Continental Divide Road, Littleton",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f42483f29b90618e000761",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Hard Times Writing Workshop",
+      "description": "Sharing our stories can help us make sense of life’s experiences and discover new paths forward. In collaboration with Lighthouse Writers Workshop, we offer a supportive space for writers of all levels to explore their stories and connect with others.",
+      "start": "2027-01-14T14:00:00",
+      "end": "2027-01-14T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b439bc2a23003355a40d",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -7002,6 +6371,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Tuesday Afternoon Book Group: How to Age Disgracefully",
+      "description": "Book some time for our monthly Tuesday Afternoon Book Group! Participate in lively discussions of great reads. Monthly Theme: How to Age Disgracefully",
+      "start": "2027-01-19T12:30:00",
+      "end": "2027-01-19T14:00:00",
+      "location": "Lakewood Library, W. 20th Ave., Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c8acbc2a23003355a7fc",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Knit and Natter at Barquentine Brewing Company",
       "description": "Take a little time for yourself and enjoy a relaxing afternoon of creativity and conversation. Knit, crochet or work on any fiber art project in a friendly, welcoming atmosphere. Meet fellow crafters and share patterns and ideas with fiber enthusiasts of all skill levels. Please bring your own supplies. Held at the Barquentine Brewing Company in the Edgewater Public Market, 5505 W 20th Ave Suite 178, Edgewater, CO 80214",
       "start": "2027-01-19T13:00:00",
@@ -7041,6 +6421,16 @@
       "end": "2027-01-19T18:45:00",
       "location": "Belmar Library, S. Allison Parkway, Lakewood",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f4792fdeee9abd8ee98cdd",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Virtual / Call In: Hard Times Writing Workshop",
+      "description": "Telling our stories can often help us process our experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all. Save your spot for this Zoom program using the link, meeting ID, and password provided below. Log-in instructions will be emailed out approximately 30 minutes before the start of the program. For security, please do not include your last name or only use your last initial when registering. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate in this online program. If you prefer to join by phone, call 1-669-254-5252 or 646-828-7666. Registration Link Meeting ID: 160 656 3069 Password: 052188",
+      "start": "2027-01-20T08:00:00",
+      "end": "2027-01-20T09:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b1830838c670c22398e9b2b",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -7262,6 +6652,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each week, snacks provided!",
+      "start": "2027-01-20T16:00:00",
+      "end": "2027-01-20T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c2f0bc2a23003355a66d",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Intro to 3D Printing",
       "description": "New to 3D printing? Discover the basics of this technology and gain experience using PrusaSlicer. Choose one design to print out and then take it home for pickup one week after class. Registration is required.",
       "start": "2027-01-20T16:00:00",
@@ -7371,6 +6772,17 @@
       "url": "https://jeffcolibrary.bibliocommons.com/events/6b0efc9914ad16002cb7862b",
       "soldOut": false,
       "seatsRemaining": 10,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Hard Times Writing Workshop",
+      "description": "Sharing our stories can help us make sense of life’s experiences and discover new paths forward. In collaboration with Lighthouse Writers Workshop, we offer a supportive space for writers of all levels to explore their stories and connect with others.",
+      "start": "2027-01-21T14:00:00",
+      "end": "2027-01-21T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b439bc2a23003355a40e",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -7725,6 +7137,16 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Virtual / Call In: Active Minds Mondays — Italy",
+      "description": "You can always be connecting and learning! Check our website for weekly online Call In/Livestream events covering a variety of intriguing topics. Save your spot for any of the weekly zoom programs with the link, meeting ID and password below. For your security, please do not include your last name or only use your last initial when you register. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate. Link: Meeting Registration - Zoom Call 1.669.254.5252 or 646.828.7666 to join by phone. Meeting ID: 160 283 9630 Password: 268826 Today's Topic: Italy With the third largest economy in the European Union and under the leadership of conservative Giorgia Meloni, Italy plays an important role in the relationship between the Europe and the US. Join Active Minds as we review the rich history of Italy and its current role as a major player in the European Union. We’ll visit Italy’s role in the rise of the European Empire, its rich artistic and scientific contributions of the Renaissance, and its economic and political struggles in the recent past.",
+      "start": "2027-01-25T14:00:00",
+      "end": "2027-01-25T15:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b181e4bef9084223853d55a",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Kids Club",
       "description": "Explore a different activity every Monday afternoon. Have fun with books, STEAM, crafts, games and more! Perfect for kids in kindergarten through fifth grade.",
       "start": "2027-01-25T16:00:00",
@@ -7907,7 +7329,7 @@
       "extractor": "bibliocommons-rss"
     },
     {
-      "title": "Teen Hangout",
+      "title": "Teen Hang Out",
       "description": "Take time to recharge with other teens. Hang out, do homework, make something, play games and relieve any stress. Watch your favorite shows and share your favorite music. Activities vary for each month of this summer hangout, snacks provided!",
       "start": "2027-01-26T15:00:00",
       "end": "2027-01-26T17:00:00",
@@ -7968,6 +7390,16 @@
       "end": "2027-01-26T20:00:00",
       "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/6a5a67e04523092f0030bdac",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Virtual / Call In: Hard Times Writing Workshop",
+      "description": "Telling our stories can often help us process our experiences and find new paths. This safe and supportive weekly writing workshop is free and open to all. Save your spot for this Zoom program using the link, meeting ID, and password provided below. Log-in instructions will be emailed out approximately 30 minutes before the start of the program. For security, please do not include your last name or only use your last initial when registering. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate in this online program. If you prefer to join by phone, call 1-669-254-5252 or 646-828-7666. Registration Link Meeting ID: 160 656 3069 Password: 052188",
+      "start": "2027-01-27T08:00:00",
+      "end": "2027-01-27T09:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b1830838c670c22398e9b2c",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"
@@ -8142,6 +7574,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Teen Hang Out",
+      "description": "Hang out, do homework, make something, play games and relieve stress. Watch your favorite shows and share your favorite music with other teens. Activities vary each week, snacks provided!",
+      "start": "2027-01-27T16:00:00",
+      "end": "2027-01-27T17:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c2f0bc2a23003355a66e",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Magic the Gathering",
       "description": "Make Magic with us! Drop in for Magic the Gathering night. Learn the basic rules and build confidence. You can bring your own deck or build one with our cards.",
       "start": "2027-01-27T18:30:00",
@@ -8245,6 +7688,17 @@
       "extractor": "bibliocommons-rss"
     },
     {
+      "title": "Hard Times Writing Workshop",
+      "description": "Sharing our stories can help us make sense of life’s experiences and discover new paths forward. In collaboration with Lighthouse Writers Workshop, we offer a supportive space for writers of all levels to explore their stories and connect with others.",
+      "start": "2027-01-28T14:00:00",
+      "end": "2027-01-28T16:00:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b439bc2a23003355a40f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
       "title": "Cuentacuentos en espanol / Spanish Story Time",
       "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
       "start": "2027-01-28T15:30:00",
@@ -8343,6 +7797,545 @@
       "end": "2027-01-29T10:45:00",
       "location": "Standley Lake Library, Kipling St., Arvada",
       "url": "https://jeffcolibrary.bibliocommons.com/events/69f481c65c04bc0fc0641495",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Cuentacuentos en espanol / Spanish Story Time",
+      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-29T10:15:00",
+      "end": "2027-01-29T10:45:00",
+      "location": "Edgewater Library, Harlan St., Edgewater",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44f3edeee9abd8ee98b09",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-29T10:30:00",
+      "end": "2027-01-29T11:00:00",
+      "location": "Conifer Library, Main St., Unit 100, Conifer",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f41a6afca21471b7f0db63",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-29T11:15:00",
+      "end": "2027-01-29T11:45:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4792fdeee9abd8ee98ce1",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Let's Dance",
+      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-29T11:15:00",
+      "end": "2027-01-29T11:45:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45c3566c3387a9d08826e",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Finders",
+      "description": "Where did you come from? Find out with a little help from members of the Mountain Genealogists Society. Discover answers to your genealogy questions and get help researching your family’s history. Members and the public meet informally to collaborate on challenging searches and celebrate discoveries.",
+      "start": "2027-01-29T12:30:00",
+      "end": "2027-01-29T15:00:00",
+      "location": "Evergreen Library, County Road 73, Evergreen",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad9216d377296003a4d9a05",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T09:15:00",
+      "end": "2027-01-30T09:45:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3eb1666c3387a9d0877b1",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T09:15:00",
+      "end": "2027-01-30T09:45:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f419c366c3387a9d087e6c",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Digital Photo Storage: Snap, Save, Simplify",
+      "description": "Cloud storage full? Drowning in digital photos? Or just want to simplify your photo management? Look no further: in this class we cover better photo storage strategies.",
+      "start": "2027-01-30T10:00:00",
+      "end": "2027-01-30T11:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b118f60ae0a8e0110bf97ac",
+      "soldOut": false,
+      "seatsRemaining": 10,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T10:15:00",
+      "end": "2027-01-30T10:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f477a8213814b1b525a99f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Let's Dance",
+      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T10:15:00",
+      "end": "2027-01-30T10:45:00",
+      "location": "Edgewater Library, Harlan St., Edgewater",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4729c24bd39b0b5e918b5",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T11:15:00",
+      "end": "2027-01-30T11:45:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3f0bfcdd2f7e31fe3cc2a",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Cuentacuentos en espanol / Spanish Story Time",
+      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-30T11:15:00",
+      "end": "2027-01-30T11:45:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44e4c24bd39b0b5e916f4",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Discovery Play",
+      "description": "Join us for some hands-on fun! Strengthen your child's STEAM (Science, Technology, Engineering, Art, and Math) skills in this self-paced program. Enjoy quality time while you learn and discover together with interactive activities.",
+      "start": "2027-01-30T15:30:00",
+      "end": "2027-01-30T16:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f470b3f29b90618e000af9",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Cuentacuentos en espanol / Spanish Story Time",
+      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-01-31T14:15:00",
+      "end": "2027-01-31T14:45:00",
+      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4571ef29b90618e0009b4",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T09:15:00",
+      "end": "2027-02-01T09:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3e91ef29b90618e0001d4",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Preschool Time",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T09:15:00",
+      "end": "2027-02-01T09:45:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44b2edeee9abd8ee98ad4",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T10:15:00",
+      "end": "2027-02-01T10:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f414a766c3387a9d087cbb",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Let's Dance",
+      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T10:15:00",
+      "end": "2027-02-01T10:45:00",
+      "location": "Golden Library, 10th St., Golden",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45ff2deee9abd8ee98c0e",
+      "soldOut": false,
+      "seatsRemaining": 38,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Preschool Time",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T11:15:00",
+      "end": "2027-02-01T11:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f444e2f29b90618e0008b3",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T11:15:00",
+      "end": "2027-02-01T11:45:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f481c65c04bc0fc0641497",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-01T11:15:00",
+      "end": "2027-02-01T11:45:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f419c366c3387a9d087e6e",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Library for All",
+      "description": "The library is more than a collection of books, it’s a place where everyone can learn, play and create. We welcome teens and adults with disabilities and their caregivers to make crafts, create art, play games and explore the library. Enjoy music, story times and guest speakers. Each program is tailored to the audience’s unique interests and ability levels.",
+      "start": "2027-02-01T13:00:00",
+      "end": "2027-02-01T14:00:00",
+      "location": "Evergreen Library, County Road 73, Evergreen",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad7bd2d11bbf300684cb31a",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Virtual / Call In: Active Minds Mondays — Muhammad Ali",
+      "description": "You can always be connecting and learning! Check our website for weekly online Call In/Livestream events covering a variety of intriguing topics. Save your spot for any of the weekly zoom programs with the link, meeting ID and password below. For your security, please do not include your last name or only use your last initial when you register. If you are 13 years old or younger, please be sure you have a guardian’s permission to participate. Link: Meeting Registration - Zoom Call 1.669.254.5252 or 646.828.7666 to join by phone. Meeting ID: 160 283 9630 Password: 268826 Today's Topic: Muhammad Ali Born Cassius Clay, the professional boxer known as Muhammad Ali was widely regarded as one of the most accomplished and controversial sports figures of the 20th century. Known for his outspoken approach, Ali fought for Civil Rights in both words and actions. He was an outspoken critic of the Vietnam War and was banned from boxing for over three years for refusing to be inducted after being drafted. Despite losing these years in the prime of his career, Ali’s accomplishments in the ring remain unmatched. Join Active Minds as we review the life and legacy of the man often referred to simply as “The Greatest.”",
+      "start": "2027-02-01T14:00:00",
+      "end": "2027-02-01T15:00:00",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b181e4bef9084223853d55b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Yarn 'n' Stitch",
+      "description": "Bring your fiber arts projects and connect with fellow fiber arts enthusiasts! Whether you knit, crochet, embroider, sew, cross stitch or weave on a little loom, this program will connect you with like-minded people while you work on your projects. Chat with other crafters and swap tips, tricks and patterns! All skill levels are welcome. Please bring your own supplies. Coffee, tea and snacks provided.",
+      "start": "2027-02-01T15:30:00",
+      "end": "2027-02-01T17:00:00",
+      "location": "Evergreen Library, County Road 73, Evergreen",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6aa3456d8cf597003f92ffc4",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Kids Club",
+      "description": "Explore a different activity every Monday afternoon. Have fun with books, STEAM, crafts, games and more! Perfect for kids in kindergarten through fifth grade.",
+      "start": "2027-02-01T16:00:00",
+      "end": "2027-02-01T16:45:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6ad7be22a66d123e2bd5539b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Library Lounge: After-School Program for Middle Schoolers",
+      "description": "Looking for a fun, safe and inspiring place to hang out after school? Head to Conifer Library for an after-school program just for middle schoolers! Enjoy a mix of activities designed to spark creativity and connect with others — or simply relax, read or do homework. Snacks will be provided. Monthly Theme: Personalized Valentine's Cards Please note: scheduled activities are subject to change.",
+      "start": "2027-02-01T16:00:00",
+      "end": "2027-02-01T17:00:00",
+      "location": "Conifer Library, Main St., Unit 100, Conifer",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b06f8c53cb5e2009c1c863b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Teen Advisory Board (TAB)",
+      "description": "Help create the teen programs, events and services you'd like to see at Columbine Library through the Teen Advisory Board (TAB)! If you're in grades 7 – 12, enjoy meeting new people and want to make a difference in your library and community, this is the perfect opportunity. Columbine TAB meets twice a month to plan programs and volunteer. Teens from diverse backgrounds are encouraged to participate. Must apply to join. Stop by or apply online at: https://jeffcolibrary.org/volunteer/volunteer-youth/",
+      "start": "2027-02-01T16:00:00",
+      "end": "2027-02-01T17:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17b84fa2cc91003a54d987",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "BYOB(ook) Group at Vinnola's Italian Market: Spy/Espionage",
+      "description": "Take book club where stories and specialties come together at Vinnola's Italian Market & Deli! Pair good books with great company and savor every chapter. Meets at: Vinnola's Italian Market, 7750 W 38th Ave, Wheat Ridge, Colorado 80033 This Month's Theme: Spy/Espionage",
+      "start": "2027-02-01T18:00:00",
+      "end": "2027-02-01T19:30:00",
+      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6a3d73ef296ea565de2eb920",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Intercambio Spanish Conversation Table",
+      "description": "Practice your Spanish with other friendly language learners. This is not an instructional course, but rather a great opportunity to chat and improve your skills through facilitated conversation. All ability levels are welcome. Habla español en un entorno amigable. Este no es un curso instructivo, sino una gran oportunidad para conversar y mejorar tus habilidades a través de una conversación facilitada. Todos los niveles son bienvenidos.",
+      "start": "2027-02-01T18:00:00",
+      "end": "2027-02-01T19:30:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6aa349498cf597003f930094",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T09:15:00",
+      "end": "2027-02-02T09:45:00",
+      "location": "Golden Library, 10th St., Golden",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f40aafdeee9abd8ee98691",
+      "soldOut": false,
+      "seatsRemaining": 38,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Preschool Time",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T09:15:00",
+      "end": "2027-02-02T09:45:00",
+      "location": "Lakewood Library, W. 20th Ave., Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f448ec5c04bc0fc06411a3",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T09:15:00",
+      "end": "2027-02-02T09:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f414a766c3387a9d087cbc",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Google Docs: Foundations",
+      "description": "Learn how to use this free cloud program (similar to Microsoft Word) to create written documents, and then access your files from anywhere! Docs is great for sharing and collaborating with others. Personal device not required.",
+      "start": "2027-02-02T10:00:00",
+      "end": "2027-02-02T11:30:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b1191220b1c3600d4c451fc",
+      "soldOut": false,
+      "seatsRemaining": 10,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T10:15:00",
+      "end": "2027-02-02T10:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3e91ef29b90618e0001d5",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Toddler Time",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T10:15:00",
+      "end": "2027-02-02T10:45:00",
+      "location": "Edgewater Library, Harlan St., Edgewater",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f41bd166c3387a9d087f4f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Preschool Time",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T10:15:00",
+      "end": "2027-02-02T10:45:00",
+      "location": "Golden Library, 10th St., Golden",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44cbc213814b1b525a779",
+      "soldOut": false,
+      "seatsRemaining": 38,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Let's Dance",
+      "description": "Wiggle, dance and have fun while building little brains! Families welcome. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T10:15:00",
+      "end": "2027-02-02T10:45:00",
+      "location": "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f45f29cdd2f7e31fe3d23f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T10:30:00",
+      "end": "2027-02-02T11:00:00",
+      "location": "Conifer Library, Main St., Unit 100, Conifer",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f479decdd2f7e31fe3d369",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Baby Time",
+      "description": "Help the littlest minds develop and grow. Bounce, sing, rhyme and read with your baby! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T11:15:00",
+      "end": "2027-02-02T11:45:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f3f0bfcdd2f7e31fe3cc2d",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T11:15:00",
+      "end": "2027-02-02T11:45:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f481c65c04bc0fc0641498",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Cuentacuentos en espanol / Spanish Story Time",
+      "description": "Ven con tu familia a compartir cuentos, rimas y arte en español. Todos son bienvenidos. Join us for family fun as we share stories, rhymes and art in Spanish. All are welcome! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T11:15:00",
+      "end": "2027-02-02T11:45:00",
+      "location": "Arvada Balsam Temporary Library, Balsam Street, Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f44db8f29b90618e00093f",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Knit and Natter at Barquentine Brewing Company",
+      "description": "Take a little time for yourself and enjoy a relaxing afternoon of creativity and conversation. Knit, crochet or work on any fiber art project in a friendly, welcoming atmosphere. Meet fellow crafters and share patterns and ideas with fiber enthusiasts of all skill levels. Please bring your own supplies. Held at the Barquentine Brewing Company in the Edgewater Public Market, 5505 W 20th Ave Suite 178, Edgewater, CO 80214",
+      "start": "2027-02-02T13:00:00",
+      "end": "2027-02-02T15:00:00",
+      "location": "Edgewater Library, Harlan St., Edgewater",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b070c6c5ce6ca0041ec5a8b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Book Group (Tuesday Afternoon): Lady Tremaine",
+      "description": "Book some time to discuss great reads and connect with fellow book lovers at this monthly group! Monthly Theme: Lady Tremaine",
+      "start": "2027-02-02T13:00:00",
+      "end": "2027-02-02T14:00:00",
+      "location": "Standley Lake Library, Kipling St., Arvada",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b17c4b0821b6e002c10caa7",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Mahjong for Everyone",
+      "description": "Dating back to 19th-century China, Mahjong is a tile-based game that has since spread around the world. Learn how to play this game, where players draw and discard tiles to create a winning hand of 14 tiles. All are welcome, from beginners to experienced players. A beginner-friendly coach will be available during the first hour and a half of each session to help new players learn the game. Please bring a current Mahjong card, if you have one. Registration is required for each session. Location: Ken Caryl Ranch House, Shaffer Room at 7676 S Continental Divide Road, Littleton, CO 80127",
+      "start": "2027-02-02T13:00:00",
+      "end": "2027-02-02T16:00:00",
+      "location": "Deer Creek Library, Bradford Road, Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b0702ac3e2a5f0050f1acd0",
+      "soldOut": false,
+      "seatsRemaining": 36,
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Preschool Time",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun! Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T13:15:00",
+      "end": "2027-02-02T13:45:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f445f35c04bc0fc0641141",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Tuesday Afternoon Book Group: Cowboys & East Indians",
+      "description": "Enjoy lively discussions of great reads with fellow book lovers at the Tuesday Afternoon Book Group. Monthly Theme: Cowboys & East Indians",
+      "start": "2027-02-02T14:00:00",
+      "end": "2027-02-02T16:00:00",
+      "location": "Columbine Library, W. Bowles Ave., Littleton",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b006b5432ce6d08d54c4ab2",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Intercambio Spanish Conversation Table",
+      "description": "Gather with other friendly language learners and practice your Spanish together! This is not an instructional course, but rather a casual opportunity to hang out, chat, and improve your skills through conversation. All ability levels are welcome.",
+      "start": "2027-02-02T18:00:00",
+      "end": "2027-02-02T19:30:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/6b12e771bc2a23003354c87b",
+      "sourceName": "Jefferson County Public Library",
+      "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
+      "extractor": "bibliocommons-rss"
+    },
+    {
+      "title": "Family Time",
+      "description": "It’s reading fun for everyone! Gather the whole family for engaging stories, dancing, singing and rhyming. Keep the fun going with 1000 Books Before Kindergarten ! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "start": "2027-02-02T18:15:00",
+      "end": "2027-02-02T18:45:00",
+      "location": "Belmar Library, S. Allison Parkway, Lakewood",
+      "url": "https://jeffcolibrary.bibliocommons.com/events/69f4792fdeee9abd8ee98ce3",
       "sourceName": "Jefferson County Public Library",
       "sourceUrl": "https://gateway.bibliocommons.com/v2/libraries/jeffcolibrary/rss/events?page=1",
       "extractor": "bibliocommons-rss"

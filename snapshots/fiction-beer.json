@@ -1,8 +1,8 @@
 {
   "source": "Fiction Beer",
   "sourceUrl": "https://fictionbeer.com/taproom-events",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 32,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 35,
   "events": [
     {
       "title": "New Year's Eve Party",
@@ -95,11 +95,31 @@
       "extractor": "squarespace"
     },
     {
+      "title": "Grown-Up Book Fair w/ Second Star to the Right",
+      "start": "2026-12-20T15:00:00",
+      "end": "2026-12-20T18:00:00",
+      "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
+      "url": "https://fictionbeer.com/events/2026/12/20/grown-up-book-fair-w-second-star-to-the-right",
+      "sourceName": "Fiction Beer",
+      "sourceUrl": "https://fictionbeer.com/taproom-events",
+      "extractor": "squarespace"
+    },
+    {
       "title": "Almost Christmas Concert + Celtic Open Session with Denver Celtic Night & Down the Back Lane",
       "start": "2026-12-19T19:00:00",
       "end": "2026-12-19T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
       "url": "https://fictionbeer.com/events/2026/12/19/almost-christmas-concert-celtic-session-with-denver-celtic-night",
+      "sourceName": "Fiction Beer",
+      "sourceUrl": "https://fictionbeer.com/taproom-events",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Cookie Bake Off",
+      "start": "2026-12-19T14:00:00",
+      "end": "2026-12-19T17:00:00",
+      "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
+      "url": "https://fictionbeer.com/events/2026/12/19/cookie-bake-off",
       "sourceName": "Fiction Beer",
       "sourceUrl": "https://fictionbeer.com/taproom-events",
       "extractor": "squarespace"
@@ -320,6 +340,16 @@
       "end": "2026-12-01T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
       "url": "https://fictionbeer.com/events/2026/12/1/game-night",
+      "sourceName": "Fiction Beer",
+      "sourceUrl": "https://fictionbeer.com/taproom-events",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Qties & Cuties: A Comedy Open Mic Safe Space",
+      "start": "2027-01-06T19:00:00",
+      "end": "2027-01-06T21:00:00",
+      "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
+      "url": "https://fictionbeer.com/events/2027/1/6/qties-cuties-a-comedy-open-mic-safe-space",
       "sourceName": "Fiction Beer",
       "sourceUrl": "https://fictionbeer.com/taproom-events",
       "extractor": "squarespace"

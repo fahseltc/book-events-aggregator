@@ -1,33 +1,9 @@
 {
   "source": "Spicy Librarian / Romance Discovery",
   "sourceUrl": "https://www.eventbrite.com/o/108589566061",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 12,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 11,
   "events": [
-    {
-      "title": "Storylines by Sav Pop Up",
-      "description": "Storylines by Sav will be in store Dec. 5th.",
-      "start": "2026-12-05T10:00:00-07:00",
-      "end": "2026-12-05T14:00:00-07:00",
-      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/storylines-by-sav-pop-up-tickets-2005653954970",
-      "soldOut": false,
-      "sourceName": "Spicy Librarian / Romance Discovery",
-      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
-      "extractor": "eventbrite"
-    },
-    {
-      "title": "Romance Discovery Book Club - Overdue by Stephanie Perkins",
-      "description": "Spicy Librarian presents a romance discovery book club. Each month will be a different book from a different romance sub-genre.",
-      "start": "2026-12-07T18:30:00-07:00",
-      "end": "2026-12-07T19:30:00-07:00",
-      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
-      "url": "https://www.eventbrite.com/e/romance-discovery-book-club-overdue-by-stephanie-perkins-tickets-2003364163141",
-      "soldOut": false,
-      "sourceName": "Spicy Librarian / Romance Discovery",
-      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
-      "extractor": "eventbrite"
-    },
     {
       "title": "Self Care Late Night Shopping",
       "description": "Come take care of your self while you shop for everyone on your holiday list this season!",
@@ -36,6 +12,18 @@
       "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
       "url": "https://www.eventbrite.com/e/self-care-late-night-shopping-tickets-2005654153564",
       "soldOut": false,
+      "sourceName": "Spicy Librarian / Romance Discovery",
+      "sourceUrl": "https://www.eventbrite.com/o/108589566061",
+      "extractor": "eventbrite"
+    },
+    {
+      "title": "Romance Discovery Book Club - Overdue by Stephanie Perkins",
+      "description": "Spicy Librarian presents a romance discovery book club. Each month will be a different book from a different romance sub-genre.",
+      "start": "2026-12-14T18:30:00-07:00",
+      "end": "2026-12-14T20:30:00-07:00",
+      "location": "Spicy Librarian — 3040 Blake Street, #110, Denver, CO 80205",
+      "url": "https://www.eventbrite.com/e/romance-discovery-book-club-overdue-by-stephanie-perkins-tickets-2003364163141",
+      "soldOut": true,
       "sourceName": "Spicy Librarian / Romance Discovery",
       "sourceUrl": "https://www.eventbrite.com/o/108589566061",
       "extractor": "eventbrite"

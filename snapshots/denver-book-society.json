@@ -1,7 +1,7 @@
 {
   "source": "Denver Book Society",
   "sourceUrl": "https://thedenverbooksociety.com/events",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 14,
   "events": [
     {
@@ -22,7 +22,6 @@
       "end": "2026-12-06T10:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203486607",
-      "soldOut": false,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-run-club-tickets-2005203626024",
       "extractor": "jsonld"
@@ -34,7 +33,6 @@
       "end": "2026-12-07T20:00:00-07:00",
       "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/dbs-winter-gathering-tickets-2004620462767",
-      "soldOut": true,
       "sourceName": "Denver Book Society",
       "sourceUrl": "https://www.eventbrite.com/e/dbs-winter-gathering-tickets-2004620462767",
       "extractor": "jsonld"

@@ -1,8 +1,8 @@
 {
   "source": "Slowpoke Books",
   "sourceUrl": "https://www.slowpokebooks.com/calendar",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
-  "count": 5,
+  "capturedAt": "2026-12-09T04:00:52.907Z",
+  "count": 11,
   "events": [
     {
       "title": "Closed for Christmas Day",
@@ -21,6 +21,27 @@
       "end": "2026-12-19T12:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
       "url": "https://www.slowpokebooks.com/calendar/storytime121926",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Cozy Hours!",
+      "start": "2026-12-18T18:00:00",
+      "end": "2026-12-18T20:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/cozy-hours-n6b8z-f4mb6",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Preschool Story Time",
+      "description": "Join Kachine from Good Practice art cafe for a preschool storytime featuring books on art and creativity!",
+      "start": "2026-12-12T11:00:00",
+      "end": "2026-12-12T12:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/storytime121926-mt9xg",
       "sourceName": "Slowpoke Books",
       "sourceUrl": "https://www.slowpokebooks.com/calendar",
       "extractor": "squarespace"
@@ -46,11 +67,51 @@
       "extractor": "squarespace"
     },
     {
+      "title": "Cozy Hours!",
+      "start": "2027-01-15T18:00:00",
+      "end": "2027-01-15T20:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/cozy-hours-n6b8z-f4mb6-s72hl-efnnl",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "The Weird Book Club",
+      "start": "2027-01-12T18:00:00",
+      "end": "2027-01-12T20:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/short-stack-novella-book-club-2d56n-9t944-3czhr",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Short Stack: Novella Book Club",
+      "start": "2027-01-10T09:00:00",
+      "end": "2027-01-10T11:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/short-stack-novella-book-club-zjjn6-akf8z",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
       "title": "TransGenre Book Club",
       "start": "2027-01-06T18:00:00",
       "end": "2027-01-06T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
       "url": "https://www.slowpokebooks.com/calendar/short-stack-novella-book-club-2d56n-cwj3m",
+      "sourceName": "Slowpoke Books",
+      "sourceUrl": "https://www.slowpokebooks.com/calendar",
+      "extractor": "squarespace"
+    },
+    {
+      "title": "Closed for New Years Day",
+      "start": "2027-01-01T10:00:00",
+      "end": "2027-01-01T18:00:00",
+      "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "url": "https://www.slowpokebooks.com/calendar/closed-for-thanksgiving-myg4n-rtllj",
       "sourceName": "Slowpoke Books",
       "sourceUrl": "https://www.slowpokebooks.com/calendar",
       "extractor": "squarespace"

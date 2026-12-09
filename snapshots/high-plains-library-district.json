@@ -1,674 +1,9 @@
 {
   "source": "High Plains Library District",
   "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 300,
   "events": [
-    {
-      "title": "Stay and Play",
-      "description": "Explore, create, and imagine at Stay & Play!",
-      "start": "2026-12-04T10:00:00",
-      "location": "Glenn A. Jones, M.D. Memorial Library in Milliken",
-      "url": "https://highplains.libcal.com/event/17577378",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Wiggle Worms",
-      "description": "Come for informal play and socialization time. Afterwards, enjoy a small snack.",
-      "start": "2026-12-04T10:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/15859439",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Makerspace Open Studio",
-      "description": "I​nterested in 3D printing, laser cutting & engraving, Cricut, or looking for a space to work on your personal maker projects? Our drop-in makerspace offers a range of maker equipment for craftspeople of any skill level! Our equipment is free to use and are first come, first serve. Some materials are provided, on a limited basis. Outside materials are permitted, subject to staff approval. Maximum 2 projects per day per patron, dependent on makerspace usage. No projects may begin within the last 15 minutes of open studio.​ Patrons must be at least 12 years old or accompanied by an adult to use the Makerspace and are required to sign a behavior agreement during their first visit of the calendar year. Hours: Monday 3pm-7pm Tuesday 3pm-7pm Wednesday 3pm-7pm Thursday 10am-2pm Friday 10am-2pm 2nd Saturday of the month 10:00am-2:00pm 3D Printing Makers are welcome to one 3D print project at a time. Maximum print time: 2 hours. New print requests can only be made after previous prints are completed. Color and material are limited to what is already loaded at the time of printing. Outside materials are not permitted for 3D printing. Laser Cutting/Engraving (Glowforge) Makers are welcome to one 6” x 6” sheet of wood or 4” x 4” sheet of acrylic per week* while supplies last. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Die cutting (Cricut Machine) Makers are welcome to one 12” x 12” sheet of permanent vinyl, removable vinyl, or iron on vinyl per week* while supplies last. Color availability varies. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Low-Tech Crafting Alongside our machines and technology, we offer plenty of hands-on, “low-tech” crafting options like button making, Perler beads, painting, and more. Projects may change based on availability and interest, so there’s always something new to try. Stop by our Makerspace to see what you can create!",
-      "start": "2026-12-04T10:00:00",
-      "location": "Fort Lupton Public & School Library - Public Branch",
-      "url": "https://highplains.libcal.com/event/16830686",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Farr Family Storytime",
-      "description": "Join in the fun with stories, songs, rhymes and more to encourage the development of early literacy skills for children and their caregiver.",
-      "start": "2026-12-04T10:30:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17058292",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LINC Mini-Makers STEAM Storytime",
-      "description": "Mini-Makers is a STEAM (Science, Technology, Engineering, Art, Mathematics) based storytime for preschoolers and their caregivers. We’ll take storytime beyond the books to include a variety of hands-on activities to share age appropriate STEAM based concepts and skills. Activities intended for ages 3-6.",
-      "start": "2026-12-04T11:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/17666270",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Signs & Stories",
-      "description": "Join us for an interactive storytime where families will learn American Sign Language (ASL) signs through stories, songs, and rhymes. We’ll explore how using ASL can enhance communication and support early language development. Each storytime will introduce a few new ASL signs, helping families gradually build their signing vocabulary together. Designed for families interested in learning ASL in a fun, engaging environment.",
-      "start": "2026-12-04T13:30:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17058298",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "English Conversation Hour @ Riverside",
-      "description": "Are you looking for a place to practice your English speaking and listening skills? Join us for English Conversation Hour every Friday afternoon at the Riverside Library! Each week, a native speaker will facilitate an activity to prompt and encourage conversation. All skill levels are welcome!",
-      "start": "2026-12-04T14:00:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/15650794",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Beyond the Classroom: Ducks in Disguise",
-      "description": "Weekly enrichment activities for kids in grades 3-5 who are homeschoolers, online academy youth, and Frontier Academy students who aren't in school on Friday afternoons. Beyond the Classroom sessions feature STEM activities, arts and crafts, and a variety of other experiences for kids to connect, explore, and discover in a non-traditional forum. In Beyond the Classroom: Ducks in Disguise , kids will transform a rubber duck into a favorite character. Space is limited; free tickets will be distributed starting at 2:30 pm.",
-      "start": "2026-12-04T15:00:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/17097023",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Face Painting Friday",
-      "description": "Stop by and hang out as we face paint every first and third friday of every month! After school from 3:30-4:30pm. Paint your own face, someone else's, or volunteer your face to be painted! We have a limit of 8 face painters per session, must be ages 10-17 to paint faces. There is no age limit to have your face painted, first come first served. We will not spend more than 15 minutes on a single face. We will use cream body paint also know as 'grease paint'. Not recommended for sensitive faces.",
-      "start": "2026-12-04T15:30:00",
-      "location": "Kersey Library",
-      "url": "https://highplains.libcal.com/event/16160023",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Cafe: After School Snacks",
-      "description": "The Riverside Library and Weld Food Bank are partnering to serve free after school snacks Monday through Friday. Snacks will be served to children 0 to 18 years old from 3:30 PM - 4:30 PM. Food is available on a first-come, first-served basis.",
-      "start": "2026-12-04T15:30:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/17284914",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Lounge",
-      "description": "Every Friday teens aged 12-18 are invited to lounge in the Riverside programming room to enjoy video games, music, refreshments and more!",
-      "start": "2026-12-04T16:00:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/17562982",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Winterfest featuring Cookies & Cocoa with Santa!",
-      "description": "Celebrate the magic of the season at Winterfest featuring Cookies & Cocoa with Santa! The Fort Lupton Recreation Center and Public & School Library are teaming up once again for an evening of festive fun, holiday traditions, and memories for the whole family! Start your holiday adventure at the Library , where Santa will share a special reading of Mr. Willowby's Christmas Tree at 3:30 PM. Enjoy cookies, hot cocoa, and a little Christmas magic before Santa makes his way to the Recreation Center! The festivities continue at the Rec Center , where families can enjoy games, crafts, bounce houses, holiday performances by local students, photo booths, and, of course, photos with Santa! Hop aboard the festive Fort Lupton trolley for a ride between locations and enjoy the holiday cheer along the way. Please note: Winterfest takes place at two locations this year. The majority of activities, including games, crafts, and photos with Santa, will be held at the Fort Lupton Recreation Center. The library will host a special Santa storytime and offer limited cookies and cocoa.",
-      "start": "2026-12-05T15:30:00",
-      "location": "Fort Lupton Public & School Library - Public Branch",
-      "url": "https://highplains.libcal.com/event/17123474",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Adaptive Storytime",
-      "description": "Adaptive Storytime is a space to foster the early literacy skills of neurodivergent children or children who benefit from multisensory approaches to learning. This smaller group event is designed to be welcoming for different abilties and needs. Adaptive Storytime incorporates movement, music, stories, sensory options, and play. Activities presented generally fall within a preschool interest level, but older children are welcome. Siblings are welcome to attend. One registration per family.",
-      "start": "2026-12-05T09:30:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/15672137",
-      "seatsRemaining": 6,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Youth Biz Market Day",
-      "description": "Find the perfect holiday gift at the Youth Biz Market Day! Our young entrepreneurs have created creative, one-of-a-kind products that make shopping merry and bright. Shop small, give joyfully, and cheer on the innovators of tomorrow!",
-      "start": "2026-12-05T10:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/15512618",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Erie Saturday Family Storytime",
-      "description": "It's Saturday Family Storytime! Come read, talk, play, write and sing together. Kids 5 and under will enjoy great songs and stories and families will enjoy spending time together on the weekend! This event is first come, first seated and may fill to capacity, so please consider arriving early.",
-      "start": "2026-12-05T10:30:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/15672194",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Teen Dungeons & Dragons One-shot",
-      "description": "Join us for a game of D&D! Whether you're an experienced player or just starting out, come enjoy the collaborative storytelling adventure! Please prepare a level 5 character to bring with you.",
-      "start": "2026-12-05T10:30:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/16422626",
-      "seatsRemaining": 3,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LINC Family Storytime",
-      "description": "Family storytime is designed for ages 3-5 but all ages are welcome. This storytime includes songs, books, and activities to support early literacy skills and foster a love of reading for both children and their caregivers.",
-      "start": "2026-12-05T11:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/16907224",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "PopUp @ 2026 Merry Mead Christmas",
-      "description": "Celebrate the holiday season at the Mead Community Center with festive activities, local vendors, delicious treats, and a special visit from Santa! The PopUp Library will be there too. Come and get your PopUp stamp, check out a holiday book, and enjoy a family-friendly holiday experience. The Mead Community Center is located at 401 3rd Street, Mead, CO 80542, in downtown Mead near Mead Town Park. Event details- 2026 Merry Mead Christmas | Mead, CO",
-      "start": "2026-12-05T11:00:00",
-      "location": "Offsite",
-      "url": "https://highplains.libcal.com/event/18006386",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Coptic Medieval Bookbinding Workshop",
-      "description": "Step back in time and discover the fascinating history of bookbinding, with a special look at the unique traditions of Coptic bookmaking. Coptic binding is a unique form of bookmaking where folded sheets of paper, called signatures, are sewn together in a chain-like pattern. This technique creates books with open spines and pages that stay flat when you open them. In this hands-on workshop, you’ll create your own Coptic-style bound book to take home. No experience or supplies needed, just bring yourself!",
-      "start": "2026-12-05T12:00:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17646420",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Workmobile @ Roots of Hope Juntos Agricultural Conference Celebration",
-      "description": "Come check out the district's new mobile service vehicle, the Workmobile, which will provide workforce and library services. Location: University of Northern Colorado, Rocky Mountain Grand Ballroom, 2101 10th Ave, Greeley, CO 80631",
-      "start": "2026-12-05T12:00:00",
-      "location": "Offsite",
-      "url": "https://highplains.libcal.com/event/18051945",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "The Stitch Exchange",
-      "description": "Bring your current craft project and enjoy a relaxing hour of creativity with fellow makers! The Stitch Exchange is a patron-led gathering where adults can work on their own crafts—knitting, crochet, embroidery, sewing, or any portable project—while sharing ideas and conversation. Whether you’re an experienced crafter or just getting started, come stitch, craft, and connect with your community.",
-      "start": "2026-12-05T13:00:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/16574466",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Dungeons & Dragons for Tweens & Teens",
-      "description": "Whether you are a master at fighting monsters or just beginning your journey, we have a spot at the table for you! Need Help? Don't worry! We have a Dragon Master who is eager to help you find your way. This program is for Tweens & Teens (ages 10-17).",
-      "start": "2026-12-05T13:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18066892",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "DIY Gifts K-2nd Grade",
-      "description": "Come make a variety of homemade gifts to give to your family, friends, or teachers! This program is for children who are in kindergarten - 2nd grade. Registration required.",
-      "start": "2026-12-05T14:00:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/17616102",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Holiday Wreaths",
-      "description": "Decorate your door with your very own homemade wreath! We'll provide the supplies for you to decorate and make your own wreaths.",
-      "start": "2026-12-05T14:00:00",
-      "location": "Grover Library",
-      "url": "https://highplains.libcal.com/event/17913265",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Old Fashioned Christmas",
-      "description": "Help us kick off the holiday season at Eaton Middle School with games, crafts, Santa, and much more! Don't miss the bookmobile in the Parade of Lights right after all the festivities!",
-      "start": "2026-12-05T14:30:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18071544",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Centennial State Ballet Presents: Excerpts from the Nutcracker",
-      "description": "Come to the library to see selections from the Nutcracker Ballet! Performed by the Centennial State Ballet.",
-      "start": "2026-12-05T15:00:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17898317",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LINC Discovery Hub CLOSED",
-      "description": "The LINC Discovery Hub will be CLOSED on the first Sunday of every month for maintenance. El LINC Discovery Hub estará CERRADO el primer domingo de cada mes por mantenimiento.",
-      "start": "2026-12-06T00:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/15738505",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Holiday Tree Pavlova",
-      "description": "Celebrate the holiday season with a sweet and festive cooking demonstration! This workshop will teach you how to create a beautiful Holiday Tree Pavlova, a show-stopping dessert made with crisp, delicate meringue, and fluffy whipped cream. Discover the basics of making meringue, learn how to shape and assemble it into a charming holiday tree, and pick up tips for decorating and serving this elegant dessert. No previous baking experience is required. Come ready to learn, create, and enjoy a little holiday sweetness!",
-      "start": "2026-12-06T13:30:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17698162",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "A Year with Agatha: Murder Mystery Tea Party Celebration",
-      "description": "Celebrate a year of intrigue, clever plotting, and the timeless charm of Agatha Christie with an afternoon of suspenseful fun. Sip tea, enjoy a playful murder mystery, and test your detective skills as you unravel the clues. This special event marks the finale of our year-long Agatha Christie celebration, and participants can collect their passport prize! Don’t miss this festive send-off to a year of mysteries!",
-      "start": "2026-12-06T14:30:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/15498639",
-      "seatsRemaining": 1,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "\"New To You\" Kids Book Exchange",
-      "description": "We're hosting a children's book exchange to get your family ready for cozy reading season. Bring up to ten gently used children's books per child to exchange for new to you reading material. The books might not be new, but they're new to you! Books will be accepted before the event starting on Monday, November 30th. Please bring them to the front desk and plan to keep track of your exchange slip. We will accept books up until 15 minutes before the end of the event on Sunday, December 6th. Accepted items include: board books picture books leveled readers early chapter books middle grade chapter books graphic novels",
-      "start": "2026-12-06T15:00:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/17784105",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Monthly Craft Kit",
-      "description": "This month's craft is a cross-stitch pattern. Kits include pattern, fabric, and floss. Skill levels may vary from kit to kit. Pick up kits at Centennial Park Library, kits will be held till the end of the month.",
-      "start": "2026-12-07T09:00:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/17922172",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Take and Make: Vintage Fabric Ornaments",
-      "description": "‘Tis the season to get crafty, with these keepsake worthy baubles! These vintage folded fabric ornaments will fascinate both the young and old when complete and hanging on the tree. Limit 25, registration required.",
-      "start": "2026-12-07T09:00:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17866478",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Erie Twinkle Babies",
-      "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual storytimes.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/17605792",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Farr Music and Movement Storytime",
-      "description": "Music and Movement is a storytime designed for children and caregivers to get up and move together while enhancing motor skills and reinforcing early literacy skills. Instruments and activities are geared toward children ages 3 - 5.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17058099",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Mead Library Twinkle Babies",
-      "description": "Join us for Twinkle Babies Storytime! This storytime is designed specifically for babies from birth to about 18 months. You'll learn songs, stories, and the fundamental tools for aiding your baby's healthy development. Participants register for the full 8 week session.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Mead Library",
-      "url": "https://highplains.libcal.com/event/17313882",
-      "seatsRemaining": 23,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Riverside Tales for Tots",
-      "description": "Storytime for children ages 18 months to 3 years and their caregivers featuring stories, songs and fingerplays designed to develop early literacy skills. Children will develop listening skills, allowing them to participate with the storytellers and the other children in the group.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/17769698",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tales for Tots",
-      "description": "Storytime for children ages 18 months to 3 years and their caregivers featuring stories, songs, and fingerplays designed to develop early literacy skills. Children will develop listening skills allowing them to participate with the storyteller and the other children in the group.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17126204",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Centennial Park Finders Seekers STEAM Storytime",
-      "description": "Preschoolers and their caregivers are invited to an interactive storytime with books, songs, and activities for hands-on learning that illustrate science is around us every day. We'll look at the different foundations of STEAM (stands for Science, Technology, Engineering, Art, Mathematics) and discover that science can be practiced with simple materials and a lot of fun. Recommended for ages 3-4.",
-      "start": "2026-12-07T09:30:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/16461116",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Eaton Bookmobile Visit at Benjamin Square",
-      "description": "The Bookmobile will be visiting the Benjamin Square with books, media and other mobile library services! Come by, browse our collection and pick up holds! We have Adult, Young Adult, and Juvenile materials!",
-      "start": "2026-12-07T10:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18069622",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Music and Movement Storytime",
-      "description": "Join us for a fun storytime focused on stories, songs, and tons of movement!",
-      "start": "2026-12-07T10:00:00",
-      "location": "Glenn A. Jones, M.D. Memorial Library in Johnstown",
-      "url": "https://highplains.libcal.com/event/17576910",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Centennial Park Family Storytime",
-      "description": "Designed for ages 3-5 but all ages are welcome. Storytime includes songs, books, fingerplays, movement and activities. Early literacy skills are emphasized and each participant will leave with a take-and-make craft or activity.",
-      "start": "2026-12-07T10:30:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/16461923",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Erie Family Storytime",
-      "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
-      "start": "2026-12-07T10:30:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/17605826",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Farr Music and Movement Storytime",
-      "description": "Music and Movement is a storytime designed for children and caregivers to get up and move together while enhancing motor skills and reinforcing early literacy skills. Instruments and activities are geared toward children ages 3 - 5.",
-      "start": "2026-12-07T10:30:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17058149",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Music and Movement",
-      "description": "Music and Movement is designed for children and caregivers to get up and move together while enhancing motor skills and reinforcing early literacy skills. Instruments and activities are geared toward children ages 3 - 5.",
-      "start": "2026-12-07T10:30:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17126219",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LINC Twinkle Babies",
-      "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills.",
-      "start": "2026-12-07T11:30:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/17666112",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Senior Social Circle",
-      "description": "Looking for a fun way to connect with other older adults? Our Senior Social Circle is the perfect place to meet new friends and participate in a variety of rotating activities designed just for you! Activities will be determined by attendee preferences and could include bingo, easy physical games, card games, technology help, and more.",
-      "start": "2026-12-07T11:30:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/16057622",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "FREE Holiday Family Photos at the LINC Community Studio",
-      "description": "🎄 Get Your FREE Holiday Family Photos at the LINC Community Studio! 📸 Capture the magic of the season without spending a dime! Whether you want a festive family portrait, a fun picture with friends, or just a great new holiday headshot, the LINC Community Studio is opening its doors for free, professional mini-sessions. Here is everything you need to know to get your perfect shot: 📅 When: Every Monday between now and December 14th ⏰ Time: 12:00 PM – 4:00 PM 📍 Where: LINC Community Studio (Walk-ins only, first-come, first-served!) ⏳ The Session: Quick and easy 10–15 minute shoots. We have a cozy waiting area ready if you need to hang out before it's your turn. 💾 How to get your photos: These are digital-only sessions right out of the camera, so you must bring a flash drive or have access to your cloud storage (Google Drive, iCloud, Dropbox, etc.) so we can transfer your high-quality photos to you on the spot! Can’t wait to see your holiday smiles in the studio! ✨",
-      "start": "2026-12-07T12:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/17947423",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Music and Movement Storytime",
-      "description": "Join us for a fun storytime focused on stories, songs, and tons of movement!",
-      "start": "2026-12-07T13:00:00",
-      "location": "Glenn A. Jones, M.D. Memorial Library in Johnstown",
-      "url": "https://highplains.libcal.com/event/17576956",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "T'ai Chi Chih",
-      "description": "Join us for moving meditation during your lunch break. You can jump in and learn via immersion in these gentle, mindful movements. T'ai Chi Chih is the ancient art of moving meditation, using 19 moves and 1 pose. Instructor Marie Dotts has been practicing for over 25 years and has mentored many instructors. Improve your balance, breathing and reduces stress levels. T'ai Chi Chih can also be a very useful tool for providing the mental stillness to transition into a seated meditation practice, which can prove difficult for some of us with busy, stressful lives. Suitable for any age adult 16-106, and can be done seated or with accommodations. Already familiar with Tai Chi Chich? Do drop in and practice with us.",
-      "start": "2026-12-07T13:00:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/15968404",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Farr Non-Fiction Book Club - End of Year Celebration",
-      "description": "Celebrate the end of the year and recap favorite reads with fellow book club members in this free form discussion!",
-      "start": "2026-12-07T13:00:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17967774",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Erie Twinkle Babies",
-      "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual storytimes.",
-      "start": "2026-12-07T13:15:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/17605846",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Drop in Resume Help",
-      "description": "Centennial Park Library is providing drop in resume help. We can create new resumes or update existing ones.",
-      "start": "2026-12-07T14:00:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/17434731",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Eaton Bookmobile Visit at Galeton Elementary School",
-      "description": "The Bookmobile will be visiting the Galeton Elementary School with books, media and other mobile library services! Come by, browse our collection and pick up holds! We have Adult, Young Adult, and Juvenile materials!",
-      "start": "2026-12-07T15:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18069662",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Makerspace Open Studio",
-      "description": "I​nterested in 3D printing, laser cutting & engraving, Cricut, or looking for a space to work on your personal maker projects? Our drop-in makerspace offers a range of maker equipment for craftspeople of any skill level! Our equipment is free to use and are first come, first serve. Some materials are provided, on a limited basis. Outside materials are permitted, subject to staff approval. Maximum 2 projects per day per patron, dependent on makerspace usage. No projects may begin within the last 15 minutes of open studio.​ Patrons must be at least 12 years old or accompanied by an adult to use the Makerspace and are required to sign a behavior agreement during their first visit of the calendar year. Hours: Monday 3pm-7pm Tuesday 10am-2pm 2nd Saturday of the month 10:00am-2:00pm 3D Printing Makers are welcome to one 3D print project at a time. Maximum print time: 2 hours. New print requests can only be made after previous prints are completed. Color and material are limited to what is already loaded at the time of printing. Outside materials are not permitted for 3D printing. Laser Cutting/Engraving (Glowforge) Makers are welcome to one 6” x 6” sheet of wood or 4” x 4” sheet of acrylic per week* while supplies last. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Die cutting (Cricut Machine) Makers are welcome to one 12” x 12” sheet of permanent vinyl, removable vinyl, or iron on vinyl per week* while supplies last. Color availability varies. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Low-Tech Crafting Alongside our machines and technology, we offer plenty of hands-on, “low-tech” crafting options like button making, Perler beads, painting, and more. Projects may change based on availability and interest, so there’s always something new to try. Stop by our Makerspace to see what you can create!",
-      "start": "2026-12-07T15:00:00",
-      "location": "Fort Lupton Public & School Library - Public Branch",
-      "url": "https://highplains.libcal.com/event/16576209",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Kids Cafe: After School Snacks",
-      "description": "The Riverside Library and Weld Food Bank are partnering to serve free after school snacks Monday through Friday. Snacks will be served to children 0 to 18 years old from 3:30 PM - 4:30 PM. Food is available on a first-come, first-served basis.",
-      "start": "2026-12-07T15:30:00",
-      "location": "Riverside Library and Cultural Center",
-      "url": "https://highplains.libcal.com/event/17284915",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Tales to Tails",
-      "description": "Come read to Jack the therapy dog! The program is in partnership with Caring Canines. This program is for Kids and Families.",
-      "start": "2026-12-07T15:30:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18066926",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Eaton Bookmobile Visit at Galeton Boys & Girls Club",
-      "description": "The Bookmobile will be visiting the Galeton Boys & Girls Club with books, media and other mobile library services! Come by, browse our collection and pick up holds! We have Adult, Young Adult, and Juvenile materials!",
-      "start": "2026-12-07T16:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18069687",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LEGO Club! @ LINC",
-      "description": "Come build with us at LEGO Club! Tackle this month's creative challenge, or build what your imagination inspires. For ages 6+, parent are welcome to join.",
-      "start": "2026-12-07T16:00:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/17164111",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Level Up! (Move!)",
-      "description": "___ Level Up is a weekly program for elementary-aged kids where every visit unlocks a new experience! From active games and creative projects to surprise events and community adventures, each week offers a different way to play, learn, and explore. Whether you're ready to Move, Make, or embark on a Quest, there's always a new level to unlock. Join us each month to build skills, make friends, and level up your library experience! First Monday: Move! Fitness and movement games Second Monday: Cooks + Books Kids cooking class with Sticky Fingers Cooking (space is limited) Third Monday: Wildcard! A Surprise activity! Fourth Monday: Quest! All Around Town: Community field trip adventures (Location will be announced ahead of time Fifth Monday (When applicable): A BONUS Surprise activity Level Up! Takes place during the school year, September 14 - May 17. There is no program on the following days: Sept 7, Sept 21, Nov 23, Dec 21, Dec 28, Jan 18, Feb 15, March 15 We reserve the right to reschedule or cancel the program on days not listed here. In the event of a change, patrons will be notified on our Facebook page.",
-      "start": "2026-12-07T16:00:00",
-      "location": "Fort Lupton Public & School Library - Public Branch",
-      "url": "https://highplains.libcal.com/event/17112276",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Android/iOS Basics (Registration Required)",
-      "description": "Visit the front desk at the Eaton Public Library or give us a call at (970)454-2189 to sign up for a time slot to get one-on-one help with your iOS or Android device. Registration is required. This program is for Adults.",
-      "start": "2026-12-07T17:00:00",
-      "location": "Eaton Public Library",
-      "url": "https://highplains.libcal.com/event/18066991",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Mini Book Ornament",
-      "description": "Make a keepsake filled with mini books to show off your favorite reads of the year. We'll print, cut, and mount images of your favorite book covers. Some basic computer skills like navigating a website, copying, and pasting will be needed for this project. Computers will be provided.",
-      "start": "2026-12-07T17:00:00",
-      "location": "Farr Regional Library",
-      "url": "https://highplains.libcal.com/event/17394756",
-      "seatsRemaining": 5,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "LINC's True Crime Book Club",
-      "description": "Book of the month- The Devil at his Elbow: Alex Murdaugh and the Fall of a Southern Dynasty by Valerie Bauerlein Each month, we’ll journey through fascinating true crime stories—solved and unsolved—from around the globe. Murder, art theft, and mobsters—every case has a tale to tell. Attend each session and collect mini books! Adults only; registration required. Pick up your copy at the LINC Library Innovation Center (while supplies last) or enjoy the book of the month on Libby or Hoopla. If you would like to enjoy our book club virtually, please register and a zoom link will be emailed to you.",
-      "start": "2026-12-07T17:30:00",
-      "location": "LINC Library Innovation Center",
-      "url": "https://highplains.libcal.com/event/15444262",
-      "seatsRemaining": 19,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Library 101",
-      "description": "Library 101 helps you feel confident using the library, whether it’s finding books you’ll love, exploring our spaces, or making the most of our programs. You’ll practice searching the catalog, navigating collections, and locating items on the shelves. You’ll also learn where to find book recommendations and resources for any interest, including our digital databases, specialty checkouts, and our Book-a-Librarian service. Come discover everything your library card gives you access to!",
-      "start": "2026-12-07T18:00:00",
-      "location": "Carbon Valley Regional Library",
-      "url": "https://highplains.libcal.com/event/17216534",
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Personalized Book Trackers",
-      "description": "Do you have big book plans for the coming year? Is your TBR an ever-growing list? Stop by and decorate your own laser-cut book tracker to stay on top of the number of books you read during the year! Paint on it, draw on it, decorate it however you'd like! All materials provided.",
-      "start": "2026-12-07T18:00:00",
-      "location": "Centennial Park Library",
-      "url": "https://highplains.libcal.com/event/16959776",
-      "seatsRemaining": 0,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
-    {
-      "title": "Erie Evening Book Club",
-      "description": "Do you love reading and lively conversation? Looking for a fun way to enjoy books, meet new people and share opinions about what you’ve read? Join the Erie Evening Book Club to discuss fiction and non-fiction books. The book club discussion is in-person.",
-      "start": "2026-12-07T18:30:00",
-      "location": "Erie Community Library",
-      "url": "https://highplains.libcal.com/event/15852477",
-      "seatsRemaining": 2,
-      "sourceName": "High Plains Library District",
-      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
-      "extractor": "rss"
-    },
     {
       "title": "Image Hunt: Find the images of the month!",
       "description": "Every Tuesday we hide five images throughout the library. Ask the front desk for a checklist and get searching! If you find all five images you get a sticker prize. No hints will be given. Working together is enouraged. All ages can participate. Image locations reset end of business day every Saturday.",
@@ -896,7 +231,7 @@
       "start": "2026-12-08T10:30:00",
       "location": "LINC Library Innovation Center",
       "url": "https://highplains.libcal.com/event/16217557",
-      "seatsRemaining": 2,
+      "seatsRemaining": 4,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1070,7 +405,7 @@
       "start": "2026-12-08T17:00:00",
       "location": "Eaton Public Library",
       "url": "https://highplains.libcal.com/event/18067061",
-      "seatsRemaining": 3,
+      "seatsRemaining": 0,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1081,7 +416,7 @@
       "start": "2026-12-08T17:00:00",
       "location": "Eaton Public Library",
       "url": "https://highplains.libcal.com/event/18002556",
-      "seatsRemaining": 2,
+      "seatsRemaining": 3,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1123,7 +458,7 @@
       "start": "2026-12-08T18:30:00",
       "location": "Carbon Valley Regional Library",
       "url": "https://highplains.libcal.com/event/15854554",
-      "seatsRemaining": 5,
+      "seatsRemaining": 4,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1418,7 +753,7 @@
       "start": "2026-12-09T16:00:00",
       "location": "Farr Regional Library",
       "url": "https://highplains.libcal.com/event/16838757",
-      "seatsRemaining": 5,
+      "seatsRemaining": 2,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1461,7 +796,7 @@
       "start": "2026-12-09T17:00:00",
       "location": "Carbon Valley Regional Library",
       "url": "https://highplains.libcal.com/event/16027601",
-      "seatsRemaining": 2,
+      "seatsRemaining": 1,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1472,7 +807,7 @@
       "start": "2026-12-09T17:30:00",
       "location": "LINC Library Innovation Center",
       "url": "https://highplains.libcal.com/event/15444466",
-      "seatsRemaining": 9,
+      "seatsRemaining": 5,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1483,7 +818,7 @@
       "start": "2026-12-09T18:00:00",
       "location": "Centennial Park Library",
       "url": "https://highplains.libcal.com/event/16280331",
-      "seatsRemaining": 0,
+      "seatsRemaining": 1,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1564,7 +899,7 @@
       "start": "2026-12-10T09:30:00",
       "location": "Carbon Valley Regional Library",
       "url": "https://highplains.libcal.com/event/17126125",
-      "seatsRemaining": 3,
+      "seatsRemaining": 1,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -1753,6 +1088,16 @@
       "extractor": "rss"
     },
     {
+      "title": "Farr Plant Library - We have plants!",
+      "description": "WE HAVE PLANTS! Do you love house plants or just want a plant in your life? The Farr Plant Library is being restocked and ready to share plant joy! Pick up a plant for yourself or a friend. Don't forget to pick up your new plant's care instructions too! Quantity is limited. All available plants will be found in the plant library area (next to the fish tank). Please limit one per person each week. More about Farr's Plant Library: The plant that you pick up is yours to keep and help grow! All plants are provided from propagations donated by people like you! Bring in your healthy propagations** and we will share it with other plant enthusiasts through our plant library. **NOTE: We cannot accept and share patented plants (eg.Tradescantia Nanouk).",
+      "start": "2026-12-10T16:00:00",
+      "location": "Farr Regional Library",
+      "url": "https://highplains.libcal.com/event/18192693",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
       "title": "Mead Teen Advisory Board",
       "description": "Join the Teen Advisory Board, meeting every 2nd Thursday of the month, to share your ideas, plan exciting programs, and influence decisions for teen events and services. This is your chance to make a difference, develop leadership skills, and create a library that reflects what teens want. Plus, it’s a great way to meet new friends! Open to teens in grades 6-12.",
       "start": "2026-12-10T16:00:00",
@@ -1819,7 +1164,7 @@
       "start": "2026-12-10T17:00:00",
       "location": "Farr Regional Library",
       "url": "https://highplains.libcal.com/event/17780463",
-      "seatsRemaining": 1,
+      "seatsRemaining": 0,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2010,7 +1355,7 @@
       "start": "2026-12-11T16:00:00",
       "location": "Eaton Public Library",
       "url": "https://highplains.libcal.com/event/18069107",
-      "seatsRemaining": 24,
+      "seatsRemaining": 10,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2021,7 +1366,7 @@
       "start": "2026-12-11T18:30:00",
       "location": "Kersey Library",
       "url": "https://highplains.libcal.com/event/16103533",
-      "seatsRemaining": 7,
+      "seatsRemaining": 4,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2122,7 +1467,7 @@
       "start": "2026-12-12T11:00:00",
       "location": "Erie Community Library",
       "url": "https://highplains.libcal.com/event/16923053",
-      "seatsRemaining": 4,
+      "seatsRemaining": 0,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2417,7 +1762,7 @@
       "start": "2026-12-14T16:00:00",
       "location": "Fort Lupton Public & School Library - Public Branch",
       "url": "https://highplains.libcal.com/event/17112277",
-      "seatsRemaining": 6,
+      "seatsRemaining": 2,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2438,7 +1783,7 @@
       "start": "2026-12-14T17:00:00",
       "location": "Eaton Public Library",
       "url": "https://highplains.libcal.com/event/18069284",
-      "seatsRemaining": 9,
+      "seatsRemaining": 3,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2571,7 +1916,7 @@
       "start": "2026-12-15T10:30:00",
       "location": "LINC Library Innovation Center",
       "url": "https://highplains.libcal.com/event/16217366",
-      "seatsRemaining": 4,
+      "seatsRemaining": 1,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2724,7 +2069,7 @@
       "start": "2026-12-15T16:00:00",
       "location": "LINC Library Innovation Center",
       "url": "https://highplains.libcal.com/event/16097498",
-      "seatsRemaining": 5,
+      "seatsRemaining": 3,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -2936,7 +2281,7 @@
       "start": "2026-12-16T13:00:00",
       "location": "Erie Community Library",
       "url": "https://highplains.libcal.com/event/16776754",
-      "seatsRemaining": 12,
+      "seatsRemaining": 10,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"
@@ -3057,6 +2402,657 @@
       "start": "2026-12-16T16:00:00",
       "location": "Fort Lupton Public & School Library - Public Branch",
       "url": "https://highplains.libcal.com/event/16136789",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Eerie Reads Horror Book Club",
+      "description": "Calling all horror enthusiasts! Want to discover your next favorite read, meet fellow horror fans, and share your opinions about what you’ve read? Join the Eerie Reads book club to discuss horror fiction books. This book club is for adults and meets in-person. Registration required. Pick up your book at the front desk.",
+      "start": "2026-12-16T18:00:00",
+      "location": "Erie Community Library",
+      "url": "https://highplains.libcal.com/event/17077352",
+      "seatsRemaining": 0,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Fact and Fiction Adult Book Club",
+      "description": "Book of the month: More than You'll Ever Know by Katie Gutierrez. Each month, we'll explore what makes a book \"fact\" and/or \"fiction\", spanning different genres including satire, historical fiction, true crime, and memoir. We'll ask questions like, what and who shape stories? How are conspiracy theories and cults created? Does truth have different definitions? Read the book and join us for thoughtful discussion on thinking critically, not believing everything we read, and having compassion. Adults only. Space is limited.",
+      "start": "2026-12-16T18:00:00",
+      "location": "HPLD Library & Archive",
+      "url": "https://highplains.libcal.com/event/17762057",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Ukulele Strumming Circle",
+      "description": "Whether you're a seasoned uke pro or a complete beginner, our strumming circle is the perfect place to learn, laugh, and strum along to your favorite tunes. Grab your ukulele (or borrow one of ours) and get ready to have a uke-tastic time with fellow music enthusiasts! We'll meet on the third Wednesday of each month, ages 12+",
+      "start": "2026-12-16T18:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/16632732",
+      "seatsRemaining": 6,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "December Memory Cafe",
+      "description": "Our Memory Cafés are joyful, themed social gatherings where we share memories of the past while enjoying meaningful moments in the present. People living with dementia, along with those who walk beside them, are warmly invited. Regardless of the theme, the agenda is always JOY! Memory Cafés offer an opportunity to: Experience the benefits of social connection, music, and community, which can support brain health and emotional well-being. Gather in a safe, welcoming space where there is no pressure to explain or pretend. Build genuine friendships with others who understand the journey. Strengthen relationships with care partners, family members, and friends. Enjoy snacks, coffee, music, singing, laughter, and fun in a relaxed environment. In-Person Greeley Memory Cafe - Dementia Together",
+      "start": "2026-12-17T01:30:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/18092246",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Citizenship Class: Advanced Morning",
+      "description": "Class prepares adult students for the naturalization interview, teaches students about library resources, and is offered in conjunction with Immigrant and Refugee Center of Northern Colorado (IRCNOCO). Class will be in person at IRCNOCO, 3001 8th Ave Suite 170, Evans, CO 80620 Students must register through the Immigrant and Refugee Center of Northern Colorado. Phone: 970-352-7323",
+      "start": "2026-12-17T08:30:00",
+      "location": "Outreach/Mobile Services",
+      "url": "https://highplains.libcal.com/event/17477234",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Citizenship Class: Beginning Morning",
+      "description": "Class prepares adult students for the naturalization interview, teaches students about library resources, and is offered in conjunction with Immigrant and Refugee Center of Northern Colorado (IRCNOCO). Class will be in person at IRCNOCO, 3001 8th Ave Suite 170, Evans, CO 80620 Students must register through the Immigrant and Refugee Center of Northern Colorado. Phone: 970-352-7323",
+      "start": "2026-12-17T08:30:00",
+      "location": "Outreach/Mobile Services",
+      "url": "https://highplains.libcal.com/event/17477168",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Riverside Family Storytime",
+      "description": "Family storytime designed for children ages 2 to 5 years with a longer attention span, though all are welcome to join the fun. Features books, songs, and actions that support early literacy and a love for reading.",
+      "start": "2026-12-17T09:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17769725",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cuentitos",
+      "description": "Spanish-bilingual Storytime puts early literacy skills into practice through stories, songs, and crafts. Perfect for children ages 0-4 | 10 am",
+      "start": "2026-12-17T10:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/15024248",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Makerspace Open Studio",
+      "description": "I​nterested in 3D printing, laser cutting & engraving, Cricut, or looking for a space to work on your personal maker projects? Our drop-in makerspace offers a range of maker equipment for craftspeople of any skill level! Our equipment is free to use and are first come, first serve. Some materials are provided, on a limited basis. Outside materials are permitted, subject to staff approval. Maximum 2 projects per day per patron, dependent on makerspace usage. No projects may begin within the last 15 minutes of open studio.​ Patrons must be at least 12 years old or accompanied by an adult to use the Makerspace and are required to sign a behavior agreement during their first visit of the calendar year. Hours: Monday 3pm-7pm Tuesday 3pm-7pm Wednesday 3pm-7pm Thursday 10am-2pm Friday 10am-2pm 2nd Saturday of the month 10:00am-2:00pm 3D Printing Makers are welcome to one 3D print project at a time. Maximum print time: 2 hours. New print requests can only be made after previous prints are completed. Color and material are limited to what is already loaded at the time of printing. Outside materials are not permitted for 3D printing. Laser Cutting/Engraving (Glowforge) Makers are welcome to one 6” x 6” sheet of wood or 4” x 4” sheet of acrylic per week* while supplies last. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Die cutting (Cricut Machine) Makers are welcome to one 12” x 12” sheet of permanent vinyl, removable vinyl, or iron on vinyl per week* while supplies last. Color availability varies. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Low-Tech Crafting Alongside our machines and technology, we offer plenty of hands-on, “low-tech” crafting options like button making, Perler beads, painting, and more. Projects may change based on availability and interest, so there’s always something new to try. Stop by our Makerspace to see what you can create!",
+      "start": "2026-12-17T10:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/16830630",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Babytime",
+      "description": "Sing, bounce, read, and play! Join us for 15 minutes of songs, rhymes, lap bounces, and a story, followed by 45 minutes of open play. Designed for pre-walkers and their grown-ups to connect, play, and have fun together.",
+      "start": "2026-12-17T11:00:00",
+      "location": "Glenn A. Jones, M.D. Memorial Library in Johnstown",
+      "url": "https://highplains.libcal.com/event/17577302",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Crafts",
+      "description": "Let your creativity flow with fun and simple crafts! Children can practice gluing, cutting, coloring, and more. This program is for Kids (ages 0-8).",
+      "start": "2026-12-17T11:00:00",
+      "location": "Eaton Public Library",
+      "url": "https://highplains.libcal.com/event/15922129",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Citizenship Class: Advanced Midday",
+      "description": "Class prepares adult students for the naturalization interview, teaches students about library resources, and is offered in conjunction with Immigrant and Refugee Center of Northern Colorado (IRCNOCO). Class will be in person at IRCNOCO, 3001 8th Ave Suite 170, Evans, CO 80620 Students must register through the Immigrant and Refugee Center of Northern Colorado. Phone: 970-352-7323",
+      "start": "2026-12-17T11:00:00",
+      "location": "Outreach/Mobile Services",
+      "url": "https://highplains.libcal.com/event/17477300",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Yoga",
+      "description": "Join us for a relaxing session of Yoga with our instructor, Heather Berry. These sessions are designed to help if your feeling stiff, immobile, or just looking to work on your flexibility. This is located at the Kersey Community Center (215 2nd St. Kersey, CO)",
+      "start": "2026-12-17T12:30:00",
+      "location": "Kersey Library",
+      "url": "https://highplains.libcal.com/event/16233226",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Middle School Hangout",
+      "description": "Looking for something fun to do after school? Middle School Hangout , is a relaxed and welcoming space just for middle schoolers in grades 6-8. Each week, you can enjoy a mix of activities like arts and crafts, video games, board games, and more. Come to hang out with friends or make new ones! The program is free and open to all students in grades 6 through 8. Located at our school library location (Fort Lupton High School, 425 S Denver Ave) After school snack is provided by the Weld Food Bank, served from 2:45pm-4pm",
+      "start": "2026-12-17T14:45:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/17085037",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Drop in Resume Help",
+      "description": "Centennial Park Library is providing drop in resume help. We can create new resumes or update existing ones.",
+      "start": "2026-12-17T15:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17434822",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Cafe: After School Snacks",
+      "description": "The Riverside Library and Weld Food Bank are partnering to serve free after school snacks Monday through Friday. Snacks will be served to children 0 to 18 years old from 3:30 PM - 4:30 PM. Food is available on a first-come, first-served basis.",
+      "start": "2026-12-17T15:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17284923",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Farr Plant Library - We have plants!",
+      "description": "WE HAVE PLANTS! Do you love house plants or just want a plant in your life? The Farr Plant Library is being restocked and ready to share plant joy! Pick up a plant for yourself or a friend. Don't forget to pick up your new plant's care instructions too! Quantity is limited. All available plants will be found in the plant library area (next to the fish tank). Please limit one per person each week. More about Farr's Plant Library: The plant that you pick up is yours to keep and help grow! All plants are provided from propagations donated by people like you! Bring in your healthy propagations** and we will share it with other plant enthusiasts through our plant library. **NOTE: We cannot accept and share patented plants (eg.Tradescantia Nanouk).",
+      "start": "2026-12-17T16:00:00",
+      "location": "Farr Regional Library",
+      "url": "https://highplains.libcal.com/event/18192756",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Let's Draw!",
+      "description": "Do you love to draw, or do you want to learn more about it? Come play games, learn techniques, and create your own artwork with us. Light snacks provided. Designed for grades 2-5.",
+      "start": "2026-12-17T16:00:00",
+      "location": "Carbon Valley Regional Library",
+      "url": "https://highplains.libcal.com/event/15960889",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Star Crossed Covers Erie Romance Book Club",
+      "description": "Date: Thursday, December 17, 2026 Time: 4:00pm - 5:00pm Location: Erie Event Space West Building: Erie Community Library",
+      "start": "2026-12-17T16:00:00",
+      "location": "Erie Community Library",
+      "url": "https://highplains.libcal.com/event/17970914",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teens: Demon Slayer Masks",
+      "description": "Calling all Demon Slayers! Put your crafting skills to the test and create your own epic Demon Slayer -inspired mask. Go classic with a character-inspired design or get creative and invent your own. Ages 12–19. While supplies last.",
+      "start": "2026-12-17T16:00:00",
+      "location": "Mead Library",
+      "url": "https://highplains.libcal.com/event/17314254",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "LINC Teen Advisory Board",
+      "description": "Make your voice heard and help shape the library's future! Join the Teen Advisory Board, meeting every 3rd Tuesday of the month, to share your ideas, plan exciting programs, and influence decisions for teen events and services. This is your chance to make a difference, develop leadership skills, and create a library that reflects what teens want. Plus, it’s a great way to meet new friends! Open to teens in grades 6-12. Registration is preferred.",
+      "start": "2026-12-17T16:30:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/16348269",
+      "seatsRemaining": 28,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Back by Popular Demand!: Reusable Gifting Sacks",
+      "description": "Operating a sewing machine safely and effectively is a life skill with a wide range of applications. In this program, you are invited to make your very own reusable, fully lined gifting bags just in time for the holidays! Never panic about needing another plastic and paper gift bag again! This project can also be applied to any other holiday where a gift is warranted! Registration Required, Limit of 6 Machines.",
+      "start": "2026-12-17T17:30:00",
+      "location": "Farr Regional Library",
+      "url": "https://highplains.libcal.com/event/18067844",
+      "seatsRemaining": 8,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Resume and Job Search Help",
+      "description": "Get your career on track! Receive hands-on help with your resume, LinkedIn profile, job search, and interview skills. All experience levels welcome.",
+      "start": "2026-12-17T18:00:00",
+      "location": "Carbon Valley Regional Library",
+      "url": "https://highplains.libcal.com/event/17991242",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Citizenship Class: Advanced Evening",
+      "description": "Class prepares adult students for the naturalization interview, teaches students about library resources, and is offered in conjunction with Immigrant and Refugee Center of Northern Colorado (IRCNOCO). Class will be in person at IRCNOCO, 3001 8th Ave Suite 170, Evans, CO 80620 Students must register through the Immigrant and Refugee Center of Northern Colorado. Phone: 970-352-7323",
+      "start": "2026-12-17T18:00:00",
+      "location": "Outreach/Mobile Services",
+      "url": "https://highplains.libcal.com/event/17477022",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Citizenship Class: Beginning Evening",
+      "description": "Class prepares adult students for the naturalization interview, teaches students about library resources, and is offered in conjunction with Immigrant and Refugee Center of Northern Colorado (IRCNOCO). Class will be in person at IRCNOCO, 3001 8th Ave Suite 170, Evans, CO 80620 Students must register through the Immigrant and Refugee Center of Northern Colorado. Phone: 970-352-7323",
+      "start": "2026-12-17T18:00:00",
+      "location": "Outreach/Mobile Services",
+      "url": "https://highplains.libcal.com/event/17477330",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Community Game Night",
+      "description": "Do you love games? Gathering players can be tricky, though. Join us as we showcase some of our favorite games and get playing. Roll some dice, play some cards, and learn what a meeple is. For added fun, bring a few of your favorites to share with us!",
+      "start": "2026-12-17T18:00:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/15284651",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "FTL Board Meeting",
+      "description": "Open to the public for viewing and comment. Every third Thursday of the month. For more information: https://www.fortluptonco.gov/1307/Board-of-Trustees",
+      "start": "2026-12-17T18:30:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/17148546",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Stay and Play",
+      "description": "Explore, create, and imagine at Stay & Play!",
+      "start": "2026-12-18T10:00:00",
+      "location": "Glenn A. Jones, M.D. Memorial Library in Milliken",
+      "url": "https://highplains.libcal.com/event/17577380",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Wiggle Worms",
+      "description": "Come for informal play and socialization time. Afterwards, enjoy a small snack.",
+      "start": "2026-12-18T10:00:00",
+      "location": "Eaton Public Library",
+      "url": "https://highplains.libcal.com/event/15859441",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Makerspace Open Studio",
+      "description": "I​nterested in 3D printing, laser cutting & engraving, Cricut, or looking for a space to work on your personal maker projects? Our drop-in makerspace offers a range of maker equipment for craftspeople of any skill level! Our equipment is free to use and are first come, first serve. Some materials are provided, on a limited basis. Outside materials are permitted, subject to staff approval. Maximum 2 projects per day per patron, dependent on makerspace usage. No projects may begin within the last 15 minutes of open studio.​ Patrons must be at least 12 years old or accompanied by an adult to use the Makerspace and are required to sign a behavior agreement during their first visit of the calendar year. Hours: Monday 3pm-7pm Tuesday 3pm-7pm Wednesday 3pm-7pm Thursday 10am-2pm Friday 10am-2pm 2nd Saturday of the month 10:00am-2:00pm 3D Printing Makers are welcome to one 3D print project at a time. Maximum print time: 2 hours. New print requests can only be made after previous prints are completed. Color and material are limited to what is already loaded at the time of printing. Outside materials are not permitted for 3D printing. Laser Cutting/Engraving (Glowforge) Makers are welcome to one 6” x 6” sheet of wood or 4” x 4” sheet of acrylic per week* while supplies last. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Die cutting (Cricut Machine) Makers are welcome to one 12” x 12” sheet of permanent vinyl, removable vinyl, or iron on vinyl per week* while supplies last. Color availability varies. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Low-Tech Crafting Alongside our machines and technology, we offer plenty of hands-on, “low-tech” crafting options like button making, Perler beads, painting, and more. Projects may change based on availability and interest, so there’s always something new to try. Stop by our Makerspace to see what you can create!",
+      "start": "2026-12-18T10:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/16830688",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Forever Fit",
+      "description": "Come join us for the fun of staying fit. Visit with friends and enjoy exercising together. We will be doing seated and low-impact exercises. Classes will be lead by video instructors.",
+      "start": "2026-12-18T13:30:00",
+      "location": "Grover Library",
+      "url": "https://highplains.libcal.com/event/17568129",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cookies With A Cop",
+      "description": "Come to the library for Cookies With A Cop. We'll read some books, do a craft, meet a local police officer and check out a real police car!",
+      "start": "2026-12-18T14:00:00",
+      "location": "Carbon Valley Regional Library",
+      "url": "https://highplains.libcal.com/event/17952980",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "English Conversation Hour @ Riverside",
+      "description": "Are you looking for a place to practice your English speaking and listening skills? Join us for English Conversation Hour every Friday afternoon at the Riverside Library! Each week, a native speaker will facilitate an activity to prompt and encourage conversation. All skill levels are welcome!",
+      "start": "2026-12-18T14:00:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/15650796",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Beyond the Classroom: Pop-Up Christmas Cards",
+      "description": "Weekly enrichment activities for kids in grades 3-5 who are homeschoolers, online academy youth, and Frontier Academy students who aren't in school on Friday afternoons. Beyond the Classroom sessions feature STEM activities, arts and crafts, and a variety of other experiences for kids to connect, explore, and discover in a non-traditional forum. In Beyond the Classroom: Pop-Up Christmas Cards , kids will make a one-of-a-kind card for a friend or family member. Space is limited; free tickets will be distributed starting at 2:30 pm.",
+      "start": "2026-12-18T15:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17097025",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Face Paint Friday",
+      "description": "Stop by and hang out as we face paint every first and third friday of every month! After school from 3:30-4:30pm. Paint your own face, someone else's, or volunteer your face to be painted! We have a limit of 8 face painters per session, must be ages 10-17 to paint faces. There is no age limit to have your face painted, first come first served. We will not spend more than 15 minutes on a single face. We will use cream body paint also know as 'grease paint'. Not recommended for sensitive faces.",
+      "start": "2026-12-18T15:30:00",
+      "location": "Kersey Library",
+      "url": "https://highplains.libcal.com/event/16160088",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Cafe: After School Snacks",
+      "description": "The Riverside Library and Weld Food Bank are partnering to serve free after school snacks Monday through Friday. Snacks will be served to children 0 to 18 years old from 3:30 PM - 4:30 PM. Food is available on a first-come, first-served basis.",
+      "start": "2026-12-18T15:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17284924",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teen Lounge",
+      "description": "Every Friday teens aged 12-18 are invited to lounge in the Riverside programming room to enjoy video games, music, refreshments and more!",
+      "start": "2026-12-18T16:00:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17562984",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "\"I've Been Meaning to Read That...\" Adult Book Club: The Left Hand of Darkness",
+      "description": "Join us for a relaxed book discussion series dedicated to the books you’ve always meant to read but haven’t gotten to yet! The Left Hand of Darkness by Ursula K. Le Guin This book tells the story of a lone human emissary's mission to Winter, an unknown alien world whose inhabitants can choose--and change--their gender. His goal is to facilitate Winter's inclusion in a growing intergalactic civilization. But to do so, he must bridge the gulf between his own views and those of the completely dissimilar culture that he encounters. Exploring questions of psychology, society, and human emotion in an alien world, The Left Hand of Darkness stands as a landmark achievement in the annals of science fiction. Whether you’re discovering this title for the first time or revisiting it, join the conversation and connect with fellow book lovers. We can’t wait to see you there!",
+      "start": "2026-12-18T16:00:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/16620296",
+      "seatsRemaining": 5,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Cereal,Centers, & Stories",
+      "description": "Rise and shine for Cereal, Centers, & Stories! Elementary-aged kids can enjoy cereal for breakfast, a read-aloud story, and two interactive centers featuring art and STEM activities. Pajamas encouraged! For children in grades K-5 Offered during our Fall and Spring sessions: September-May",
+      "start": "2026-12-19T10:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/17111752",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "LINC Family Storytime",
+      "description": "Family storytime is designed for ages 3-5 but all ages are welcome. This storytime includes songs, books, and activities to support early literacy skills and foster a love of reading for both children and their caregivers.",
+      "start": "2026-12-19T11:00:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/16907226",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Creative Paper Crafts",
+      "description": "Unleash your creativity with our paper crafting program, where adults can craft seasonal and holiday-themed projects using pre-cut paper parts. No experience is needed—just bring your imagination and enjoy a relaxing, fun, hands-on crafting experience! Ages 14+",
+      "start": "2026-12-19T13:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17627769",
+      "seatsRemaining": 3,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Dungeons & Dragons for Tweens & Teens",
+      "description": "Whether you are a master at fighting monsters or just beginning your journey, we have a spot at the table for you! Need Help? Don't worry! We have a Dragon Master who is eager to help you find your way. This program is for Tweens & Teens (ages 10-17).",
+      "start": "2026-12-19T13:00:00",
+      "location": "Eaton Public Library",
+      "url": "https://highplains.libcal.com/event/18066894",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kidsmas Party",
+      "description": "Please join us for cooking decorating, music, and a visit with both Santa and the Grinch all for FREE. No registration is required and all are welcome.",
+      "start": "2026-12-19T13:00:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/18144094",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "The Write Stuff",
+      "description": "Do you like to write stories? Join us for the Write Stuff, a kid's fiction writing workshop. Each session will focus on a different element of writing. We'll learn about the craft of writing, work on writing exercises, and learn a little bit about what it takes to be a writer! Learners of all levels are welcome! Ages 8-13.",
+      "start": "2026-12-19T15:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17330161",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Vintage Movie Club",
+      "description": "Join us as we watch the stars of the past once a month. Stars like Elizabeth Taylor, Judy Garland, and Rock Hudson grace our screens with their timless skills.",
+      "start": "2026-12-19T17:30:00",
+      "location": "Kersey Library",
+      "url": "https://highplains.libcal.com/event/16259205",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Winter Wonderland",
+      "description": "Please join us to create your very own family Winter Wonderland! Each family will work together to engineer a shared Winter Wonderland scene. Choose from two sessions starting at 1:00 and 2:45. All supplies provided. Bring your creativity! ONE registration registers the whole family.",
+      "start": "2026-12-20T13:00:00",
+      "location": "Erie Community Library",
+      "url": "https://highplains.libcal.com/event/16141944",
+      "seatsRemaining": 0,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Winter Wonderland",
+      "description": "Please join us to create your very own family Winter Wonderland! Each family will work together to engineer a shared Winter Wonderland scene. Choose from two sessions starting at 1:00 and 2:45. All supplies provided. Bring your creativity! ONE registration registers the whole family.",
+      "start": "2026-12-20T14:45:00",
+      "location": "Erie Community Library",
+      "url": "https://highplains.libcal.com/event/16142258",
+      "seatsRemaining": 0,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Music and Movement Storytime",
+      "description": "Join us for a fun storytime focused on stories, songs, and tons of movement!",
+      "start": "2026-12-21T10:00:00",
+      "location": "Glenn A. Jones, M.D. Memorial Library in Johnstown",
+      "url": "https://highplains.libcal.com/event/17576912",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "LIFE (the Library Is For Everyone)",
+      "description": "We invite individuals with developmental disabilities to experience fun and appropriate activities. Visit our website for a schedule of program activities. Every 2nd and 4th Monday of the month. *Caregivers must stay with the participant. | 11 am",
+      "start": "2026-12-21T11:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/18085245",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Senior Social Circle",
+      "description": "Looking for a fun way to connect with other older adults? Our Senior Social Circle is the perfect place to meet new friends and participate in a variety of rotating activities designed just for you! Activities will be determined by attendee preferences and could include bingo, easy physical games, card games, technology help, and more.",
+      "start": "2026-12-21T11:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/16057624",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Music and Movement Storytime",
+      "description": "Join us for a fun storytime focused on stories, songs, and tons of movement!",
+      "start": "2026-12-21T13:00:00",
+      "location": "Glenn A. Jones, M.D. Memorial Library in Johnstown",
+      "url": "https://highplains.libcal.com/event/17576958",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "T'ai Chi Chih",
+      "description": "Join us for moving meditation during your lunch break. You can jump in and learn via immersion in these gentle, mindful movements. T'ai Chi Chih is the ancient art of moving meditation, using 19 moves and 1 pose. Instructor Marie Dotts has been practicing for over 25 years and has mentored many instructors. Improve your balance, breathing and reduces stress levels. T'ai Chi Chih can also be a very useful tool for providing the mental stillness to transition into a seated meditation practice, which can prove difficult for some of us with busy, stressful lives. Suitable for any age adult 16-106, and can be done seated or with accommodations. Already familiar with Tai Chi Chich? Do drop in and practice with us.",
+      "start": "2026-12-21T13:00:00",
+      "location": "Farr Regional Library",
+      "url": "https://highplains.libcal.com/event/15968406",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Welcome to Cappy's Happy Kingdom! One Shot D&D Adventures",
+      "description": "Ages 12 - 18: Ready to visit the best theme park in the world? In Cappy's Happy Kingdom, Cornelius \"Cappy\" Capybara welcomes players to take on the roles of guests, concierges, and park employees as they investigate things like rogue roller coasters, souvenir photo opportunities turning park visitors to stone, and collectible merch mayhem! No prior D&D experience required. Space is limited. Stop at the front desk to get a ticket up to 30 minutes before the program for admittance (one ticket = one participant).",
+      "start": "2026-12-21T13:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/16410422",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Drop in Resume Help",
+      "description": "Centennial Park Library is providing drop in resume help. We can create new resumes or update existing ones.",
+      "start": "2026-12-21T14:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17434733",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Makerspace Open Studio",
+      "description": "I​nterested in 3D printing, laser cutting & engraving, Cricut, or looking for a space to work on your personal maker projects? Our drop-in makerspace offers a range of maker equipment for craftspeople of any skill level! Our equipment is free to use and are first come, first serve. Some materials are provided, on a limited basis. Outside materials are permitted, subject to staff approval. Maximum 2 projects per day per patron, dependent on makerspace usage. No projects may begin within the last 15 minutes of open studio.​ Patrons must be at least 12 years old or accompanied by an adult to use the Makerspace and are required to sign a behavior agreement during their first visit of the calendar year. Hours: Monday 3pm-7pm Tuesday 10am-2pm 2nd Saturday of the month 10:00am-2:00pm 3D Printing Makers are welcome to one 3D print project at a time. Maximum print time: 2 hours. New print requests can only be made after previous prints are completed. Color and material are limited to what is already loaded at the time of printing. Outside materials are not permitted for 3D printing. Laser Cutting/Engraving (Glowforge) Makers are welcome to one 6” x 6” sheet of wood or 4” x 4” sheet of acrylic per week* while supplies last. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Die cutting (Cricut Machine) Makers are welcome to one 12” x 12” sheet of permanent vinyl, removable vinyl, or iron on vinyl per week* while supplies last. Color availability varies. Outside materials are permitted, subject to staff approval. Projects are limited to 30 minutes. Low-Tech Crafting Alongside our machines and technology, we offer plenty of hands-on, “low-tech” crafting options like button making, Perler beads, painting, and more. Projects may change based on availability and interest, so there’s always something new to try. Stop by our Makerspace to see what you can create!",
+      "start": "2026-12-21T15:00:00",
+      "location": "Fort Lupton Public & School Library - Public Branch",
+      "url": "https://highplains.libcal.com/event/16576211",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids Cafe: After School Snacks",
+      "description": "The Riverside Library and Weld Food Bank are partnering to serve free after school snacks Monday through Friday. Snacks will be served to children 0 to 18 years old from 3:30 PM - 4:30 PM. Food is available on a first-come, first-served basis.",
+      "start": "2026-12-21T15:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17284925",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tales to Tails",
+      "description": "Come read to Jack the therapy dog! The program is in partnership with Caring Canines. This program is for Kids and Families.",
+      "start": "2026-12-21T15:30:00",
+      "location": "Eaton Public Library",
+      "url": "https://highplains.libcal.com/event/18066928",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Kids' Yoga @ LINC",
+      "description": "Stretch, breathe, and move with Ms. Megan's story inspired yoga lessons. For ages 6+, parent are welcome to join.",
+      "start": "2026-12-21T16:00:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/17164159",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Pokemon Club",
+      "description": "Are you a Pokemon fan? At this club you will play the Pokemon Trading Card game and a Pokemon Professor will be available to guide you and answer questions. Knowledge of Pokemon trading cards is suggested.",
+      "start": "2026-12-21T16:00:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17440003",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Teen Writing Club: A Room of Your Own",
+      "description": "For ages 12-18: Teen Writing Club Meet other teen writers and work on your own writing project! Join us monthly for an hour of discussion, writing, and the chance to share your work with others (only if you want to!). You can tell your story through your very own novel, book of poems, song lyrics, script, or comic book. When we’re not writing, we’ll talk about all things creative writing like genre (think fantasy, sci-fi, etc.), bringing your characters’ personalities to life, and your favorite stories (including book series/songwriters/movies and more). A Room of Your Own is a safe and inclusive space for you to grow as a writer and gain confidence in your authorial voice. Let’s put all your ideas onto the page!",
+      "start": "2026-12-21T16:00:00",
+      "location": "Centennial Park Library",
+      "url": "https://highplains.libcal.com/event/17171839",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Android/iOS Basics (Registration Required)",
+      "description": "Visit the front desk at the Eaton Public Library or give us a call at (970)454-2189 to sign up for a time slot to get one-on-one help with your iOS or Android device. Registration is required. This program is for Adults.",
+      "start": "2026-12-21T17:00:00",
+      "location": "Eaton Public Library",
+      "url": "https://highplains.libcal.com/event/18069402",
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Relax & Craft",
+      "description": "Unleash your creativity at Riverside's adult crafting program! Rediscover the joy of crafting in a relaxed and welcoming environment tailored just for adults. No experience necessary! Registration is required to attend. This ensures an accurate amount of supplies are purchased. October - Cauldron Wreaths November - Quilt Squares December - Year in Books Ornament",
+      "start": "2026-12-21T17:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/17394994",
+      "seatsRemaining": 7,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Tai Chi (Taiji) for All Levels",
+      "description": "Tai Chi (Taiji or Taijiquan) is an ancient Chinese exercise, practice by millions of people worldwide, that combines slow relaxed non-impact movements with a calm alert mental state. Tai Chi has calming effects on the mind and body promoting good health and well-being. No experience needed. All levels are welcome. Registration is preferred.",
+      "start": "2026-12-21T17:30:00",
+      "location": "LINC Library Innovation Center",
+      "url": "https://highplains.libcal.com/event/16613049",
+      "seatsRemaining": 17,
+      "sourceName": "High Plains Library District",
+      "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
+      "extractor": "rss"
+    },
+    {
+      "title": "Riverside Readers",
+      "description": "There are many reasons to join a book club. Some folks want to read more, meet people, or broaden their perspectives. Whatever the reason, everyone is welcome at Riverside Readers! The club meets at the Riverside Library on the 4th Monday of each month. Online attendance is available for those who wish to join from the comfort of their own home.",
+      "start": "2026-12-21T18:30:00",
+      "location": "Riverside Library and Cultural Center",
+      "url": "https://highplains.libcal.com/event/16794759",
+      "seatsRemaining": 8,
       "sourceName": "High Plains Library District",
       "sourceUrl": "https://highplains.libcal.com/rss.php?iid=4057&m=month&cid=8181",
       "extractor": "rss"

@@ -1,41 +1,9 @@
 {
   "source": "The Bookies",
   "sourceUrl": "https://thebookies.com/events",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 19,
   "events": [
-    {
-      "title": "Animal Cracker Story Time",
-      "description": "Please join us every Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
-      "start": "2026-12-05T10:30:00",
-      "end": "2026-12-05T11:00:00",
-      "url": "https://thebookies.com/events/360220261205",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
-      "title": "Game Demo Days",
-      "description": "Ever see a cool board or card game and wonder if your family or friends will like it? Now's your chance to try out the latest games before you buy! We'll have our game experts in the store to show you how to play the fun games we have in stock. Saturday, Dec. 5 10:30am - 1:30pm Saturday, Dec. 12 10:30am - 1:30pm Saturday, Dec. 19 10:30am - 1:30pm",
-      "start": "2026-12-05T10:30:00",
-      "end": "2026-12-05T13:30:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/6834320261205",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
-    {
-      "title": "Sunday Afternoon Book Club",
-      "description": "Please join us for The Bookies Sunday Book Club in a relaxed, friendly environment. Held each first Sunday of the month, this is simply a space for book-lovers to gather, share their thoughts, and read good books. Everyone is welcome! December's book is Time of the Child by Niall Williams.",
-      "start": "2026-12-06T13:30:00",
-      "end": "2026-12-06T15:00:00",
-      "location": "The Bookies",
-      "url": "https://thebookies.com/events/3191420261206",
-      "sourceName": "The Bookies",
-      "sourceUrl": "https://thebookies.com/events",
-      "extractor": "bookmanager"
-    },
     {
       "title": "Animal Cracker Story Time",
       "description": "Please join us every Tuesday and Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
@@ -75,6 +43,16 @@
       "end": "2026-12-10T17:00:00",
       "location": "The Bookies",
       "url": "https://thebookies.com/events/6835420261210",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Animal Cracker Story Time",
+      "description": "Please join us every Saturday at 10:30am for Animal Cracker Story Time. We will read stories, do crafts, sing songs, and dance with your little ones.",
+      "start": "2026-12-12T10:30:00",
+      "end": "2026-12-12T11:00:00",
+      "url": "https://thebookies.com/events/360220261212",
       "sourceName": "The Bookies",
       "sourceUrl": "https://thebookies.com/events",
       "extractor": "bookmanager"
@@ -145,6 +123,17 @@
       "extractor": "bookmanager"
     },
     {
+      "title": "Sunday Afternoon Book Club",
+      "description": "Please join us for The Bookies Sunday Book Club in a relaxed, friendly environment. Held each first Sunday of the month, this is simply a space for book-lovers to gather, share their thoughts, and read good books. Everyone is welcome! January's book is A Founding Mother by Stephanie Dray.",
+      "start": "2027-01-10T13:30:00",
+      "end": "2027-01-10T15:00:00",
+      "location": "The Bookies",
+      "url": "https://thebookies.com/events/3191420270110",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
       "title": "Storytime with author Susan Wroble",
       "description": "Please join us for an evening storytime event as local author Susan Wroble reads her new children's book, The Dawn Chorus: Protecting Birdsong Around the World .",
       "start": "2027-01-27T17:00:00",
@@ -162,6 +151,17 @@
       "end": "2027-01-30T17:00:00",
       "location": "The Bookies",
       "url": "https://thebookies.com/events/6906920270130",
+      "sourceName": "The Bookies",
+      "sourceUrl": "https://thebookies.com/events",
+      "extractor": "bookmanager"
+    },
+    {
+      "title": "Dark Fiction & Fantasy Book Club",
+      "description": "Join us for our dark fiction & fantasy book club! Delving into fiction touched with fantastical elements, science fiction and dark thrilling , we cover fiction that goes beyond the world around us. Every first Sunday of the month, at 1:30 pm. We're starting back up in February 2027 with Rise from these Dark Waters by Megan M. Davies-Ostrom.",
+      "start": "2027-02-07T13:30:00",
+      "end": "2027-02-07T15:00:00",
+      "location": "Bookies Bookstore",
+      "url": "https://thebookies.com/events/4360520270207",
       "sourceName": "The Bookies",
       "sourceUrl": "https://thebookies.com/events",
       "extractor": "bookmanager"

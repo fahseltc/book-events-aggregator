@@ -1,45 +1,15 @@
 {
   "source": "Novel Strand",
   "sourceUrl": "https://www.novelstrand.com/events",
-  "capturedAt": "2026-12-05T03:16:28.760Z",
+  "capturedAt": "2026-12-09T04:00:52.907Z",
   "count": 100,
   "events": [
-    {
-      "title": "Game Night",
-      "description": "Every Sunday 12pm-8pm-bring a board game to play with your friends and receive 10% off your tab.",
-      "start": "2026-12-06T00:00:00",
-      "end": "2026-12-07T00:00:00",
-      "url": "https://tockify.com/nsbcevents/detail/111/1796540400000",
-      "sourceName": "Novel Strand",
-      "sourceUrl": "https://www.novelstrand.com/events",
-      "extractor": "tockify"
-    },
-    {
-      "title": "Mystery/Thriller Book Club",
-      "description": "Book club meets at 6:30pm on the FIRST Monday of the month at the Novel Strand Taproom. Led By: Liya E.",
-      "start": "2026-12-07T00:00:00",
-      "end": "2026-12-08T00:00:00",
-      "url": "https://tockify.com/nsbcevents/detail/201/1796626800000",
-      "sourceName": "Novel Strand",
-      "sourceUrl": "https://www.novelstrand.com/events",
-      "extractor": "tockify"
-    },
     {
       "title": "Weekly Run Club Meetup - 6:00pm every week",
       "description": "Novel Striders is a collaboration run club between The Novel Strand brewery and Rowdy Goudy. All paces are welcome. Runners receive $1 off per drink an 10% off to go beers. Run Club meets at 6:00pm Learn More: https://www.novelstrand.com/run-club",
       "start": "2026-12-08T00:00:00",
       "end": "2026-12-09T00:00:00",
       "url": "https://tockify.com/nsbcevents/detail/203/1796713200000",
-      "sourceName": "Novel Strand",
-      "sourceUrl": "https://www.novelstrand.com/events",
-      "extractor": "tockify"
-    },
-    {
-      "title": "Dumpling making class",
-      "description": "https://cocusocial.com/newevent/Denver_Make-Your-Own-Dumplings_Aug-12",
-      "start": "2026-12-08T18:30:00",
-      "end": "2026-12-08T20:30:00",
-      "url": "https://tockify.com/nsbcevents/detail/268/1796779800000",
       "sourceName": "Novel Strand",
       "sourceUrl": "https://www.novelstrand.com/events",
       "extractor": "tockify"
@@ -138,6 +108,15 @@
       "start": "2026-12-20T00:00:00",
       "end": "2026-12-21T00:00:00",
       "url": "https://tockify.com/nsbcevents/detail/111/1797750000000",
+      "sourceName": "Novel Strand",
+      "sourceUrl": "https://www.novelstrand.com/events",
+      "extractor": "tockify"
+    },
+    {
+      "title": "Duende Tejidos Pop-Up Shop",
+      "start": "2026-12-20T11:00:00",
+      "end": "2026-12-20T16:00:00",
+      "url": "https://tockify.com/nsbcevents/detail/280/1797789600000",
       "sourceName": "Novel Strand",
       "sourceUrl": "https://www.novelstrand.com/events",
       "extractor": "tockify"
@@ -991,6 +970,25 @@
       "end": "2027-04-22T00:00:00",
       "location": "305 W 1st Ave — 305 W 1st Ave, Denver, CO, 80223",
       "url": "https://tockify.com/nsbcevents/detail/154/1808287200000",
+      "sourceName": "Novel Strand",
+      "sourceUrl": "https://www.novelstrand.com/events",
+      "extractor": "tockify"
+    },
+    {
+      "title": "BYOV w Toast-n-Turntables",
+      "start": "2027-04-22T18:00:00",
+      "end": "2027-04-22T20:00:00",
+      "url": "https://tockify.com/nsbcevents/detail/275/1808438400000",
+      "sourceName": "Novel Strand",
+      "sourceUrl": "https://www.novelstrand.com/events",
+      "extractor": "tockify"
+    },
+    {
+      "title": "Game Night",
+      "description": "Every Sunday 12pm-8pm-bring a board game to play with your friends and receive 10% off your tab.",
+      "start": "2027-04-25T00:00:00",
+      "end": "2027-04-26T00:00:00",
+      "url": "https://tockify.com/nsbcevents/detail/111/1808632800000",
       "sourceName": "Novel Strand",
       "sourceUrl": "https://www.novelstrand.com/events",
       "extractor": "tockify"
