@@ -1,0 +1,152 @@
+{
+  "source": "Plotlines and Passports",
+  "sourceUrl": "https://events.humanitix.com/host/plotlines-and-passports",
+  "capturedAt": "2026-12-16T03:07:07.426Z",
+  "count": 12,
+  "events": [
+    {
+      "title": "Naughty or Nice Book and Craft Faire",
+      "description": "Naughty or nice, there's something waiting at Good Girl Cafe for this last chance holiday book and craft fair.",
+      "start": "2026-12-20T12:00:00-0700",
+      "end": "2026-12-20T17:00:00-0700",
+      "location": "Good Girl Cafe and Books — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/naughty-or-nice-book-and-craft-faire",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/naughty-or-nice-book-and-craft-faire?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "ACOTAR 7 Release Party - Englewood",
+      "description": "Grab your comfiest PJs, we're throwing a full-blown fae-inspired slumber party for the release of ACOTAR 6 — &amp; you're invited to stay up past your bedtime.",
+      "start": "2027-01-11T20:30:00-0700",
+      "end": "2027-01-12T01:00:00-0700",
+      "location": "Good Girl Cafe and Books — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/acotar-7-release-party-englewood",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/acotar-7-release-party-englewood?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Book Bedazzling",
+      "description": "Join us for a night of conversation, laughter and all things books! No reading this time unless you want to. We're breaking out the glue and crystals!",
+      "start": "2027-01-14T18:30:00-0700",
+      "end": "2027-01-14T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/book-bedazzling-g5ufqh6a",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/book-bedazzling-g5ufqh6a?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Bookish Bag Charms",
+      "description": "Join us for a night of conversation, laughter and all things books! No reading this time unless you want to. create your very own Bookish Bag Charm.",
+      "start": "2027-01-21T18:30:00-0700",
+      "end": "2027-01-21T20:00:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/bookish-bag-charms",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/bookish-bag-charms?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Book Folding 101",
+      "description": "Learn simple book folding at Good Girl Cafe and Bookstore! Jan 28, 6:30-8:30 PM. 18+, all supplies included. Just 40 seats, so grab yours!",
+      "start": "2027-01-28T18:30:00-0700",
+      "end": "2027-01-28T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/book-folding-101",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/book-folding-101?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Book Page Rose Teacup Craft",
+      "description": "Teacups, roses &amp; books, oh my! Make a page rose bouquet in a teacup and take it home. Feb 4 at Good Girl Cafe and Bookstore. 18+. Only 40 seats!",
+      "start": "2027-02-04T18:30:00-0700",
+      "end": "2027-02-04T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/book-page-rose-teacup-craft",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/book-page-rose-teacup-craft?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Paint Your Own Book Vase",
+      "description": "Sip, paint &amp; play! Create a one-of-a-kind book vase at Good Girl Cafe and Bookstore, February 11th, 6:30-8:30 PM. All skill levels. Limited seats.",
+      "start": "2027-02-11T18:30:00-0700",
+      "end": "2027-02-11T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/paint-your-own-book-vase",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/paint-your-own-book-vase?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Paint your own Bookish Tote Bag",
+      "description": "Carry your love of books everywhere! Paint a one-of-a-kind tote at Good Girl Cafe and Bookstore, Feb 18th, 2027. Limited seats, so grab yours!",
+      "start": "2027-02-16T18:30:00-0700",
+      "end": "2027-02-16T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/paint-your-own-bookish-tote-bag",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/paint-your-own-bookish-tote-bag?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Mosaic Craft Night",
+      "description": "Piece it together! Craft an 8x8 mosaic tray at Good Girl Cafe and Bookstore on Feb 25. No experience needed, all supplies included. Limited seats!",
+      "start": "2027-02-25T18:30:00-0700",
+      "end": "2027-02-25T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/mosaic-craft-night",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/mosaic-craft-night?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Book Folding 102",
+      "description": "Level up your book folding! Book Folding 102 at Good Girl Cafe and Bookstore, Mar 4, 6:30-8:30 PM. Learn new designs with a ruler. Only 40 seats!",
+      "start": "2027-03-04T18:30:00-0700",
+      "end": "2027-03-04T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/book-folding-102",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/book-folding-102?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Bookish Cross Stitch Bookmark",
+      "description": "Page-turners &amp; pretty stitches! Make a cross-stitch bookmark at Good Girl Cafe and Bookstore, Mar 11, 6:30-8:30 PM. Limited seats, supplies included.",
+      "start": "2027-03-11T18:30:00-0700",
+      "end": "2027-03-11T20:30:00-0700",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/bookish-cross-stitch-bookmark",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/bookish-cross-stitch-bookmark?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Mini Beaded Hanging Plant Craft Night",
+      "description": "Green thumb, beaded! Craft a mini hanging plant at Good Girl Cafe and Bookstore, Mar 18. All supplies included. Limited seats, so grab yours!",
+      "start": "2027-03-18T18:30:00-0600",
+      "end": "2027-03-18T20:30:00-0600",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/mini-beaded-hanging-plant-craft-night",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/mini-beaded-hanging-plant-craft-night?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    }
+  ]
+}

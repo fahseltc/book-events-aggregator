@@ -88,10 +88,10 @@ export function parseEventDate(text, opts = {}) {
   }
 
   // 2) "Mon, Oct 14 · 5:00 PM" / "October 14, 2025 7:00 PM" / "Oct 14".
-  const md = text.match(
-    /\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?/,
-  );
-  if (md) {
+  // Try every "word + number" candidate, not just the first: prose such as
+  // "set up from 12-5pm ... December 20th" has a non-month match ("from 12") first.
+  const mdRe = /\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?/g;
+  for (const md of text.matchAll(mdRe)) {
     const mon = MONTHS[md[1].toLowerCase()];
     if (mon !== undefined) {
       const day = parseInt(md[2], 10);

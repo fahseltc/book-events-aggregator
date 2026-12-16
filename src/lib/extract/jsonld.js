@@ -31,6 +31,10 @@ function flatten(data, out = []) {
   } else if (data && typeof data === 'object') {
     out.push(data);
     if (Array.isArray(data['@graph'])) flatten(data['@graph'], out);
+    // ItemList (e.g. Humanitix host pages): events sit in itemListElement[].item.
+    if (Array.isArray(data.itemListElement)) {
+      for (const el of data.itemListElement) flatten(el && el.item ? el.item : el, out);
+    }
   }
   return out;
 }

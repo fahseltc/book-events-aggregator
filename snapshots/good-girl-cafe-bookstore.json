@@ -1,13 +1,13 @@
 {
   "source": "Good Girl Cafe & Bookstore",
   "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 3,
+  "capturedAt": "2026-12-16T03:10:24.320Z",
+  "count": 13,
   "events": [
     {
-      "title": "Monster Smut Book Club",
-      "description": "Join us to discuss A Heart So Cold and Wicked by Rebecca F. Kinney! Our Monster Smut Book Club meets on the second Wednesday of every month! RSVPs are encouraged but not required at all! December 9th | 6pm Free",
-      "start": "2026-12-09T18:00:00",
+      "title": "Beyond the Pages: Book & Perfume Pairing Workshop",
+      "description": "Come build your own perfume scent based on your favorite book with Old Soul Scent Works!! Every purchase comes with a 45 min time slot to build your perfume, a drink, and book of your choosing. We will reach out to schedule your time but the event runs from 1-6pm on December 13th. Cost is $100– spots are limited to 12 people. December 13th | 1-6pm $100",
+      "start": "2027-12-13T13:00:00",
       "location": "Good Girl Cafe & Bookstore, Denver, CO",
       "url": "https://www.goodgirlcafeandbookstore.com/events",
       "sourceName": "Good Girl Cafe & Bookstore",
@@ -28,6 +28,106 @@
       "title": "Dark Romance Book Club",
       "description": "Join us to discuss He Sees You When You're Sleeping by Alta Hensley! No need to RSVP, just show up! December 19th | 12pm",
       "start": "2026-12-19T12:00:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Christmas Book & Vendor Fair",
+      "description": "Join us for a last minute shopping opportunity featuring local authors and vendors! We will be set up from 12-5pm for you to come and see us! No RSVP necessary. December 20th | 12-5pm",
+      "start": "2026-12-20T12:00:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "ACOTAR 7 Release Party",
+      "description": "Grab your comfiest PJs, because we're throwing a full-blown fae-inspired slumber party for the release of ACOTAR 7 — and you're invited to stay up past your bedtime for this one. Come cozy up with a specialty crafted mocktail or your favorite cafe drink, grab a bite to eat, and settle in for a night made for ACOTAR fans. We'll be bedazzling books, making bookish bag charms. We'll have a specially.selected group of local vendors available for your perusing as well, more details to follow!! January 11th | VIP + Standard Tickets Available",
+      "start": "2027-01-11T00:00:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Monster Smut Book Club",
+      "description": "Join us to discuss A Heart So Cold and Wicked by Rebecca F. Kinney! Our Monster Smut Book Club meets on the second Wednesday of every month! RSVPs are encouraged but not required at all! December 9th | 6pm Free",
+      "start": "2027-12-09T18:00:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Book Bedazzling",
+      "description": "Join us for a cozy, glitter-filled evening at Good Girl Cafe and Bookstore on January 14th from 6:30pm–8:30 p.m. Bring a book you love (or grab one at the store), and we’ll supply everything else — rhinestones, tools, adhesive, and all the sparkle your heart desires. The cafe will be available while you design, bedazzle, and chat with fellow book lovers. Whether you bring a friend or come solo, this is your permission slip to get creative and a little extra. January 14th at 6:30pm | $35",
+      "start": "2027-01-14T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Bookish Bag Charms",
+      "description": "Every bag needs a little plot twist. ✨ Join Plotlines & Passports at Good Girl Cafe and Bookstore for a cozy evening of sparkle, snacks, and storytelling, and make a bookish bag charm that's completely, unapologetically you. What you'll make You'll bedazzle your very own 3D-printed books with rhinestones and turn them into a charm for your purse. Choose your fave: 📖 Single Book Charm, $35: 1 blank 3D-printed book + 4 charms of your choice 📚 5-Book Charm, $50: 5 blank 3D-printed books + 5 charms of your choice Design them however your heart desires. Match your current read, your favorite trope, or your mood. Go sleek, go glitter bomb, go full \"main character.\" January 21st at 6:30pm",
+      "start": "2027-01-21T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Book Folding 101",
+      "description": "Ready to give a book a glow-up? 📖✨ Join Plotlines & Passports at Good Girl Cafe and Bookstore for Book Folding 101, a cozy evening of learning simple book folding techniques and turning ordinary pages into something you'll want to show off. What you'll make You'll learn the basics of book folding, then choose between two designs: [Design 1] or [Design 2]. You'll make one during class and take it home with you. What's included We provide all the supplies, including the book, so just bring yourself and your creativity. No experience needed. We'll walk you through it step by step. January 28th at 6:30pm | $35",
+      "start": "2027-01-28T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Book Page Rose Teacup Craft",
+      "description": "Who says your favorite book can't bloom? 🌹📖 Join Plotlines & Passports at Good Girl Cafe and Bookstore for Book Page Rose Teacup, a pretty, petal-perfect evening of crafting. You'll build a bouquet of book page roses and arrange it in your very own teacup and saucer. What you'll make Each guest gets a teacup and saucer, and you'll fill it with a bookish page rose bouquet. All instructions are provided, so you can follow along at your own pace. What's included Everything you need! Your teacup, your saucer, and every supply for the bouquet. Just bring your pretty little self and enjoy a night of crafting. When the evening's over, you'll take your finished creation home. February 4th at 6:30pm | $45",
+      "start": "2027-02-04T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Paint Your Own Book Vase",
+      "description": "Calling all book lovers: it's time to get a little messy! 🎨📚 Join Plotlines & Passports at Good Girl Cafe and Bookstore for Paint Your Own Book Vase, a relaxed night of painting, sipping, and creating a one-of-a-kind piece that's all you. What you'll make You'll paint your very own book vase, any way you like. Go moody and dramatic, soft and dreamy, or full-on spicy cover energy. At the end of the night, you'll take your finished creation home. What's included All supplies are included. This is an all-skill-levels night, and there's no wrong way to paint. February 11th at 6:30pm | $40",
+      "start": "2027-02-11T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Paint your Own Bookish Tote",
+      "description": "Your book boyfriends deserve a bag as bookish as you are. 🎨👜 Join Plotlines & Passports at Good Girl Cafe and Bookstore for Paint Your Own Tote Bag, a relaxed night of painting, sipping, and making a one-of-a-kind tote that's totally you. What you'll make You'll paint your very own tote bag any way you like. We'll have a variety of stencils available, various colors and paint pens for adding extra details. What's included All Supplies are included. February 16th at 6:30pm | $40",
+      "start": "2027-02-16T18:30:00",
+      "location": "Good Girl Cafe & Bookstore, Denver, CO",
+      "url": "https://www.goodgirlcafeandbookstore.com/events",
+      "sourceName": "Good Girl Cafe & Bookstore",
+      "sourceUrl": "https://www.goodgirlcafeandbookstore.com/events",
+      "extractor": "squareonline"
+    },
+    {
+      "title": "Mosaic Craft Night",
+      "description": "Every great story is built one piece at a time, and so is every great mosaic. ✨🧩 Join Plotlines & Passports at Good Girl Cafe and Bookstore for Mosaic Craft Night, a relaxed, beginner-friendly evening of arranging, creating, and making something beautiful with your own two hands. What you'll make You'll create your very own 8x8 square mosaic tray. Mix, match, and design it however you like. All materials provided. What's included All supplies are included, so there's nothing to bring but yourself. This is a beginner class, so no experience is needed. Just show up and have fun! Project will be completed at home for the mortar part. February 25th at 6:30pm | $50",
+      "start": "2027-02-25T18:30:00",
       "location": "Good Girl Cafe & Bookstore, Denver, CO",
       "url": "https://www.goodgirlcafeandbookstore.com/events",
       "sourceName": "Good Girl Cafe & Bookstore",
