@@ -286,6 +286,31 @@ Sources currently needing `render: true`: Tattered Cover, Little Blue Pigeon.
 (The `bookmanager` and `eventbrite` provider sources drive the browser
 themselves and don't use the `render` flag.)
 
+### Sites behind a Cloudflare challenge (snapshots and browser captures)
+
+A few sites (Books Are Awesome, Sudden Fiction Books) show a "Just a moment..."
+challenge that the headless browser can't pass, even from a home connection. Those
+sources fall back to their committed **snapshot** (`snapshots/<name>.json`) when
+the live fetch fails. To refresh a snapshot, capture the site in a real browser:
+
+1. Open the site's events pages in your normal browser with the dev tools
+   **Network** tab recording. Click through every page of the list (all
+   `?page=N` pages, or each month you want).
+2. Save the traffic: Network tab, "Save all as HAR". Put the `.har` anywhere.
+3. Build the snapshot from it, then commit the changed file under `snapshots/`:
+
+```bash
+npm run snapshot -- --source "Books Are Awesome" --from-har path/to/books-are-awesome.har
+# several at once: repeat --source and --from-har
+```
+
+`--from-har` reads only the saved pages, so no network is used. It works for
+`drupal-event-list` sources (it reads both the list pages and the month-calendar
+pages, and keeps the richer list data when an event is in both). Events from other
+sites in the same capture are ignored. A capture only holds the pages you clicked,
+so go through all the pages; the log shows how many events each snapshot got.
+Other source types report that they don't support it yet.
+
 ### Eventbrite discovery
 
 Eventbrite **retired their public event *search* API**, so there is no official

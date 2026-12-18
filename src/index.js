@@ -23,7 +23,8 @@ import { extractFromWix } from './lib/extract/wix.js';
 import { extractFromTockify } from './lib/extract/tockify.js';
 import { extractFromLuma } from './lib/extract/luma.js';
 import { extractFromCompass } from './lib/extract/compass.js';
-import { extractFromDrupalEventList } from './lib/extract/drupal-event-list.js';
+import { extractFromDrupalEventList, extractFromDrupalEventListHar } from './lib/extract/drupal-event-list.js';
+import { readHarPages } from './lib/har.js';
 import { extractFromIcal } from './lib/extract/ical.js';
 import { extractFromSquareOnline } from './lib/extract/squareonline.js';
 import { extractFromAcuity } from './lib/extract/acuity.js';
@@ -45,6 +46,7 @@ function parseArgs(argv) {
     snapshot: false, // capture mode: write snapshots/ instead of the events output
     snapshotSources: [],
     snapshotAll: false,
+    fromHar: [], // browser captures (.har) to build snapshots from, instead of fetching
     noFallback: false, // skip reading snapshots when a live source fails
   };
   for (let i = 2; i < argv.length; i++) {
@@ -61,6 +63,7 @@ function parseArgs(argv) {
     else if (a === '--snapshot') args.snapshot = true;
     else if (a === '--source') args.snapshotSources.push(argv[++i]);
     else if (a === '--all') args.snapshotAll = true;
+    else if (a === '--from-har') args.fromHar.push(argv[++i]);
     else if (a === '--no-fallback') args.noFallback = true;
     else if (a === '--help' || a === '-h') args.help = true;
   }
@@ -80,6 +83,9 @@ Options:
                       raw events to snapshots/ (no events.json is written)
   --source <name>     With --snapshot: a source to capture (repeatable)
   --all               With --snapshot: capture every enabled source
+  --from-har <file>   With --snapshot: build the snapshot from a browser capture
+                      (.har, repeatable) instead of fetching. For sites behind a
+                      Cloudflare challenge. Currently drupal-event-list sources.
   --no-fallback       Don't use snapshots when a live source fails
   --concurrency <n>   Parallel detail fetches (default: 4)
   --delay <ms>        Delay between detail fetches per worker (default: 250)
@@ -115,6 +121,17 @@ async function main() {
       process.exitCode = 1;
       return;
     }
+  }
+  if (args.fromHar.length && !args.snapshot) {
+    process.stderr.write('--from-har only works with --snapshot (it builds a snapshot from a capture).\n');
+    process.exitCode = 1;
+    return;
+  }
+  // Pages saved from a real browser, read once and shared by every source being captured.
+  args.harPages = [];
+  for (const file of args.fromHar) args.harPages.push(...(await readHarPages(file)));
+  if (args.fromHar.length) {
+    process.stdout.write(`Read ${args.harPages.length} saved page(s) from ${args.fromHar.length} capture file(s).\n`);
   }
 
   const now = new Date();
@@ -236,6 +253,9 @@ async function loadPriorFirstSeen(outPath) {
  * @returns {Promise<import('./lib/types.js').RawEvent[]>}
  */
 async function crawlSource(source, args, now, line) {
+  if (args.fromHar?.length && source.type !== 'drupal-event-list') {
+    throw new Error(`--from-har isn't supported for "${source.type}" sources yet (only drupal-event-list).`);
+  }
   // Provider sources: platform-specific API extraction.
   if (source.type === 'bookmanager') {
     const events = await extractFromBookManager(source.url, {
@@ -322,7 +342,9 @@ async function crawlSource(source, args, now, line) {
     return events;
   }
   if (source.type === 'drupal-event-list') {
-    const events = await extractFromDrupalEventList(source, { now, timeoutMs: source.timeoutMs });
+    const events = args.fromHar?.length
+      ? extractFromDrupalEventListHar(source, args.harPages)
+      : await extractFromDrupalEventList(source, { now, timeoutMs: source.timeoutMs });
     line.status = 200;
     line.indexEvents = events.length;
     line.indexVia = 'drupal-event-list';

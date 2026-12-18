@@ -183,6 +183,89 @@ function iso(y, mo, d, h, mi) {
   return `${y}-${p(mo)}-${p(d)}T${p(h)}:${p(mi)}:00`;
 }
 
+/**
+ * Build a source's events from pages saved in a browser capture (HAR) instead of
+ * fetching them. This is the way past a Cloudflare challenge that headless Chromium
+ * can't clear: the user opens the site in a real browser, saves the traffic, and
+ * this reads the saved pages.
+ *
+ * It understands both views the site offers:
+ *   - list pages  (/events/YYYY/MM and ?page=N): full detail, including the blurb
+ *   - calendar pages (/events/calendar/YYYY/MM): each embeds that month's events as
+ *     JSON, with title, start/end, link and place
+ * List-page events win when the same event is in both, since they carry more.
+ *
+ * @param {object} source  the source config (name, url)
+ * @param {{ url: string, html: string }[]} pages  captured HTML pages
+ * @returns {import('../types.js').RawEvent[]}
+ */
+export function extractFromDrupalEventListHar(source, pages) {
+  const origin = new URL(source.url).origin;
+  const mine = pages.filter((p) => safeOrigin(p.url) === origin);
+  const seen = new Set();
+  const out = [];
+  const add = (ev) => {
+    const key = `${ev.url}|${ev.start}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    out.push(ev);
+  };
+  for (const p of mine) parseListingPage(p.html, origin, source).events.forEach(add);
+  for (const p of mine) parseCalendarPage(p.html, origin, source).forEach(add);
+  return out;
+}
+
+function safeOrigin(url) {
+  try {
+    return new URL(url).origin;
+  } catch {
+    return '';
+  }
+}
+
+// A Drupal FullCalendar page embeds its events as a JSON string inside the page's
+// drupal-settings-json block: fullCalendarView[0].calendar_options.events. Each
+// event has an ISO start/end with the venue's UTC offset, a relative link, and a
+// title that is really an HTML snippet (with a <template> holding Date/Time/Place).
+function parseCalendarPage(html, origin, source) {
+  const block = html.match(
+    /<script type="application\/json" data-drupal-selector="drupal-settings-json">([\s\S]*?)<\/script>/,
+  );
+  if (!block) return [];
+  let events;
+  try {
+    const settings = JSON.parse(block[1]);
+    const raw = settings.fullCalendarView?.[0]?.calendar_options;
+    events = (typeof raw === 'string' ? JSON.parse(raw) : raw)?.events;
+  } catch {
+    return [];
+  }
+  if (!Array.isArray(events)) return [];
+
+  const out = [];
+  for (const ev of events) {
+    const title = text(String(ev.title ?? '').replace(/<template>[\s\S]*?<\/template>/g, ''));
+    if (!title || /^cancel/i.test(title) || !ev.url || !ev.start) continue;
+    // "2026-12-07T18:00:00-07:00" is already the venue's wall-clock time; drop the offset.
+    const wall = (s) => (s ? String(s).slice(0, 19) : undefined);
+    const start = ev.allDay ? `${String(ev.start).slice(0, 10)}T00:00:00` : wall(ev.start);
+    const template = String(ev.title ?? '').match(/<template>([\s\S]*?)<\/template>/)?.[1] ?? '';
+    const place = text(template).match(/Place:\s*(.*)$/i)?.[1]?.trim();
+    out.push({
+      title,
+      description: ev.des ? text(String(ev.des)) || undefined : undefined,
+      start,
+      end: ev.allDay ? undefined : wall(ev.end),
+      location: place || undefined,
+      url: new URL(ev.url, origin).href,
+      sourceName: source.name,
+      sourceUrl: source.url,
+      extractor: 'drupal-event-list',
+    });
+  }
+  return out;
+}
+
 // Only the challenge interstitial's own title counts. Cloudflare's challenge-platform
 // script also runs on ordinary pages, so matching it would flag empty months.
 function isChallengePage(html) {
