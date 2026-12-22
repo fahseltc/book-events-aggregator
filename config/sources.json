@@ -252,6 +252,16 @@
       "note": "Drupal indiecommerce event list at /events/YYYY/MM. Read one month at a time, from the current month ahead. Behind a Cloudflare JS challenge, so pages load in headless Chromium. Every field is on the listing, so no detail stage."
     },
     {
+      "name": "Great Escape Bookshop",
+      "url": "https://www.greatescapebookshop.com/events",
+      "enabled": true,
+      "type": "drupal-event-list",
+      "search": {
+        "months": 6
+      },
+      "note": "Drupal indiecommerce event list at /events/YYYY/MM (same platform and markup as Sudden Fiction Books). Read one month at a time, from the current month ahead. Behind a Cloudflare JS challenge, so pages load in headless Chromium. An empty month shows 'Sorry, there are no upcoming events for this month.' and is normal. Had no events when added; the parser is untested against real events here."
+    },
+    {
       "name": "Denver Public Library",
       "url": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "enabled": true,
