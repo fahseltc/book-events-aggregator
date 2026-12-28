@@ -1,0 +1,911 @@
+{
+  "_readme": "Branch table: maps a library system (keyed by its source name in sources.json) to its branches, each with a street address and optional coordinates. Used to resolve an event's venue name to an address. `aliases` are other strings the feeds use for the same place (case-insensitive). `lat`/`lng` are null until geocoded. `unmapped` lists venue strings seen in crawled events that are NOT yet matched to a branch and need an address.",
+  "systems": {
+    "Boulder Public Library": {
+      "note": "Branch names/addresses read from each event page's schema.org Event location on boulderlibrary.libnet.info (the branded calendar.boulderlibrary.org page does not carry them). Online events have the venue \"Virtual\".",
+      "virtualNames": [
+        "Virtual"
+      ],
+      "branches": [
+        {
+          "name": "Main Library",
+          "aliases": [
+            "Main Library, Makerspace BLDG 61"
+          ],
+          "address": "1001 Arapahoe Avenue, Boulder, CO 80302",
+          "lat": 40.0146,
+          "lng": -105.2862
+        },
+        {
+          "name": "Meadows Library",
+          "aliases": [],
+          "address": "4800 Baseline Road, Boulder, CO 80303",
+          "lat": 39.99755,
+          "lng": -105.2334
+        },
+        {
+          "name": "Reynolds Library",
+          "aliases": [],
+          "address": "3595 Table Mesa Drive, Boulder, CO 80305",
+          "lat": 39.98443,
+          "lng": -105.25261
+        },
+        {
+          "name": "NoBo Library",
+          "aliases": [
+            "NoBo Library, Makerspace STUDIO 24"
+          ],
+          "address": "4500 13th Street, Boulder, CO 80304",
+          "lat": 40.0561,
+          "lng": -105.28094
+        },
+        {
+          "name": "Main Library, Theater",
+          "aliases": [],
+          "address": "1000 Canyon Boulevard, Boulder, CO 80302",
+          "lat": 40.0152,
+          "lng": -105.28181
+        },
+        {
+          "name": "Gunbarrel Library",
+          "aliases": [],
+          "address": "6500 Lookout Road, Boulder, CO 80301",
+          "lat": 40.07222,
+          "lng": -105.20296
+        }
+      ]
+    },
+    "Aurora Public Library": {
+      "note": "Read from each event page's schema.org Event location on auroraco.libnet.info.",
+      "virtualNames": [
+        "Virtual"
+      ],
+      "branches": [
+        {
+          "name": "APL Hoffman Heights Library",
+          "aliases": [
+            "Hoffman Heights Library"
+          ],
+          "address": "1298 Peoria Street, Aurora, CO 80011",
+          "lat": 39.73686,
+          "lng": -104.84662
+        },
+        {
+          "name": "APL Central Library",
+          "aliases": [
+            "Central Library"
+          ],
+          "address": "14949 East Alameda Parkway, Aurora, CO 80012",
+          "lat": 39.71052,
+          "lng": -104.81519
+        },
+        {
+          "name": "APL Tallyn's Reach Library",
+          "aliases": [
+            "Tallyn's Reach Library"
+          ],
+          "address": "23911 East Arapahoe Road, Aurora, CO 80016",
+          "lat": 39.58978,
+          "lng": -104.70876
+        },
+        {
+          "name": "APL Mission Viejo Library",
+          "aliases": [
+            "Mission Viejo Library"
+          ],
+          "address": "15324 East Hampden Circle, Aurora, CO 80013",
+          "lat": 39.6506,
+          "lng": -104.80942
+        },
+        {
+          "name": "APL Martin Luther King, Jr. Library",
+          "aliases": [
+            "Martin Luther King, Jr. Library",
+            "MLK Library"
+          ],
+          "address": "9898 East Colfax Avenue, Aurora, CO 80010",
+          "lat": 39.73966,
+          "lng": -104.87354
+        },
+        {
+          "name": "Aurora History Museum",
+          "aliases": [],
+          "address": "15051 East Alameda Parkway, Aurora, CO 80012",
+          "lat": 39.71147,
+          "lng": -104.81315
+        }
+      ]
+    },
+    "Douglas County Libraries": {
+      "note": "Read from each event page's schema.org Event location on go.dcl.org. The venue name is just the town.",
+      "virtualNames": [
+        "Virtual"
+      ],
+      "branches": [
+        {
+          "name": "Castle Pines",
+          "aliases": [
+            "Castle Pines Library"
+          ],
+          "address": "360 Village Square Lane, Castle Pines, CO 80108",
+          "lat": 39.47017,
+          "lng": -104.87945
+        },
+        {
+          "name": "Highlands Ranch",
+          "aliases": [
+            "Highlands Ranch Library"
+          ],
+          "address": "9292 South Ridgeline Boulevard, Littleton, CO 80129",
+          "lat": 39.54558,
+          "lng": -104.9974
+        },
+        {
+          "name": "Castle Rock",
+          "aliases": [
+            "Castle Rock The Philip & Jerry Miller Library"
+          ],
+          "address": "100 South Wilcox Street, Castle Rock, CO 80104",
+          "lat": 39.3682,
+          "lng": -104.85992
+        },
+        {
+          "name": "Lone Tree",
+          "aliases": [
+            "Lone Tree Library"
+          ],
+          "address": "10055 Library Way, Lone Tree, CO 80124",
+          "lat": 39.53368,
+          "lng": -104.88159
+        },
+        {
+          "name": "Parker",
+          "aliases": [
+            "Parker Library"
+          ],
+          "address": "20105 Mainstreet, Parker, CO 80138",
+          "lat": 39.51839,
+          "lng": -104.75458
+        },
+        {
+          "name": "Roxborough",
+          "aliases": [
+            "Roxborough Library"
+          ],
+          "address": "8357 North Rampart Range Road, Littleton, CO 80125",
+          "lat": 39.48409,
+          "lng": -105.07532
+        }
+      ]
+    },
+    "Arapahoe Libraries": {
+      "note": "Addresses and coordinates copied from the pleasereadsomething site's libraries.json (same branch data).",
+      "branches": [
+        {
+          "name": "Eloise May Library",
+          "aliases": [],
+          "address": "1471 S. Parker Rd., Denver, CO 80231",
+          "lat": 39.69,
+          "lng": -104.89132
+        },
+        {
+          "name": "Sheridan Library",
+          "aliases": [],
+          "address": "3425 W. Oxford Ave., Denver, CO 80236",
+          "lat": 39.64251,
+          "lng": -105.03117
+        },
+        {
+          "name": "Kelver Library",
+          "aliases": [],
+          "address": "585 S. Main St., Byers, CO 80103",
+          "lat": 39.70341,
+          "lng": -104.22392
+        },
+        {
+          "name": "Southglenn Library",
+          "aliases": [],
+          "address": "6972 S. Vine St., Centennial, CO 80122",
+          "lat": 39.59056,
+          "lng": -104.96353
+        },
+        {
+          "name": "Koelbel Library",
+          "aliases": [],
+          "address": "5955 S. Holly St., Centennial, CO 80121",
+          "lat": 39.60894,
+          "lng": -104.92363
+        },
+        {
+          "name": "Smoky Hill Library",
+          "aliases": [],
+          "address": "5430 S. Biscay Cir., Centennial, CO 80015",
+          "lat": 39.61798,
+          "lng": -104.7674
+        },
+        {
+          "name": "Davies Library",
+          "aliases": [],
+          "address": "128 2nd Ave., Deer Trail, CO 80105",
+          "lat": 39.60892,
+          "lng": -104.04123
+        },
+        {
+          "name": "Castlewood Library",
+          "aliases": [],
+          "address": "6739 S. Uinta St., Centennial, CO 80112",
+          "lat": 39.59467,
+          "lng": -104.89405
+        },
+        {
+          "name": "The Space by Arapahoe Libraries",
+          "aliases": [],
+          "address": "12855 E. Adam Aircraft Cir, Englewood, CO 80112",
+          "lat": 39.57809,
+          "lng": -104.83917
+        }
+      ]
+    },
+    "Denver Public Library": {
+      "note": "Addresses from denverlibrary.org/locations. Community-room strings (e.g. \"Sam Gary Community Room\") are matched by `contains` against the branch name stem; the earliest match in the string wins. Washington Park Rec Center and \"Large Computer Classroom\" (no branch named) are not mapped.",
+      "branches": [
+        {
+          "name": "Denver Central Library",
+          "aliases": [
+            "Central Children's Library",
+            "Central Teen Library",
+            "Central ideaLAB",
+            "Central Library"
+          ],
+          "address": "10 W 14th Ave Pkwy, Denver, CO 80204",
+          "lat": 39.7372,
+          "lng": -104.9898,
+          "contains": [
+            "Central Children",
+            "Central Teen",
+            "Central ideaLAB"
+          ]
+        },
+        {
+          "name": "Athmar Park Branch Library",
+          "aliases": [],
+          "address": "1055 S. Tejon Street, Denver, CO 80223",
+          "lat": 39.69746,
+          "lng": -105.01281,
+          "contains": [
+            "Athmar Park"
+          ]
+        },
+        {
+          "name": "Bear Valley Branch Library",
+          "aliases": [],
+          "address": "5171 W. Dartmouth Ave, Denver, CO 80236",
+          "lat": 39.65622,
+          "lng": -105.05241,
+          "contains": [
+            "Bear Valley"
+          ]
+        },
+        {
+          "name": "Blair-Caldwell African American Research Library",
+          "aliases": [],
+          "address": "2401 Welton St, Denver, CO 80205",
+          "lat": 39.75208,
+          "lng": -104.98167,
+          "contains": [
+            "Blair-Caldwell"
+          ]
+        },
+        {
+          "name": "Bob Ragland Branch Library",
+          "aliases": [],
+          "address": "1900 35th Street, Suite A, Denver, CO 80216",
+          "lat": 39.771,
+          "lng": -104.97981,
+          "contains": [
+            "Bob Ragland"
+          ]
+        },
+        {
+          "name": "Ross-Broadway Branch Library",
+          "aliases": [],
+          "address": "33 E. Bayaud Avenue, Denver, CO 80209",
+          "lat": 39.71483,
+          "lng": -104.98709,
+          "contains": [
+            "Ross-Broadway"
+          ],
+          "note": "Closed for renovation as of Dec 2026"
+        },
+        {
+          "name": "Ross-Cherry Creek Branch Library",
+          "aliases": [],
+          "address": "305 Milwaukee Street, Denver, CO 80206",
+          "lat": 39.72109,
+          "lng": -104.95228,
+          "contains": [
+            "Ross-Cherry Creek"
+          ]
+        },
+        {
+          "name": "Decker Branch Library",
+          "aliases": [],
+          "address": "1501 S. Logan St, Denver, CO 80210",
+          "lat": 39.68934,
+          "lng": -104.98286,
+          "contains": [
+            "Decker"
+          ]
+        },
+        {
+          "name": "Eugene Field Branch Library",
+          "aliases": [],
+          "address": "810 S. University Blvd, Denver, CO 80209",
+          "lat": 39.7018,
+          "lng": -104.95926,
+          "contains": [
+            "Eugene Field"
+          ],
+          "note": "Closed for renovation as of Dec 2026"
+        },
+        {
+          "name": "Ford-Warren Branch Library",
+          "aliases": [],
+          "address": "2825 High St, Denver, CO 80205",
+          "lat": 39.75732,
+          "lng": -104.9648,
+          "contains": [
+            "Ford-Warren"
+          ]
+        },
+        {
+          "name": "Green Valley Ranch Branch Library",
+          "aliases": [],
+          "address": "4856 Andes Ct, Denver, CO 80249",
+          "lat": 39.78462,
+          "lng": -104.76733,
+          "contains": [
+            "Green Valley Ranch"
+          ]
+        },
+        {
+          "name": "Hadley Branch Library",
+          "aliases": [],
+          "address": "1890 S. Grove St, Denver, CO 80219",
+          "lat": 39.68245,
+          "lng": -105.02614,
+          "contains": [
+            "Hadley"
+          ]
+        },
+        {
+          "name": "Hampden Branch Library",
+          "aliases": [],
+          "address": "9755 E. Girard Ave, Denver, CO 80231",
+          "lat": 39.65438,
+          "lng": -104.87464,
+          "contains": [
+            "Hampden"
+          ],
+          "note": "Closed for renovation as of Dec 2026"
+        },
+        {
+          "name": "John \"Thunderbird Man\" Emhoolah, Jr. Branch Library",
+          "aliases": [],
+          "address": "675 Santa Fe Dr, Denver, CO 80204",
+          "lat": 39.72689,
+          "lng": -104.99867,
+          "contains": [
+            "Emhoolah"
+          ]
+        },
+        {
+          "name": "Lena Archuleta Branch Library",
+          "aliases": [],
+          "address": "3300 W Nevada Pl., Unit 2, Denver, CO 80219",
+          "lat": 39.71025,
+          "lng": -105.02989,
+          "contains": [
+            "Lena Archuleta"
+          ]
+        },
+        {
+          "name": "Montbello Branch Library",
+          "aliases": [],
+          "address": "12955 Albrook Dr, Denver, CO 80239",
+          "lat": 39.77957,
+          "lng": -104.84006,
+          "contains": [
+            "Montbello"
+          ]
+        },
+        {
+          "name": "Park Hill Branch Library",
+          "aliases": [],
+          "address": "4705 Montview Blvd, Denver, CO 80207",
+          "lat": 39.74746,
+          "lng": -104.93213,
+          "contains": [
+            "Park Hill"
+          ]
+        },
+        {
+          "name": "Pauline Robinson Branch Library",
+          "aliases": [],
+          "address": "5575 E. 33rd Ave, Denver, CO 80207",
+          "lat": 39.76386,
+          "lng": -104.92276,
+          "contains": [
+            "Pauline Robinson"
+          ]
+        },
+        {
+          "name": "Ross-Phyllis Bigpond Branch Library",
+          "aliases": [],
+          "address": "3570 W. First Avenue, Denver, CO 80219",
+          "lat": 39.7181,
+          "lng": -105.03453,
+          "contains": [
+            "Ross-Phyllis Bigpond"
+          ]
+        },
+        {
+          "name": "Rodolfo \"Corky\" Gonzales Branch Library",
+          "aliases": [],
+          "address": "1498 N. Irving Street, Denver, CO 80204",
+          "lat": 39.74027,
+          "lng": -105.02978,
+          "contains": [
+            "Gonzales"
+          ]
+        },
+        {
+          "name": "Sam Gary Branch Library",
+          "aliases": [],
+          "address": "2961 Roslyn St, Denver, CO 80238",
+          "lat": 39.75913,
+          "lng": -104.90059,
+          "contains": [
+            "Sam Gary"
+          ]
+        },
+        {
+          "name": "Schlessman Family Branch Library",
+          "aliases": [],
+          "address": "100 Poplar St, Denver, CO 80220",
+          "lat": 39.71842,
+          "lng": -104.90488,
+          "contains": [
+            "Schlessman"
+          ],
+          "note": "Closed for renovation as of Dec 2026"
+        },
+        {
+          "name": "Smiley Branch Library",
+          "aliases": [],
+          "address": "4501 W. 46th Avenue, Denver, CO 80212",
+          "lat": 39.78029,
+          "lng": -105.04457,
+          "contains": [
+            "Smiley"
+          ]
+        },
+        {
+          "name": "Ross-University Hills Branch Library",
+          "aliases": [],
+          "address": "4310 E. Amherst Avenue, Denver, CO 80222",
+          "lat": 39.66536,
+          "lng": -104.93772,
+          "contains": [
+            "Ross-University Hills"
+          ],
+          "note": "Closed for renovation as of Dec 2026"
+        },
+        {
+          "name": "Valdez-Perry Branch Library",
+          "aliases": [],
+          "address": "4690 Vine Street, Denver, CO 80216",
+          "lat": 39.78177,
+          "lng": -104.96233,
+          "contains": [
+            "Valdez-Perry"
+          ]
+        },
+        {
+          "name": "Virginia Village Branch Library",
+          "aliases": [],
+          "address": "1500 S. Dahlia Street, Denver, CO 80222",
+          "lat": 39.68928,
+          "lng": -104.93162,
+          "contains": [
+            "Virginia Village"
+          ]
+        },
+        {
+          "name": "Westwood Branch Library",
+          "aliases": [],
+          "address": "1000 S. Lowell Blvd, Denver, CO 80219",
+          "lat": 39.69848,
+          "lng": -105.03437,
+          "contains": [
+            "Westwood"
+          ]
+        },
+        {
+          "name": "Woodbury Branch Library",
+          "aliases": [],
+          "address": "3265 Federal Blvd, Denver, CO 80211",
+          "lat": 39.76277,
+          "lng": -105.02532,
+          "contains": [
+            "Woodbury"
+          ]
+        },
+        {
+          "name": "SIE Film Center",
+          "aliases": [
+            "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206"
+          ],
+          "address": "2510 E Colfax Ave, Denver, CO 80206",
+          "lat": 39.74014,
+          "lng": -104.95725
+        }
+      ],
+      "unmapped": [
+        {
+          "name": "Large Computer Classroom",
+          "events": 4
+        },
+        {
+          "name": "Washington Park Rec Center",
+          "events": 2
+        }
+      ],
+      "nonPlaceNames": [
+        "Offsite: See Event Location Map"
+      ]
+    },
+    "Jefferson County Public Library": {
+      "note": "Addresses from jeffcolibrary.bibliocommons.com/v2/locations, plus Ken Caryl Ranch House and Deer Creek Library supplied by the owner. Holds lockers, the bookmobile and the closed Arvada Library are not included. Arvada High School is not mapped yet.",
+      "branches": [
+        {
+          "name": "Conifer Library",
+          "aliases": [
+            "Conifer Library, Main St., Unit 100, Conifer"
+          ],
+          "address": "27122 Main St., Unit 100, Conifer, CO 80433",
+          "lat": 39.52814,
+          "lng": -105.30329
+        },
+        {
+          "name": "Golden Library",
+          "aliases": [
+            "Golden Library, 10th St., Golden"
+          ],
+          "address": "1019 10th St., Golden, CO 80401",
+          "lat": 39.75582,
+          "lng": -105.22561
+        },
+        {
+          "name": "Columbine Library",
+          "aliases": [
+            "Columbine Library, W. Bowles Ave., Littleton"
+          ],
+          "address": "7706 W. Bowles Ave., Littleton, CO 80123",
+          "lat": 39.60966,
+          "lng": -105.08193
+        },
+        {
+          "name": "Belmar Library",
+          "aliases": [
+            "Belmar Library, S. Allison Parkway, Lakewood"
+          ],
+          "address": "555 S. Allison Parkway, Lakewood, CO 80226",
+          "lat": 39.70642,
+          "lng": -105.08426
+        },
+        {
+          "name": "Arvada Balsam Temporary Library",
+          "aliases": [
+            "Arvada Balsam Temporary Library, Balsam Street, Arvada"
+          ],
+          "address": "5751 Balsam Street, Arvada, CO 80002",
+          "lat": 39.80119,
+          "lng": -105.08859
+        },
+        {
+          "name": "Evergreen Library",
+          "aliases": [
+            "Evergreen Library, County Road 73, Evergreen"
+          ],
+          "address": "5000 County Road 73, Evergreen, CO 80439",
+          "lat": 39.62527,
+          "lng": -105.32463
+        },
+        {
+          "name": "Express Library West Arvada",
+          "aliases": [
+            "Express Library West Arvada, W. 64th Ave., Unit O, Arvada"
+          ],
+          "address": "14455 W. 64th Ave., Unit O, Arvada, CO 80004",
+          "lat": 39.81256,
+          "lng": -105.16099
+        },
+        {
+          "name": "Standley Lake Library",
+          "aliases": [
+            "Standley Lake Library, Kipling St., Arvada"
+          ],
+          "address": "8485 Kipling St., Arvada, CO 80005",
+          "lat": 39.85057,
+          "lng": -105.11115
+        },
+        {
+          "name": "Wheat Ridge Library",
+          "aliases": [
+            "Wheat Ridge Library, W. 32nd Ave., Wheat Ridge"
+          ],
+          "address": "5475 W. 32nd Ave., Wheat Ridge, CO 80212",
+          "lat": 39.76217,
+          "lng": -105.05738
+        },
+        {
+          "name": "Edgewater Library",
+          "aliases": [
+            "Edgewater Library, Harlan St., Edgewater"
+          ],
+          "address": "1800 Harlan St., Edgewater, CO 80214",
+          "lat": 39.74563,
+          "lng": -105.06218
+        },
+        {
+          "name": "Lakewood Library",
+          "aliases": [
+            "Lakewood Library, W. 20th Ave., Lakewood"
+          ],
+          "address": "10200 W. 20th Ave., Lakewood, CO 80215",
+          "lat": 39.74704,
+          "lng": -105.11326
+        },
+        {
+          "name": "Ken Caryl Ranch House",
+          "aliases": [
+            "Ken Caryl Ranch House, South Continental Divide Road, Littleton"
+          ],
+          "address": "7676 S Continental Divide Rd, Littleton, CO 80127",
+          "lat": 39.57829,
+          "lng": -105.11679
+        },
+        {
+          "name": "Deer Creek Library",
+          "aliases": [
+            "Deer Creek Library, Bradford Road, Littleton"
+          ],
+          "address": "11100 Bradford Rd, Littleton, CO 80127",
+          "lat": 39.56881,
+          "lng": -105.12307
+        }
+      ],
+      "unmapped": [
+        {
+          "name": "Arvada High School, West 65th Avenue, Arvada",
+          "events": 1
+        }
+      ]
+    },
+    "High Plains Library District": {
+      "note": "Addresses from mylibrary.us/locations-and-hours. Glenn A. Jones in Milliken, Mead Library (address and coordinates) confirmed by the owner. The Fort Lupton School Branch is not mapped.",
+      "branches": [
+        {
+          "name": "Carbon Valley Regional Library",
+          "aliases": [],
+          "address": "7 Park Avenue, Firestone, CO 80504",
+          "lat": 40.14314,
+          "lng": -104.9352
+        },
+        {
+          "name": "Centennial Park Library",
+          "aliases": [
+            "Centennial Park Computer Classroom"
+          ],
+          "address": "2227 23rd Avenue, Greeley, CO 80634",
+          "lat": 40.40162,
+          "lng": -104.71654
+        },
+        {
+          "name": "Eaton Public Library",
+          "aliases": [],
+          "address": "132 Maple Avenue, Eaton, CO 80615",
+          "lat": 40.52712,
+          "lng": -104.71483
+        },
+        {
+          "name": "Erie Community Library",
+          "aliases": [],
+          "address": "400 Powers Street, Erie, CO 80516",
+          "lat": 40.03797,
+          "lng": -105.05094
+        },
+        {
+          "name": "Farr Regional Library",
+          "aliases": [],
+          "address": "1939 61st Avenue, Greeley, CO 80634",
+          "lat": 40.40812,
+          "lng": -104.77943
+        },
+        {
+          "name": "Fort Lupton Public Library",
+          "aliases": [
+            "Fort Lupton Public & School Library - Public Branch"
+          ],
+          "address": "370 S. Rollie Ave, Fort Lupton, CO 80621",
+          "lat": 40.07618,
+          "lng": -104.8041
+        },
+        {
+          "name": "Glenn A. Jones, M.D. Memorial Library",
+          "aliases": [
+            "Glenn A. Jones, M.D. Memorial Library in Johnstown",
+            "Glenn A. Jones, M.D. Memorial Library in Milliken"
+          ],
+          "address": "400 S. Parish Avenue, Johnstown, CO 80534",
+          "lat": 40.33065,
+          "lng": -104.90693
+        },
+        {
+          "name": "Grover Library",
+          "aliases": [],
+          "address": "402 Chatoga Ave, Grover, CO 80729",
+          "lat": 40.86746,
+          "lng": -104.2254
+        },
+        {
+          "name": "HPLD Library & Archive",
+          "aliases": [],
+          "address": "2650 W 29th Street, Greeley, CO 80631",
+          "lat": 40.39109,
+          "lng": -104.72362
+        },
+        {
+          "name": "Hudson Public Library",
+          "aliases": [],
+          "address": "100 S. Beech Street, Hudson, CO 80642",
+          "lat": 40.0648,
+          "lng": -104.63904
+        },
+        {
+          "name": "Kersey Library",
+          "aliases": [],
+          "address": "332 3rd St., Kersey, CO 80644",
+          "lat": 40.38812,
+          "lng": -104.56192
+        },
+        {
+          "name": "LINC Library Innovation Center",
+          "aliases": [],
+          "address": "501 8th Ave, Greeley, CO 80631",
+          "lat": 40.42846,
+          "lng": -104.69088
+        },
+        {
+          "name": "Mead Library",
+          "aliases": [],
+          "address": "13815 Chaparral St, Mead, CO 80542",
+          "lat": 40.20148,
+          "lng": -105.00069
+        },
+        {
+          "name": "Milliken Public Library",
+          "aliases": [],
+          "address": "266B S. Irene Ave, Milliken, CO 80543",
+          "lat": 40.32806,
+          "lng": -104.85807
+        },
+        {
+          "name": "Nantes Library",
+          "aliases": [],
+          "address": "703 Birch Street, Gilcrest, CO 80623",
+          "lat": 40.28281,
+          "lng": -104.77773
+        },
+        {
+          "name": "Northern Plains Public Library",
+          "aliases": [],
+          "address": "216 2nd Street, Ault, CO 80610",
+          "lat": 40.58316,
+          "lng": -104.73695
+        },
+        {
+          "name": "Platteville Public Library",
+          "aliases": [],
+          "address": "504 Marion Avenue, Platteville, CO 80651",
+          "lat": 40.21496,
+          "lng": -104.82524
+        },
+        {
+          "name": "Riverside Library and Cultural Center",
+          "aliases": [],
+          "address": "3700 Golden Street, Evans, CO 80620",
+          "lat": 40.37691,
+          "lng": -104.68842
+        }
+      ],
+      "unmapped": [
+        {
+          "name": "Fort Lupton Public & School Library - School Branch",
+          "events": 1
+        }
+      ],
+      "virtualNames": [
+        "Online"
+      ],
+      "nonPlaceNames": [
+        "District Wide",
+        "Outreach/Mobile Services"
+      ]
+    },
+    "Broomfield Library (Compass)": {
+      "note": "Addresses from compass.broomfield.org. Rooms are matched by `contains`; where a string names several venues the earliest one in the string wins. \"Auditorium Rental Calendar\" and \"In the Community\" are not places.",
+      "nonPlaceNames": [
+        "Auditorium Rental at Auditorium Rental Calendar",
+        "Auditorium Rental Calendar",
+        "In the Community at In the Community"
+      ],
+      "branches": [
+        {
+          "name": "Broomfield Library & Auditorium",
+          "aliases": [
+            "Broomfield Library"
+          ],
+          "address": "3 Community Park Rd, Broomfield, CO 80020",
+          "lat": 39.91844,
+          "lng": -105.07174,
+          "contains": [
+            "Broomfield Library & Auditorium"
+          ]
+        },
+        {
+          "name": "inventHQ Makerspace",
+          "aliases": [],
+          "address": "6 Garden Center, Broomfield, CO 80020",
+          "lat": 39.92332,
+          "lng": -105.08767,
+          "contains": [
+            "inventHQ"
+          ]
+        },
+        {
+          "name": "Depot Museum",
+          "aliases": [
+            "Broomfield Depot Museum"
+          ],
+          "address": "2201 W 10th Ave, Broomfield, CO 80020",
+          "lat": 39.92946,
+          "lng": -105.09414,
+          "contains": [
+            "Depot Museum"
+          ]
+        }
+      ]
+    },
+    "Gilpin County Library": {
+      "note": "One building. Address from gilpinlibrary.org (15131 Hwy 119). Census does not know that number; coordinates are the OpenStreetMap library place with house number 15131 (listed on Summer Heaven Drive).",
+      "branches": [
+        {
+          "name": "Gilpin County Public Library",
+          "aliases": [
+            "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+            "Library Meeting Room, Hwy 119, Colorado 80422, USA, https://zoom.us/meeting/register/CpuAD5OCQa6txWRzTwQi-g#/registration",
+            "Gilpin County Public Library, 15131 Hwy 119, Black Hawk, CO 80422"
+          ],
+          "address": "15131 Hwy 119, Black Hawk, CO 80422",
+          "lat": 39.87175,
+          "lng": -105.46536,
+          "contains": [
+            "Library Meeting Room"
+          ]
+        }
+      ]
+    }
+  }
+}

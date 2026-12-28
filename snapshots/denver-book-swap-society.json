@@ -1,21 +1,9 @@
 {
   "source": "Denver Book Swap Society",
   "sourceUrl": "https://www.eventbrite.com/o/denver-book-swap-society-60447580723",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 4,
+  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "count": 3,
   "events": [
-    {
-      "title": "Holiday Pottery Painting & Book Swap (Denver)",
-      "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
-      "start": "2026-12-09T18:00:00-07:00",
-      "end": "2026-12-09T21:00:00-07:00",
-      "location": "Glaze & Phase — 5174 South Broadway, Englewood, CO 80113",
-      "url": "https://www.eventbrite.com/e/holiday-pottery-painting-book-swap-denver-tickets-1997460886281",
-      "soldOut": true,
-      "sourceName": "Denver Book Swap Society",
-      "sourceUrl": "https://www.eventbrite.com/o/denver-book-swap-society-60447580723",
-      "extractor": "eventbrite"
-    },
     {
       "title": "ACOTAR Pre-Release Party: Book Swap & Paint Class",
       "description": "Denver Book Swap Society hosts book swap events for people to pass along their books in exchange for new (to them) books to take home.",
@@ -47,7 +35,7 @@
       "end": "2027-01-14T19:30:00-07:00",
       "location": "Teddy Cat Cafe — 39 East Florida Avenue, Denver, CO 80210",
       "url": "https://www.eventbrite.com/e/curl-up-read-with-cats-tickets-2005646972084",
-      "soldOut": false,
+      "soldOut": true,
       "sourceName": "Denver Book Swap Society",
       "sourceUrl": "https://www.eventbrite.com/o/denver-book-swap-society-60447580723",
       "extractor": "eventbrite"

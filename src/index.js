@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve, join } from 'node:path';
 
 import { loadSource, fetchHtml } from './lib/fetch.js';
-import { isLibNetFeed, addLibNetSeats } from './lib/libnet.js';
+import { isLibNetFeed, addLibNetDetails } from './lib/libnet.js';
 import { discoverEventLinks } from './lib/links.js';
 import { extractEvents } from './lib/extract/index.js';
 import { extractFromBookManager } from './lib/extract/bookmanager.js';
@@ -29,7 +29,11 @@ import { extractFromIcal } from './lib/extract/ical.js';
 import { extractFromSquareOnline } from './lib/extract/squareonline.js';
 import { extractFromAcuity } from './lib/extract/acuity.js';
 import { extractFromSquarespaceEvents } from './lib/extract/squarespace-events.js';
+import { extractFromSupabaseEvents } from './lib/extract/supabase-events.js';
 import { normalizeEvents, eventKey } from './lib/normalize.js';
+import { placeEvents } from './lib/branches.js';
+import { geocodeEvents } from './lib/geocode.js';
+import { addVenueFromEventPage } from './lib/page-venue.js';
 import { readSnapshot, writeSnapshot, snapshotAgeDays, STALE_DAYS, SNAPSHOT_DIR } from './lib/snapshot.js';
 import { loadEnv } from './lib/env.js';
 
@@ -55,6 +59,7 @@ function parseArgs(argv) {
     else if (a === '--out') args.out = argv[++i];
     else if (a === '--include-past') args.includePast = true;
     else if (a === '--no-details') args.noDetails = true;
+    else if (a === '--no-geocode') args.noGeocode = true;
     else if (a === '--save-raw') args.saveRaw = true;
     else if (a === '--pretty') args.pretty = true;
     else if (a === '--concurrency') args.concurrency = Number(argv[++i]) || 4;
@@ -78,6 +83,7 @@ Options:
   --config <path>     Sources config (default: config/sources.json)
   --out <path>        Output JSON path (default: output/events.json)
   --no-details        Skip stage 2; use only what the index pages show
+  --no-geocode        Don't look up coordinates for street addresses (cache still read)
   --max-details <n>   Cap detail-page visits per source (default: 100)
   --snapshot          Capture mode: fetch the chosen sources live and save their
                       raw events to snapshots/ (no events.json is written)
@@ -156,7 +162,7 @@ async function main() {
       search: src.search,
       file: src.file,
       acuity: src.acuity,
-      locationName: src.locationName,
+      defaultLocation: src.defaultLocation,
       excludeTitle: src.excludeTitle,
     };
     const line = { source: source.name || source.url, url: source.url };
@@ -165,6 +171,11 @@ async function main() {
 
     try {
       const raw = await crawlSource(source, args, now, line);
+      // Feeds that omit the venue (Meetup iCal): read it from each event's own page.
+      if (src.venueFromPage && !args.noDetails) {
+        const v = await addVenueFromEventPage(raw, { timeoutMs: source.timeoutMs });
+        line.venuesFromPages = v.filled;
+      }
       if (captureThis) {
         // Never overwrite a good snapshot with an empty result.
         if (raw.length === 0) {
@@ -174,14 +185,14 @@ async function main() {
           line.snapshotSaved = raw.length;
         }
       }
-      allRaw.push(...raw);
+      allRaw.push(...withDefaultLocation(raw, source.defaultLocation));
     } catch (err) {
       line.error = err.message;
       // Live fetch failed (blocked, down, rate-limited): use the committed snapshot.
       if (!args.snapshot && !args.noFallback) {
         const snap = await readSnapshot(ROOT, src.name);
         if (snap) {
-          allRaw.push(...snap.events);
+          allRaw.push(...withDefaultLocation(snap.events, source.defaultLocation));
           line.fallback = {
             capturedAt: snap.capturedAt,
             count: snap.events.length,
@@ -209,6 +220,36 @@ async function main() {
     runStamp,
   });
 
+  // Resolve each library event's venue to a branch: adds venue, address, lat/lng,
+  // or online. Optional: a missing or unreadable table just skips this step.
+  let placeStats = null;
+  try {
+    const table = JSON.parse(await readFile(resolve(ROOT, 'config/branches.json'), 'utf8'));
+    placeStats = placeEvents(events, table);
+  } catch (err) {
+    if (err.code !== 'ENOENT') process.stderr.write(`  (branch table skipped: ${err.message})\n`);
+  }
+
+  // Everything else with a street address in its location text (bookstores, venues,
+  // Eventbrite): geocode once per address, remembered in config/geocode-cache.json.
+  // Fail soft: a lookup problem never blocks the crawl.
+  let geoStats = null;
+  try {
+    let overrides = {};
+    try {
+      overrides = JSON.parse(await readFile(resolve(ROOT, 'config/geocode-overrides.json'), 'utf8'));
+    } catch (err) {
+      if (err.code !== 'ENOENT') throw err;
+    }
+    geoStats = await geocodeEvents(events, {
+      cachePath: resolve(ROOT, 'config/geocode-cache.json'),
+      overrides,
+      offline: !!args.noGeocode,
+    });
+  } catch (err) {
+    process.stderr.write(`  (geocoding skipped: ${err.message})\n`);
+  }
+
   const newCount = events.filter((e) => e.firstSeen === runStamp).length;
   const existingCount = events.length - newCount;
 
@@ -218,6 +259,8 @@ async function main() {
     count: events.length,
     newCount,
     existingCount,
+    ...(placeStats ? { places: placeStats } : {}),
+    ...(geoStats ? { geocoded: geoStats } : {}),
     sources: report,
     events,
   };
@@ -383,6 +426,14 @@ async function crawlSource(source, args, now, line) {
     line.links = 0;
     return events;
   }
+  if (source.type === 'supabase-events') {
+    const events = await extractFromSupabaseEvents(source, { now, timeoutMs: source.timeoutMs });
+    line.status = 200;
+    line.indexEvents = events.length;
+    line.indexVia = 'supabase-events';
+    line.links = 0;
+    return events;
+  }
 
   const { html, status } = await loadSource(source);
   line.status = status;
@@ -399,11 +450,13 @@ async function crawlSource(source, args, now, line) {
   // RSS/feed sources are already complete per-event records — no detail stage.
   if (indexResult.via === 'rss') {
     line.links = 0;
-    // LibNet/Communico feeds carry no seat data; look it up from the calendar's
-    // JSON endpoint by event id. Optional enrichment: never fail the source.
+    // LibNet/Communico feeds carry no seat or venue data; look both up from the
+    // calendar's JSON endpoint by event id. Optional enrichment: never fail the source.
     if (isLibNetFeed(source.url)) {
       try {
-        line.seatCounts = await addLibNetSeats(indexEvents, source, { now, timeoutMs: source.timeoutMs });
+        const d = await addLibNetDetails(indexEvents, source, { now, timeoutMs: source.timeoutMs });
+        line.seatCounts = d.seats;
+        line.locationCounts = d.locations;
       } catch (err) {
         line.seatError = err.message;
       }
@@ -518,7 +571,7 @@ function logSourceLine(line) {
   const detail =
     line.detailEvents != null ? ` details:${line.detailEvents}` : ' (no detail stage)';
   const seats =
-    line.seatError ? ` seats: failed (${line.seatError})` : line.seatCounts != null ? ` seats:${line.seatCounts}` : '';
+    line.seatError ? ` seats: failed (${line.seatError})` : line.seatCounts != null ? ` seats:${line.seatCounts} venues:${line.locationCounts ?? 0}` : '';
   process.stdout.write(
     `  ✓ ${line.source}: index:${line.indexEvents}(${line.indexVia}) ` +
     `links:${line.links}${detail} (HTTP ${line.status})${seats}\n`,
@@ -529,3 +582,10 @@ main().catch((err) => {
   process.stderr.write(`Fatal: ${err.stack || err.message}\n`);
   process.exit(1);
 });
+
+// A source's configured defaultLocation fills in events that came back without a
+// location. Extractors that set their own location (e.g. a venue per event) win.
+function withDefaultLocation(events, defaultLocation) {
+  if (!defaultLocation) return events;
+  return events.map((ev) => (ev.location ? ev : { ...ev, location: defaultLocation }));
+}

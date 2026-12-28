@@ -1,0 +1,392 @@
+{
+  "10 w 14th avenue parkway, denver, co, 80204": {
+    "lat": 39.73838,
+    "lng": -104.98763,
+    "provider": "census",
+    "label": "10 W 14TH AVE, DENVER, CO, 80204"
+  },
+  "10421 s. parker rd, parker, co 80134": {
+    "lat": 39.52847,
+    "lng": -104.76659,
+    "provider": "census",
+    "label": "10421 S PARKER RD, PARKER, CO, 80134"
+  },
+  "1060 bannock street, denver, co 80204": {
+    "lat": 39.73315,
+    "lng": -104.99018,
+    "provider": "census",
+    "label": "1060 BANNOCK ST, DENVER, CO, 80204"
+  },
+  "1075 pennock pl, fort collins, co 80524": {
+    "lat": 40.57592,
+    "lng": -105.0582,
+    "provider": "census",
+    "label": "1075 S PENNOCK PL, FORT COLLINS, CO, 80524"
+  },
+  "11211 s dransfeldt rd parker, co 80134-9386": {
+    "lat": 39.51472,
+    "lng": -104.77003,
+    "provider": "census",
+    "label": "11211 DRANSFELDT RD, PARKER, CO, 80134"
+  },
+  "1160 lincoln street, denver, co 80203": {
+    "lat": 39.73471,
+    "lng": -104.98605,
+    "provider": "census",
+    "label": "1160 LINCOLN ST, DENVER, CO, 80203"
+  },
+  "11885 bradburn boulevard, westminster, co 80031": {
+    "lat": 39.91243,
+    "lng": -105.04181,
+    "provider": "census",
+    "label": "11885 BRADBURN BLVD, WESTMINSTER, CO, 80031"
+  },
+  "119 e mountain ave, fort collins, co 80524": {
+    "lat": 40.58697,
+    "lng": -105.07662,
+    "provider": "census",
+    "label": "119 E MOUNTAIN AVE, FORT COLLINS, CO, 80524"
+  },
+  "12136 grant circle, thornton, co 80241": {
+    "lat": 39.91753,
+    "lng": -104.98296,
+    "provider": "census",
+    "label": "12136 GRANT CIR, THORNTON, CO, 80241"
+  },
+  "1215 15th street, denver, co 80202": {
+    "lat": 39.74777,
+    "lng": -104.99786,
+    "provider": "census",
+    "label": "1215 15TH ST, DENVER, CO, 80202"
+  },
+  "129 north harrison avenue, lafayette, co, 80026": {
+    "lat": 39.99853,
+    "lng": -105.08943,
+    "provider": "census",
+    "label": "129 N HARRISON AVE, LAFAYETTE, CO, 80026"
+  },
+  "133 remington st, fort collins, co 80524": {
+    "lat": 40.58622,
+    "lng": -105.07561,
+    "provider": "census",
+    "label": "133 REMINGTON ST, FORT COLLINS, CO, 80524"
+  },
+  "13405 main street, broomfield, co": {
+    "lat": 39.94121,
+    "lng": -105.07204,
+    "provider": "census",
+    "label": "13405 MAIN ST, BROOMFIELD, CO, 80020"
+  },
+  "1413 larimer st, denver, co 80202": {
+    "lat": 39.74751,
+    "lng": -104.99969,
+    "provider": "census",
+    "label": "1413 LARIMER ST, DENVER, CO, 80202"
+  },
+  "1415 park avenue west, denver, co 80205": {
+    "lat": 39.75661,
+    "lng": -104.98994,
+    "provider": "census",
+    "label": "1415 PARK AVE W, DENVER, CO, 80205"
+  },
+  "1455 south pearl street, denver, co 80210": {
+    "lat": 39.69019,
+    "lng": -104.98052,
+    "provider": "census",
+    "label": "1455 S PEARL ST, DENVER, CO, 80210"
+  },
+  "1700 north humboldt street, denver, co 80218": {
+    "lat": 39.74329,
+    "lng": -104.96961,
+    "provider": "census",
+    "label": "1700 HUMBOLDT ST, DENVER, CO, 80218"
+  },
+  "1776 grant street, denver, co 80203": {
+    "lat": 39.74448,
+    "lng": -104.98351,
+    "provider": "census",
+    "label": "1776 GRANT ST, DENVER, CO, 80203"
+  },
+  "18490 east 66th avenue, denver, co 80249": {
+    "lat": 39.81635,
+    "lng": -104.77222,
+    "provider": "census",
+    "label": "18490 E 66TH AVE, DENVER, CO, 80249"
+  },
+  "2085 s holly st, denver, co 80222": {
+    "lat": 39.67918,
+    "lng": -104.92234,
+    "provider": "census",
+    "label": "2085 S HOLLY ST, DENVER, CO, 80222"
+  },
+  "2100 south corona street, denver, co 802104516": {
+    "lat": 39.67846,
+    "lng": -104.97452,
+    "provider": "census",
+    "label": "2100 S CORONA ST, DENVER, CO, 80210"
+  },
+  "2114 market street, denver, co 80205": {
+    "lat": 39.75469,
+    "lng": -104.99198,
+    "provider": "census",
+    "label": "2114 MARKET ST, DENVER, CO, 80205"
+  },
+  "2134 market st, denver, co": {
+    "lat": 39.75486,
+    "lng": -104.99176,
+    "provider": "census",
+    "label": "2134 MARKET ST, DENVER, CO, 80205"
+  },
+  "2376 w main st, littleton, co 80120": {
+    "lat": 39.61367,
+    "lng": -105.0159,
+    "provider": "census",
+    "label": "2376 W MAIN ST, LITTLETON, CO, 80120"
+  },
+  "2383 south downing street, denver, co 80210": {
+    "lat": 39.67344,
+    "lng": -104.97352,
+    "provider": "census",
+    "label": "2383 S DOWNING ST, DENVER, CO, 80210"
+  },
+  "245 columbine street, denver, co 80206": {
+    "lat": 39.72012,
+    "lng": -104.95712,
+    "provider": "census",
+    "label": "245 COLUMBINE ST, DENVER, CO, 80206"
+  },
+  "2526 east colfax avenue, denver, co 80206": {
+    "lat": 39.74014,
+    "lng": -104.95709,
+    "provider": "census",
+    "label": "2526 E COLFAX AVE, DENVER, CO, 80206"
+  },
+  "2644 west 32nd avenue, denver, co 80211": {
+    "lat": 39.76196,
+    "lng": -105.01967,
+    "provider": "census",
+    "label": "2644 W 32ND AVE, DENVER, CO, 80211"
+  },
+  "2720 council tree ave, fort collins, co 80525": {
+    "lat": 40.52554,
+    "lng": -105.02627,
+    "provider": "census",
+    "label": "2720 COUNCIL TREE AVE, FORT COLLINS, CO, 80525"
+  },
+  "2721 welton st, denver, co 80205": {
+    "lat": 39.75505,
+    "lng": -104.97783,
+    "provider": "census",
+    "label": "2721 WELTON ST, DENVER, CO, 80205"
+  },
+  "2775 south broadway, englewood, co 80113": {
+    "lat": 39.66636,
+    "lng": -104.98765,
+    "provider": "census",
+    "label": "2775 S BROADWAY, ENGLEWOOD, CO, 80113"
+  },
+  "2807 s broadway, englewood, co 80113": {
+    "lat": 39.66573,
+    "lng": -104.98766,
+    "provider": "census",
+    "label": "2807 S BROADWAY, ENGLEWOOD, CO, 80113"
+  },
+  "2807 south broadway, englewood, co 80113": {
+    "lat": 39.66573,
+    "lng": -104.98766,
+    "provider": "census",
+    "label": "2807 S BROADWAY, ENGLEWOOD, CO, 80113"
+  },
+  "2875 blake street, denver, co 80205": {
+    "lat": 39.7625,
+    "lng": -104.98383,
+    "provider": "census",
+    "label": "2875 BLAKE ST, DENVER, CO, 80205"
+  },
+  "2885 west county line road, highlands ranch, co 80129": {
+    "lat": 39.56607,
+    "lng": -105.02251,
+    "provider": "nominatim",
+    "label": "2885, West County Line Road, Blakeland, Littleton, Douglas County, Colorado, 80129, United States"
+  },
+  "3040 blake street, denver, co 80205": {
+    "lat": 39.764,
+    "lng": -104.98169,
+    "provider": "census",
+    "label": "3040 BLAKE ST, DENVER, CO, 80205"
+  },
+  "305 1st ave, denver, co 80223": {
+    "lat": 39.71845,
+    "lng": -104.99224,
+    "provider": "census",
+    "label": "305 W 1ST AVE, DENVER, CO, 80223"
+  },
+  "305 w 1st ave, denver, co 80223": {
+    "lat": 39.71845,
+    "lng": -104.99224,
+    "provider": "census",
+    "label": "305 W 1ST AVE, DENVER, CO, 80223"
+  },
+  "305 w 1st ave, denver, co, 80223": {
+    "lat": 39.71845,
+    "lng": -104.99224,
+    "provider": "census",
+    "label": "305 W 1ST AVE, DENVER, CO, 80223"
+  },
+  "316 willow st, fort collins, co 80521": {
+    "lat": 40.59023,
+    "lng": -105.0731,
+    "provider": "census",
+    "label": "316 WILLOW ST, FORT COLLINS, CO, 80524"
+  },
+  "3254 navajo st, denver, co, 80211": {
+    "lat": 39.76286,
+    "lng": -105.00406,
+    "provider": "census",
+    "label": "3254 NAVAJO ST, DENVER, CO, 80211"
+  },
+  "3316 tejon street, denver, co 80211": {
+    "lat": 39.76346,
+    "lng": -105.01112,
+    "provider": "census",
+    "label": "3316 TEJON ST, DENVER, CO, 80211"
+  },
+  "3358 york street, denver, co 80205": {
+    "lat": 39.76397,
+    "lng": -104.95968,
+    "provider": "census",
+    "label": "3358 YORK ST, DENVER, CO, 80205"
+  },
+  "3380 denargo st, denver, co 80216": {
+    "lat": 39.76443,
+    "lng": -104.99058,
+    "provider": "nominatim",
+    "label": "Hopscotch Beer Garden, 3380, Denargo Street, Denargo Market, Five Points, Denver, Colorado, 80216, United States"
+  },
+  "351 west 104th avenue, northglenn, co": {
+    "lat": 39.88533,
+    "lng": -104.99086,
+    "provider": "census",
+    "label": "351 W 104TH AVE, NORTHGLENN, CO, 80234"
+  },
+  "3559 larimer street, denver, co 80205": {
+    "lat": 39.76754,
+    "lng": -104.97385,
+    "provider": "census",
+    "label": "3559 LARIMER ST, DENVER, CO, 80205"
+  },
+  "39 east florida avenue, denver, co 80210": {
+    "lat": 39.68947,
+    "lng": -104.98701,
+    "provider": "census",
+    "label": "39 E FLORIDA AVE, DENVER, CO, 80210"
+  },
+  "4342 tennyson street, denver, co 80212": {
+    "lat": 39.77584,
+    "lng": -105.04391,
+    "provider": "census",
+    "label": "4342 TENNYSON ST, DENVER, CO, 80212"
+  },
+  "4395 w 144th ave, broomfield, co": {
+    "lat": 39.95782,
+    "lng": -105.04381,
+    "provider": "census",
+    "label": "4395 W 144TH AVE, BROOMFIELD, CO, 80023"
+  },
+  "4444 havana street, denver, co 80239": {
+    "lat": 39.77836,
+    "lng": -104.86568,
+    "provider": "census",
+    "label": "4444 HAVANA ST, DENVER, CO, 80239"
+  },
+  "5505 w 20th ave, edgewater, co 80214": {
+    "lat": 39.74769,
+    "lng": -105.05679,
+    "provider": "census",
+    "label": "5505 W 20TH AVE, EDGEWATER, CO, 80214"
+  },
+  "5505 west 20th avenue, edgewater, co 80214": {
+    "lat": 39.74769,
+    "lng": -105.05679,
+    "provider": "census",
+    "label": "5505 W 20TH AVE, EDGEWATER, CO, 80214"
+  },
+  "5535 west 56th avenue, arvada, co 80002": {
+    "lat": 39.79897,
+    "lng": -105.05593,
+    "provider": "census",
+    "label": "5535 W 56TH AVE, ARVADA, CO, 80002"
+  },
+  "555 south allison parkway, lakewood, co 80226": {
+    "lat": 39.70642,
+    "lng": -105.08426,
+    "provider": "nominatim",
+    "label": "Jefferson County Public Library, 555, South Allison Parkway, Lakewood, Jefferson County, Colorado, 80226, United States"
+  },
+  "5925 e evans ave, denver, co 80222": {
+    "lat": 39.67851,
+    "lng": -104.9185,
+    "provider": "census",
+    "label": "5925 E EVANS AVE, DENVER, CO, 80222"
+  },
+  "65 broadway, denver, co 80203": {
+    "lat": 39.71792,
+    "lng": -104.98758,
+    "provider": "census",
+    "label": "65 BROADWAY, DENVER, CO, 80203"
+  },
+  "7101 east colfax ave, denver, co 80220": {
+    "lat": 39.74021,
+    "lng": -104.90572,
+    "provider": "census",
+    "label": "7101 E COLFAX AVE, DENVER, CO, 80220"
+  },
+  "7101 east colfax avenue, denver, co 80220": {
+    "lat": 39.74021,
+    "lng": -104.90572,
+    "provider": "census",
+    "label": "7101 E COLFAX AVE, DENVER, CO, 80220"
+  },
+  "7101 s clinton st, centennial, co 80112": {
+    "lat": 39.58771,
+    "lng": -104.87864,
+    "provider": "census",
+    "label": "7101 S CLINTON ST, CENTENNIAL, CO, 80112"
+  },
+  "7134 west alaska drive, lakewood, co 80226": {
+    "lat": 39.70914,
+    "lng": -105.07567,
+    "provider": "census",
+    "label": "7134 W ALASKA DR, LAKEWOOD, CO, 80226"
+  },
+  "7301 south santa fe drive, littleton, co 80120": {
+    "lat": 39.58784,
+    "lng": -105.02281,
+    "provider": "census",
+    "label": "7301 S SANTA FE DR, LITTLETON, CO, 80120"
+  },
+  "846 santa fe drive, denver, co": {
+    "lat": 39.72966,
+    "lng": -104.99855,
+    "provider": "census",
+    "label": "846 SANTA FE DR, DENVER, CO, 80204"
+  },
+  "8978 washington street, thornton, co 80229": {
+    "lat": 39.85865,
+    "lng": -104.97773,
+    "provider": "census",
+    "label": "8978 WASHINGTON ST, THORNTON, CO, 80229"
+  },
+  "925 w. 9th ave, denver, co, 80204, denver, co 80202": {
+    "lat": 39.73056,
+    "lng": -104.99905,
+    "provider": "census",
+    "label": "925 W 9TH AVE, DENVER, CO, 80204"
+  },
+  "925 west 9th avenue, denver, co 80204": {
+    "lat": 39.73056,
+    "lng": -104.99905,
+    "provider": "census",
+    "label": "925 W 9TH AVE, DENVER, CO, 80204"
+  }
+}

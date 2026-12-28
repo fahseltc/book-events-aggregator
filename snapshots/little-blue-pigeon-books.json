@@ -1,20 +1,9 @@
 {
   "source": "Little Blue Pigeon Books",
   "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 4,
+  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "count": 8,
   "events": [
-    {
-      "title": "The Little Blue Pigeon Holiday Post Office",
-      "description": "Surprise someone you love with a little holiday cheer!",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-15T18:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/the-little-blue-pigeon-holiday-post-office",
-      "sourceName": "Little Blue Pigeon Books",
-      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
-      "extractor": "wix"
-    },
     {
       "title": "A Thousand Wishes",
       "description": "One little bookstore. One thousand wishes. One city full of possibility.",
@@ -27,23 +16,78 @@
       "extractor": "wix"
     },
     {
-      "title": "Hot Cocoa & Holiday Chapters",
-      "description": "For the final weekend before Christmas, we're planning a cozy last-minute holiday shopping experience!",
-      "start": "2026-12-19T10:00:00",
-      "end": "2026-12-20T16:00:00",
-      "location": "Little Blue Pigeon Books — 1413 Larimer St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/hot-cocoa-holiday-chapters",
+      "title": "A New Year's Vision Board Workshop",
+      "description": "Start 2027 with intention, inspiration, and a little creativity. Join Little Blue Pigeon Books and Daily Dopamine for a guided vision board workshop to dream big and envision the year ahead. Your $45 ticket includes a Daily Dopamine Vision Board Book and all crafting materials.",
+      "start": "2027-01-09T09:30:00",
+      "end": "2027-01-09T11:00:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/a-new-years-vision-board-workshop",
       "sourceName": "Little Blue Pigeon Books",
       "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
       "extractor": "wix"
     },
     {
-      "title": "All Aboard the Polar Express: A Magical Holiday Storytime",
-      "description": "Join Little Blue Pigeon Books and Magnolia Hotel Denver for an enchanting holiday afternoon filled with The Polar Express storytime, festive crafts, hot cocoa and a little Christmas magic for the whole family.",
-      "start": "2026-12-19T11:00:00",
-      "end": "2026-12-19T12:30:00",
-      "location": "Magnolia Hotel Denver, a Tribute Portfol — 818 17th St, Denver, CO 80202, USA",
-      "url": "https://www.littlebluepigeonbooks.com/event-details/all-aboard-the-polar-express-a-magical-holiday-storytime",
+      "title": "Women Who Write: An Author Conversation & Community Gathering",
+      "description": "Join local authors Emily Krempholtz and Kennedy Baker for an intimate evening of conversation, creativity, and connection with Denver’s community of women writers.",
+      "start": "2027-01-10T16:30:00",
+      "end": "2027-01-10T18:00:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/women-who-write-an-author-conversation-community-gathering",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "An ACOTAR Release Day Celebration",
+      "description": "Join us for Sunrise in Velaris, a special ACOTAR release day celebration! We're opening early at 8:30 AM with complimentary Huckleberry coffee, 50 copies available on a first-come, first-served basis, and an exclusive Velaris-inspired bookmark with every book purchase.",
+      "start": "2027-01-12T08:30:00",
+      "end": "2027-01-12T18:00:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/an-acotar-release-day-celebration",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "The Bookshop of Untold Stories: A Sundance-Inspired Experience",
+      "description": "Every person has a story. From January 21 to 31, Little Blue Pigeon Books will transform into an immersive, Sundance-inspired storytelling experience, aiming to collect 1,000 untold stories in 11 days to turn into a collectible coffee-table book.",
+      "start": "2027-01-21T10:00:00",
+      "end": "2027-01-31T18:00:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/the-bookshop-of-untold-stories-a-sundance-inspired-experience",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "The Literary Table: Stephanie Wrobel & Amy Meyerson",
+      "description": "Experience the revival of the traditional literary salon with an intimate dinner featuring acclaimed authors Stephanie Wrobel and Amy Meyerson. Join 30 fellow readers for an evening of literary conversation, exceptional food and connection.",
+      "start": "2027-01-22T18:30:00",
+      "end": "2027-01-22T20:30:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/the-literary-table-stephanie-wrobel-amy-meyerson",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "Read & Release: Yoga & Book Swap",
+      "description": "Movement meets literature in this intimate evening of yoga, mindfulness, and community. Join local yoga instructor Kate Benedict for an all-levels vinyasa class followed by a book swap celebrating our shared love of storytelling.",
+      "start": "2027-01-24T16:30:00",
+      "end": "2027-01-24T18:00:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/read-release-yoga-book-swap",
+      "sourceName": "Little Blue Pigeon Books",
+      "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
+      "extractor": "wix"
+    },
+    {
+      "title": "Poetry (in Brief): A Live Poetry Reading",
+      "description": "Join Little Blue Pigeon Books, Poetry (in Brief), and South Broadway Press for an intimate evening of poetry exploring Time & Renewal. Discover independent literary voices and celebrate the beauty of change, reflection, and new beginnings.",
+      "start": "2027-01-31T16:30:00",
+      "end": "2027-01-31T18:30:00",
+      "location": "Little Blue Pigeon — 1413 Larimer St, Denver, CO 80202, USA",
+      "url": "https://www.littlebluepigeonbooks.com/event-details/poetry-in-brief-a-live-poetry-reading",
       "sourceName": "Little Blue Pigeon Books",
       "sourceUrl": "https://www.littlebluepigeonbooks.com/event-list",
       "extractor": "wix"

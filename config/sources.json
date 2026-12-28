@@ -100,6 +100,7 @@
       "url": "https://www.shopatmatter.com/book-clubs-events/",
       "enabled": true,
       "type": "html",
+      "defaultLocation": "Shop at MATTER, 2114 Market St, Denver, CO 80205",
       "details": false,
       "note": "WordPress; events listed in page text (no Tribe API/feed). Heuristic only — its links point to unrelated pages, so skip the detail stage."
     },
@@ -108,6 +109,7 @@
       "url": "https://edgewaterbooksofcolorado.com/events/",
       "enabled": true,
       "type": "html",
+      "defaultLocation": "Edgewater Books, 5505 W 20th Ave, Edgewater, CO 80214",
       "details": false,
       "note": "WordPress; events listed in page text. Heuristic only; skip detail stage."
     },
@@ -116,6 +118,7 @@
       "url": "https://www.novelstrand.com/events",
       "enabled": true,
       "type": "tockify",
+      "defaultLocation": "Novel Strand Brewing Company, 305 W 1st Ave, Denver, CO 80223",
       "search": {
         "calname": "nsbcevents",
         "max": 100
@@ -139,16 +142,18 @@
       "url": "https://compass.broomfield.org/events/list",
       "enabled": true,
       "type": "compass",
+      "venueFromPage": true,
       "search": {
         "pages": 8
       },
-      "note": "Drupal library_calendar event list (server-rendered, ?page=N). Dates from aria-label + date block; cancelled/closed entries skipped."
+      "note": "Drupal library_calendar event list (server-rendered, ?page=N). Dates from aria-label + date block; cancelled/closed entries skipped. Off-site events show the placeholder 'In the Community' on the list; the extractor drops it and venueFromPage reads the real venue from each such event's page (schema.org location)."
     },
     {
       "name": "Gilpin County Library",
       "url": "https://tockify.com/api/feeds/ics/library.gilpin",
       "enabled": true,
       "type": "ical",
+      "defaultLocation": "Gilpin County Public Library, 15131 Hwy 119, Black Hawk, CO 80422",
       "excludeTitle": "^(closed|cancel)|library closed",
       "note": "Tockify public iCal feed (webcal://tockify.com/api/feeds/ics/library.gilpin, fetched over https). UTC stamps converted to America/Denver. Library closure notices dropped via excludeTitle."
     },
@@ -157,6 +162,7 @@
       "url": "https://www.wolverinefarm.org/events/",
       "enabled": true,
       "type": "tribe",
+      "defaultLocation": "Wolverine Farm Publick House, 316 Willow St, Fort Collins, CO 80521",
       "note": "The Events Calendar (Tribe) REST API at /wp-json/tribe/events/v1/events, paged by the tribe provider. Confirmed the site exposes it; the /events/list/page/N URLs are views of the same data."
     },
     {
@@ -164,7 +170,7 @@
       "url": "https://www.goodgirlcafeandbookstore.com/events",
       "enabled": true,
       "type": "squareonline",
-      "locationName": "Good Girl Cafe & Bookstore, Denver, CO",
+      "defaultLocation": "Good Girl Cafe & Bookstore, 2807 S Broadway, Englewood, CO 80113",
       "note": "Square Online (editmysite) site; events live in window.__BOOTSTRAP_STATE__ as page-builder 'repeatables' (Quill rich text). The squareonline extractor renders the page and parses those; dates are embedded in the body text ('October 7th | 6pm')."
     },
     {
@@ -187,7 +193,7 @@
       "url": "https://www.spellbooksco.com/register-for-classes-events",
       "enabled": true,
       "type": "acuity",
-      "locationName": "Spell Books, Denver, CO",
+      "defaultLocation": "Spell Books, 2376 W Main St, Littleton, CO 80120",
       "acuity": {
         "owner": "31155594",
         "slug": "dfabb2f6",
@@ -262,6 +268,14 @@
       "note": "Drupal indiecommerce event list at /events/YYYY/MM (same platform and markup as Sudden Fiction Books). Read one month at a time, from the current month ahead. Behind a Cloudflare JS challenge, so pages load in headless Chromium. An empty month shows 'Sorry, there are no upcoming events for this month.' and is normal. Had no events when added; the parser is untested against real events here."
     },
     {
+      "name": "Silent Book Club Denver",
+      "url": "https://www.meetup.com/silentbookclub-denver/events/ical/",
+      "enabled": true,
+      "type": "ical",
+      "venueFromPage": true,
+      "note": "Meetup group iCal feed (plain HTTP, no browser). Times carry TZID=America/Denver. Meetup omits LOCATION from the feed, so venueFromPage reads the venue from each event's own page (schema.org Event). A host who sets no venue shows as 'Denver,CO' and is ignored, so that event stays without a location."
+    },
+    {
       "name": "Denver Public Library",
       "url": "https://denverlibrary.libcal.com/rss.php?iid=5974&m=month&cid=20634",
       "enabled": true,
@@ -273,7 +287,7 @@
       "url": "https://fictionbeer.com/taproom-events",
       "enabled": true,
       "type": "squarespace",
-      "locationName": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
+      "defaultLocation": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
       "search": {
         "months": 6
       },
@@ -284,7 +298,7 @@
       "url": "https://www.slowpokebooks.com/calendar",
       "enabled": true,
       "type": "squarespace",
-      "locationName": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
+      "defaultLocation": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
       "search": {
         "collectionId": "6acd7ec3cbfd2019b96b0833",
         "months": 6
@@ -296,6 +310,17 @@
       "url": "https://events.humanitix.com/host/plotlines-and-passports",
       "enabled": true,
       "note": "Humanitix host page. Events are in an schema.org ItemList JSON-LD block, read by the jsonld extractor over plain HTTP. Events are mostly held at Good Girl Cafe and Bookstore, Englewood."
+    },
+    {
+      "name": "FoCo Reading Club",
+      "url": "https://focoreadingclub.com/events",
+      "enabled": true,
+      "type": "supabase-events",
+      "search": {
+        "months": 6,
+        "titlePrefix": "FoCo Reading Club"
+      },
+      "note": "Client-rendered site; its events are rows in a Supabase table that the page reads with the site's public browser key. The extractor finds that key in the site's own scripts each run (nothing secret is stored here), reads the active rows over plain HTTP, and expands the recurring ones with the site's own rule grammar. Titles are prefixed with the club name because they are generic ('Morning Meetup'). Venues are names only, so addresses come from config/geocode-overrides.json."
     },
     {
       "name": "Annual festivals (manual)",

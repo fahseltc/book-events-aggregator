@@ -1,15 +1,105 @@
 {
   "source": "Spell Books",
   "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 2,
+  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "count": 14,
   "events": [
+    {
+      "title": "Small Press & World Lit Book Club with Paul",
+      "start": "2027-01-28T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119401",
+      "seatsRemaining": 9,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Small Press & World Lit Book Club with Paul",
+      "start": "2027-02-25T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119401",
+      "seatsRemaining": 11,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Small Press & World Lit Book Club with Paul",
+      "start": "2027-03-25T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119401",
+      "seatsRemaining": 11,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Fantasy Book Club with Emma",
+      "start": "2027-01-27T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119568",
+      "seatsRemaining": 6,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Fantasy Book Club with Emma",
+      "start": "2027-02-24T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119568",
+      "seatsRemaining": 11,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Fantasy Book Club with Emma",
+      "start": "2027-03-24T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=72119568",
+      "seatsRemaining": 11,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Cocktail Book Club (at The Lazy Greyhound)",
+      "start": "2027-01-14T18:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=82775474",
+      "seatsRemaining": 8,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Cocktail Book Club (at The Lazy Greyhound)",
+      "start": "2027-02-11T18:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=82775474",
+      "seatsRemaining": 7,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Cocktail Book Club (at The Lazy Greyhound)",
+      "start": "2027-03-11T18:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=82775474",
+      "seatsRemaining": 5,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
     {
       "title": "ACOTAR 7 Release Party (Ticket Only)",
       "start": "2027-01-11T22:00:00",
-      "location": "Spell Books, Denver, CO",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
       "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=101119028",
-      "seatsRemaining": 30,
+      "seatsRemaining": 25,
       "sourceName": "Spell Books",
       "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
       "extractor": "acuity"
@@ -17,9 +107,39 @@
     {
       "title": "ACOTAR 7 Release Party (Includes Book)",
       "start": "2027-01-11T22:00:00",
-      "location": "Spell Books, Denver, CO",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
       "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=101119411",
-      "seatsRemaining": 53,
+      "seatsRemaining": 45,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Random Book Club with Corey",
+      "start": "2027-01-21T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=57018511",
+      "seatsRemaining": 4,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Random Book Club with Corey",
+      "start": "2027-02-18T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=57018511",
+      "seatsRemaining": 7,
+      "sourceName": "Spell Books",
+      "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
+      "extractor": "acuity"
+    },
+    {
+      "title": "Random Book Club with Corey",
+      "start": "2027-03-18T19:00:00",
+      "location": "Spell Books, 2376 W Main St, Littleton, CO 80120",
+      "url": "https://app.acuityscheduling.com/schedule/dfabb2f6/?appointmentType=57018511",
+      "seatsRemaining": 7,
       "sourceName": "Spell Books",
       "sourceUrl": "https://www.spellbooksco.com/register-for-classes-events",
       "extractor": "acuity"

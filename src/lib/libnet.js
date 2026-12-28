@@ -1,4 +1,4 @@
-// LibNet / Communico seat counts (Boulder, Aurora, Douglas County libraries).
+// LibNet / Communico seat counts and venues (Boulder, Aurora, Douglas County libraries).
 //
 // These sources are read from their RSS feeds (`<site>/feeds?data=...`), which
 // carry no registration data. The calendar's own JSON endpoint does:
@@ -8,7 +8,11 @@
 // (".../event/17460865"), so we look each feed event up by id and attach
 // seatsRemaining (= max_attendee - total_registrants, matching the page's
 // "16 Seats Remaining" / "This event is full"). One request covers the whole
-// feed span. Fail soft: on any error the events are returned unchanged.
+// feed span. The same response names each event's venue (`location`: a branch such
+// as "Main Library" or "Main Library, Theater", "Virtual", or an off-site host such
+// as "Second Dawn Brewing"), which the RSS feeds omit, so it also fills in
+// `location` for events that have none. Fail soft: on any error the events are
+// returned unchanged.
 
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
@@ -20,20 +24,29 @@ export function isLibNetFeed(url) {
 }
 
 /**
- * Attach seatsRemaining to LibNet feed events in place.
- * @param {import('./types.js').RawEvent[]} events
- * @param {{ url: string }} source
- * @param {{ now?: Date, timeoutMs?: number }} [opts]
+ * Attach seatsRemaining to LibNet feed events in place (see addLibNetDetails).
  * @returns {Promise<number>} how many events got a seat count
  */
 export async function addLibNetSeats(events, source, opts = {}) {
+  return (await addLibNetDetails(events, source, opts)).seats;
+}
+
+/**
+ * Attach seatsRemaining and a venue `location` to LibNet feed events in place.
+ * An existing location is never overwritten.
+ * @param {import('./types.js').RawEvent[]} events
+ * @param {{ url: string }} source
+ * @param {{ now?: Date, timeoutMs?: number }} [opts]
+ * @returns {Promise<{ seats: number, locations: number }>} how many events got each
+ */
+export async function addLibNetDetails(events, source, opts = {}) {
   const now = opts.now || new Date();
   const byId = new Map();
   for (const ev of events) {
     const id = (String(ev.url || '').match(/\/event\/(\d+)/) || [])[1];
     if (id) byId.set(id, ev);
   }
-  if (byId.size === 0) return 0;
+  if (byId.size === 0) return { seats: 0, locations: 0 };
 
   // Window: today through the latest feed event (plus a day), capped.
   const today = localDate(now);
@@ -51,17 +64,30 @@ export async function addLibNetSeats(events, source, opts = {}) {
   const list = await res.json();
   if (!Array.isArray(list)) throw new Error('LibNet eeventcaldata: unexpected response');
 
-  let n = 0;
+  let seatCount = 0;
+  let locationCount = 0;
   for (const item of list) {
     const ev = byId.get(String(item.id));
     if (!ev) continue;
     const seats = seatsRemaining(item);
     if (seats != null) {
       ev.seatsRemaining = seats;
-      n++;
+      seatCount++;
+    }
+    const loc = libnetLocation(item);
+    if (loc && !ev.location) {
+      ev.location = loc;
+      locationCount++;
     }
   }
-  return n;
+  return { seats: seatCount, locations: locationCount };
+}
+
+// The venue name for an event: `location`, falling back to `library`. Both carry
+// the same text in the feeds checked (a branch name, "Virtual", or an off-site host).
+export function libnetLocation(item) {
+  const loc = String(item.location || item.library || '').replace(/\s+/g, ' ').trim();
+  return loc || undefined;
 }
 
 // Only on-site registration with a real limit. Third-party registration

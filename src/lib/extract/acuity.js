@@ -97,7 +97,7 @@ export async function extractFromAcuity(source, ctx = {}) {
         description: undefined,
         start: toLocalIso(iso),
         end: undefined,
-        location: source.locationName || undefined,
+        location: source.defaultLocation || undefined,
         url: `${BASE}/schedule/${slug}/?appointmentType=${t.id}`,
         seatsRemaining,
         sourceName: source.name,

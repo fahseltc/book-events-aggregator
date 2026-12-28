@@ -1,0 +1,13 @@
+{
+  "_readme": "Venues whose event location text cannot be geocoded as written. Keys are the location text, lowercased with spaces collapsed. A string value is a street address to geocode (e.g. a venue name with no address). An object value {lat, lng, address?} is a known pin, for venues with no street number; it is used as-is with no lookup. Addresses and coordinates come from the venue's own site, the pleasereadsomething site's bookstores.json, or a check on Google Maps.",
+  "bookies bookstore": "2085 S Holly St, Denver, CO 80222",
+  "the bookies": "2085 S Holly St, Denver, CO 80222",
+  "richards-hart estate — west 28th avenue, wheat ridge, co 80214": {
+    "lat": 39.7565,
+    "lng": -105.05522,
+    "address": "West 28th Avenue, Wheat Ridge, CO 80214"
+  },
+  "equinox brewing, fort collins": "133 Remington St, Fort Collins, CO 80524",
+  "trickster bakery cafe, fort collins": "1075 Pennock Pl, Fort Collins, CO 80524",
+  "front range village, fort collins": "2720 Council Tree Ave, Fort Collins, CO 80525"
+}

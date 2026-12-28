@@ -18,6 +18,7 @@ const MONTHS = {
 };
 
 const CARD_RE = /<article[^>]*class="[^"]*event-card[^"]*"[\s\S]*?<\/article>/g;
+const OFFSITE_PLACEHOLDER = /^In the Community\b/i;
 
 /**
  * @param {object} source  source.url is the events list page; source.search.pages
@@ -81,7 +82,11 @@ function toRawEvent(card, origin, source) {
   if (/^(cancel|closed)/i.test(title)) return null; // "Cancelled!", "CLOSED": not happening
 
   const dateBlock = text((card.match(/lc-list-event-date">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '');
-  const location = text((card.match(/lc-list-event-location">([\s\S]*?)<\/div>/) || [])[1] || '');
+  const rawLocation = text((card.match(/lc-list-event-location">([\s\S]*?)<\/div>/) || [])[1] || '');
+  // "In the Community at In the Community" is Compass's placeholder for any off-site
+  // event; the real venue is only on the event's own page. Treat it as no location so
+  // the source's `venueFromPage` option can fill in the actual place.
+  const location = OFFSITE_PLACEHOLDER.test(rawLocation) ? '' : rawLocation;
   const program = text((card.match(/lc-list-event-program-type-label">Program Type:<\/div>([\s\S]*?)<\/div>/) || [])[1] || '');
 
   const when = parseWhen(aria, dateBlock);

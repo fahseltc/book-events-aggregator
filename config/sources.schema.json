@@ -52,9 +52,10 @@
               "compass",
               "drupal-event-list",
               "ical",
-              "squarespace"
+              "squarespace",
+              "supabase-events"
             ],
-            "description": "Source kind. 'auto' (default) detects RSS vs HTML; 'rss' forces feed parsing; 'html' forces page scraping; 'bookmanager' uses the BookManager JSON API (headless); 'tribe' uses the WordPress The Events Calendar REST API; 'eventbrite' scrapes Eventbrite's public search page (headless); 'wix' uses the Wix Events API (headless); 'squareonline' renders a Square Online page and parses events from its __BOOTSTRAP_STATE__ (headless)."
+            "description": "Source kind. 'auto' (default) detects RSS vs HTML; 'rss' forces feed parsing; 'html' forces page scraping; 'bookmanager' uses the BookManager JSON API (headless); 'tribe' uses the WordPress The Events Calendar REST API; 'eventbrite' scrapes Eventbrite's public search page (headless); 'wix' uses the Wix Events API (headless); 'squareonline' renders a Square Online page and parses events from its __BOOTSTRAP_STATE__ (headless). 'supabase-events' reads a Supabase events table that a client-rendered site loads with its public browser key (found in the site's own scripts), and expands recurring rows."
           },
           "enabled": {
             "type": "boolean",
@@ -93,7 +94,15 @@
               "months": {
                 "type": "integer",
                 "minimum": 1,
-                "description": "For type 'drupal-event-list': read a monthly /events/YYYY/MM view for this many months, starting with the current month."
+                "description": "For types 'drupal-event-list', 'squarespace' and 'supabase-events': read this many months, starting with the current one (drupal-event-list reads /events/YYYY/MM; squarespace reads GetItemsByMonth; supabase-events expands recurring events this far ahead, default 6)."
+              },
+              "collectionId": {
+                "type": "string",
+                "description": "For type 'squarespace': the events collection id (24 hex characters). Needed when the events page has no calendar block to read it from; it appears in the site's /api/open/GetItemsByMonth request."
+              },
+              "titlePrefix": {
+                "type": "string",
+                "description": "For type 'supabase-events': text put before each event title, e.g. 'FoCo Reading Club' gives 'FoCo Reading Club: Morning Meetup'. Useful when the site's own titles are generic."
               }
             },
             "additionalProperties": true
@@ -106,9 +115,13 @@
             "type": "string",
             "description": "For type 'ical': case-insensitive regex; events whose title matches are dropped (e.g. closure notices)."
           },
-          "locationName": {
+          "defaultLocation": {
             "type": "string",
-            "description": "For sources whose events don't carry a location (e.g. 'squareonline', 'acuity'): a fixed location string to attach to every event from this source."
+            "description": "Fallback location for this source. Used only for events where the crawl found no location of its own; a location parsed from the event always wins. Use a full street address so it can be geocoded. Leave unset for multi-branch library systems (see config/branches.json)."
+          },
+          "venueFromPage": {
+            "type": "boolean",
+            "description": "For feeds that omit the location (e.g. Meetup iCal): fetch each event's page and read the venue from its schema.org Event data. Only events with no location are fetched; generic venues like 'Denver,CO' are ignored."
           },
           "acuity": {
             "type": "object",

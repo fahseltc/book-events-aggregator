@@ -94,6 +94,8 @@ async function main() {
       filterKeywords: config.keywords,
       filterExclude: config.exclude || [],
       filterWholeWord: config.wholeWord !== false,
+      // Which event fields the keywords were matched against (the viewer must use the same).
+      filterFields: Array.isArray(config.fields) && config.fields.length ? config.fields : ['title', 'description'],
       ...(tagInfo ? { tagCounts: tagInfo.tagCounts, tagKinds: tagInfo.tagKinds } : {}),
       events: kept,
     };

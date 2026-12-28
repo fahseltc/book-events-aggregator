@@ -394,6 +394,154 @@
       color: #5a6b55;
     }
 
+    /* The Places tab lists places, not keyword matches: hide the Include/Exclude/Tags panel there. */
+    .view-places #filter-toggle,
+    .view-places #filter-panel {
+      display: none;
+    }
+
+    /* ---- Location verification ---- */
+    .resolved {
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .resolved .arrow {
+      color: var(--muted);
+    }
+
+    .pinline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 12px;
+    }
+
+    .pin {
+      color: #2e6b3a;
+      text-decoration: none;
+      border: 1px solid #bcdcbd;
+      background: #f2f8f2;
+      border-radius: 999px;
+      padding: 1px 9px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pin:hover {
+      background: #e3f0e3;
+      text-decoration: underline;
+    }
+
+    .via {
+      color: var(--muted);
+    }
+
+    .badge-online {
+      color: #355f8c;
+      border: 1px solid #c3d6ea;
+      background: #f0f5fb;
+      border-radius: 999px;
+      padding: 1px 9px;
+    }
+
+    .badge-warn {
+      color: #8a5a00;
+      border: 1px solid #ecd9a8;
+      background: #fdf6e3;
+      border-radius: 999px;
+      padding: 1px 9px;
+    }
+
+    .badge-none {
+      color: var(--reject);
+      border: 1px solid #ecc9c4;
+      background: #fbefed;
+      border-radius: 999px;
+      padding: 1px 9px;
+    }
+
+    .placechip {
+      font: inherit;
+      font-size: 12px;
+      border: 1px solid var(--accent);
+      background: #fff;
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 2px 10px;
+      cursor: pointer;
+    }
+
+    .placechip.on {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .placechip .count {
+      opacity: .7;
+      font-size: 11px;
+    }
+
+    .placechip.warn {
+      border-color: #c9a24a;
+      color: #8a5a00;
+    }
+
+    .placechip.warn.on {
+      background: #8a5a00;
+      color: #fff;
+    }
+
+    .placeset {
+      font: inherit;
+      font-size: 13px;
+      padding: 4px 8px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+    }
+
+    .placerow {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+    }
+
+    .placerow.is-text {
+      box-shadow: inset 3px 0 0 #c9a24a;
+    }
+
+    .placerow.is-none {
+      box-shadow: inset 3px 0 0 var(--reject);
+    }
+
+    .placerow.is-coords {
+      box-shadow: inset 3px 0 0 #2e7d32;
+    }
+
+    .placerow.is-online {
+      box-shadow: inset 3px 0 0 #355f8c;
+    }
+
+    .placerow .pname {
+      font-weight: 600;
+    }
+
+    .placerow .pcount {
+      float: right;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .placerow .psub {
+      color: var(--muted);
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
     .new-badge {
       display: inline-block;
       margin-left: 8px;
@@ -550,6 +698,8 @@
       <button class="tab" id="tab-new" data-view="new">New <span class="count" id="count-new"></span></button>
       <button class="tab" id="tab-excluded" data-view="excluded">Excluded <span class="count"
           id="count-excluded"></span></button>
+      <button class="tab" id="tab-places" data-view="places">Places <span class="count"
+          id="count-places"></span></button>
     </div>
   </header>
   <main>
@@ -559,6 +709,14 @@
         <div class="fhead">Search</div>
         <input class="search" id="search" type="search" placeholder="Quick free-text search across all events…" />
         <p class="fhelp">A one-off text search layered on top of the Include/Exclude filters.</p>
+      </section>
+
+      <!-- Location coverage: jump straight to events that are missing a pin. -->
+      <section class="fsection">
+        <div class="fhead">Location</div>
+        <div class="chips" id="place-chips"></div>
+        <p class="fhelp">Check pins by clicking the green coordinates (opens Google Maps) and comparing with the
+          address. <b>Text only</b> = a location was found but could not be geocoded.</p>
       </section>
 
       <!-- Collapsible Include/Exclude filters. -->
@@ -635,7 +793,26 @@
       touched: false, // true once the user adds/removes/resets a filter
       collapsed: false, // Include/Exclude panel collapsed?
       latestRun: null, // generatedAt of the most recent crawl (for "NEW" badges)
+      fields: ['title', 'description'], // event fields the keywords match (from filterFields)
+      place: '', // location filter: '' | 'coords' | 'online' | 'text' | 'none'
+      placesSet: 'filtered', // which event set the Places tab lists
     };
+
+    // ---- Location helpers ----
+    // 'coords' has lat/lng, 'online' is a virtual event, 'text' has a location
+    // string but no pin, 'none' has no location at all.
+    function placeStatus(ev) {
+      if (typeof ev.lat === 'number' && typeof ev.lng === 'number') return 'coords';
+      if (ev.online) return 'online';
+      return (ev.location || '').trim() ? 'text' : 'none';
+    }
+
+    // Google Maps pin for a coordinate pair (numbers only, so nothing untrusted reaches the URL).
+    function mapsUrl(lat, lng) {
+      return `https://www.google.com/maps/search/?api=1&query=${Number(lat).toFixed(6)},${Number(lng).toFixed(6)}`;
+    }
+
+    const PLACE_LABELS = { coords: 'Has coordinates', online: 'Online', text: 'Text only', none: 'No location' };
 
     async function loadJson(path) {
       try {
@@ -686,7 +863,16 @@
       return new RegExp(pattern, 'i');
     }
 
+    // Text the Include/Exclude words are matched against. This must be the same fields the
+    // pipeline used (recorded in events-filtered.json as filterFields, default title +
+    // description). Matching the source or location too made every Eventbrite event match
+    // `book*` through its source name "Eventbrite (Denver books)".
     function haystack(ev) {
+      return state.fields.map((f) => ev[f]).filter(Boolean).join('\n');
+    }
+
+    // Text the free-text Search box looks in: everything shown on the card.
+    function searchText(ev) {
       return [ev.title, ev.description, ev.location, ev.source].filter(Boolean).join('\n');
     }
 
@@ -724,7 +910,7 @@
         ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${titleText}</a>`
         : titleText;
       const newBadge = isNew ? '<span class="new-badge">NEW</span>' : '';
-      const where = ev.location ? `<div class="where">${esc(ev.location)}</div>` : '';
+      const where = locationBlock(ev);
       const descText = ev.description ? (hl ? escWithHighlight(ev.description, hl) : esc(ev.description)) : '';
       const desc = descText ? `<p class="desc">${descText}</p>` : '';
       const kws = (ev.matchedKeywords || []).map((k) => `<span class="tag kw">${esc(k)}</span>`).join('');
@@ -750,7 +936,34 @@
       </div>`;
     }
 
+    // The location lines on a card: the text as scraped, what it resolved to, and
+    // a status line (pin link / online / warning) so each event can be checked by eye.
+    function locationBlock(ev) {
+      const st = placeStatus(ev);
+      const scraped = (ev.location || '').trim();
+      const lines = [];
+      if (scraped) lines.push(`<div class="where">${esc(scraped)}</div>`);
+      const resolved = [ev.venue, ev.address].filter(Boolean).join(' \u2014 ');
+      if (resolved && resolved !== scraped) {
+        lines.push(`<div class="resolved"><span class="arrow">\u2192</span> ${esc(resolved)}</div>`);
+      }
+      let status;
+      if (st === 'coords') {
+        const via = ev.placeVia ? `<span class="via">${esc(ev.placeVia)}</span>` : '';
+        status = `<a class="pin" href="${mapsUrl(ev.lat, ev.lng)}" target="_blank" rel="noopener noreferrer" title="Open this pin in Google Maps">\ud83d\udccd ${ev.lat.toFixed(5)}, ${ev.lng.toFixed(5)}</a>${via}`;
+      } else if (st === 'online') {
+        status = '<span class="badge-online">Online</span>';
+      } else if (st === 'text') {
+        status = '<span class="badge-warn">\u26a0 no coordinates</span>';
+      } else {
+        status = '<span class="badge-none">\u26a0 no location</span>';
+      }
+      lines.push(`<div class="pinline">${status}</div>`);
+      return lines.join('');
+    }
+
     function currentPayload() {
+      if (state.view === 'places') return state.data[state.placesSet] || state.data.filtered;
       // "All", "New", and "Excluded" all draw from the full event set; "My
       // filters" uses the pre-filtered file.
       // Tags only exist on filtered events, so a tag selection always reads that set.
@@ -759,6 +972,7 @@
     }
 
     function applyFilters(events) {
+      if (state.place) events = events.filter((ev) => placeStatus(ev) === state.place);
       // Tag selection narrows the pool on the views that use Include/Exclude.
       if (state.tags.length && state.view !== 'new' && state.view !== 'excluded') {
         events = events.filter(matchesTagSelection);
@@ -780,7 +994,7 @@
           if (inc.length && !inc.some((m) => m.re.test(hay))) continue; // not relevant anyway
           const hits = exc.filter((m) => m.re.test(hay)).map((m) => m.term);
           if (hits.length === 0) continue; // not excluded
-          if (q && !hay.toLowerCase().includes(q)) continue;
+          if (q && !searchText(ev).toLowerCase().includes(q)) continue;
           ev.excludedBy = hits; // transient annotation for the card
           out.push(ev);
         }
@@ -799,11 +1013,11 @@
         const hay = haystack(ev);
         if (newOnly) {
           ev.verdict = verdictFor(ev);
-          return !q || hay.toLowerCase().includes(q);
+          return !q || searchText(ev).toLowerCase().includes(q);
         }
         if (inc.length && !inc.some((re) => re.test(hay))) return false;
         if (exc.length && exc.some((re) => re.test(hay))) return false;
-        if (q && !hay.toLowerCase().includes(q)) return false;
+        if (q && !searchText(ev).toLowerCase().includes(q)) return false;
         return true;
       });
     }
@@ -931,6 +1145,7 @@
     }
 
     function render() {
+      document.body.classList.toggle('view-places', state.view === 'places');
       renderChips();
       renderTagChips();
       const payload = currentPayload();
@@ -943,6 +1158,12 @@
         return;
       }
       const all = Array.isArray(payload) ? payload : payload.events || [];
+      renderPlaceChips(all);
+      if (state.view === 'places') {
+        renderPlaces(all);
+        syncHash();
+        return;
+      }
       const events = applyFilters(all);
       const scope = state.view === 'filtered' ? ' filtered'
         : state.view === 'new' ? ' new'
@@ -963,6 +1184,82 @@
         ? renderList(events)
         : `<div class="empty">${emptyMsg}</div>`;
       syncHash();
+    }
+
+    // Location filter chips, with counts over the set being viewed.
+    function renderPlaceChips(events) {
+      const counts = { coords: 0, online: 0, text: 0, none: 0 };
+      for (const ev of events) counts[placeStatus(ev)]++;
+      const chip = (key, label, n, warn) => {
+        const on = state.place === key;
+        return `<button type="button" class="placechip${warn ? ' warn' : ''}${on ? ' on' : ''}" data-place="${key}" aria-pressed="${on}">${esc(label)} <span class="count">${n}</span></button>`;
+      };
+      const pct = events.length ? Math.round((100 * counts.coords) / events.length) : 0;
+      document.getElementById('place-chips').innerHTML =
+        chip('', 'All', events.length, false) +
+        chip('coords', PLACE_LABELS.coords, counts.coords, false) +
+        chip('online', PLACE_LABELS.online, counts.online, false) +
+        chip('text', PLACE_LABELS.text, counts.text, true) +
+        chip('none', PLACE_LABELS.none, counts.none, true) +
+        `<span class="fhelp">${pct}% have coordinates</span>`;
+    }
+
+    // Identity of a "place" for the Places tab: the branch (per source), else the
+    // address, else the raw location text.
+    function placeKeyOf(ev) {
+      return (ev.venue ? `${ev.source} / ${ev.venue}` : '') || ev.address || (ev.location || '').trim() || '(no location)';
+    }
+
+    // Places tab: one row per distinct place, so a wrong pin or a missed match shows
+    // up once instead of once per event. Problem rows sort first.
+    function renderPlaces(events) {
+      const q = state.query.trim().toLowerCase();
+      const groups = new Map();
+      for (const ev of events) {
+        if (state.place && placeStatus(ev) !== state.place) continue;
+        if (q && !searchText(ev).toLowerCase().includes(q)) continue;
+        const st = placeStatus(ev);
+        const key = placeKeyOf(ev);
+        let g = groups.get(key);
+        if (!g) {
+          g = { key, st, name: ev.venue || (ev.location || '').trim() || '(no location)', address: ev.address || '', lat: ev.lat, lng: ev.lng, via: ev.placeVia || '', sources: new Set(), texts: new Set(), n: 0 };
+          groups.set(key, g);
+        }
+        g.n++;
+        g.sources.add(ev.source);
+        if ((ev.location || '').trim()) g.texts.add(ev.location.trim());
+      }
+      const order = { none: 0, text: 1, online: 2, coords: 3 };
+      const rows = [...groups.values()].sort((a, b) => order[a.st] - order[b.st] || b.n - a.n || a.name.localeCompare(b.name));
+      document.getElementById('count-places').textContent = `(${rows.length})`;
+      const setSel = `<div class="row"><label for="places-set">Set</label>
+        <select class="placeset" id="places-set">
+          <option value="filtered"${state.placesSet === 'filtered' ? ' selected' : ''}>Site feed (filtered)</option>
+          <option value="all"${state.placesSet === 'all' ? ' selected' : ''}>All events</option>
+        </select></div>`;
+      document.getElementById('showing').textContent =
+        `${rows.length} place${rows.length === 1 ? '' : 's'} across ${events.length} event${events.length === 1 ? '' : 's'}; problems first`;
+      const rowHtml = rows.map((g) => {
+        let status;
+        if (g.st === 'coords') {
+          status = `<a class="pin" href="${mapsUrl(g.lat, g.lng)}" target="_blank" rel="noopener noreferrer" title="Open this pin in Google Maps">\ud83d\udccd ${g.lat.toFixed(5)}, ${g.lng.toFixed(5)}</a>${g.via ? `<span class="via">${esc(g.via)}</span>` : ''}`;
+        } else if (g.st === 'online') {
+          status = '<span class="badge-online">Online</span>';
+        } else if (g.st === 'text') {
+          status = '<span class="badge-warn">\u26a0 no coordinates</span>';
+        } else {
+          status = '<span class="badge-none">\u26a0 no location</span>';
+        }
+        const texts = [...g.texts].filter((t) => t !== g.name && t !== g.address).slice(0, 2);
+        const sub = [g.address && g.address !== g.name ? g.address : '', ...(texts.length ? [`seen as: ${texts.join(' | ')}`] : [])].filter(Boolean).join(' \u00b7 ');
+        return `<div class="placerow is-${g.st}">
+          <span class="pcount">${g.n} event${g.n === 1 ? '' : 's'}</span>
+          <div class="pname">${esc(g.name)}</div>
+          ${sub ? `<div class="psub">${esc(sub)}</div>` : ''}
+          <div class="pinline">${status}<span class="via">${esc([...g.sources].join(', '))}</span></div>
+        </div>`;
+      }).join('');
+      document.getElementById('list').innerHTML = setSel + (rows.length ? rowHtml : '<div class="empty">No places match.</div>');
     }
 
     // Build the event cards, inserting a "one week from now" divider at the
@@ -986,7 +1283,7 @@
       return parts.join('');
     }
 
-    const TABS = { all: 'tab-all', filtered: 'tab-filtered', new: 'tab-new', excluded: 'tab-excluded' };
+    const TABS = { all: 'tab-all', filtered: 'tab-filtered', new: 'tab-new', excluded: 'tab-excluded', places: 'tab-places' };
 
     function setView(view) {
       state.view = view;
@@ -1045,6 +1342,8 @@
       state.query = '';
       state.tags = [];
       state.tagMode = 'any';
+      state.place = '';
+      state.placesSet = 'filtered';
       state.touched = false;
       seedDefaultFilters();
       document.getElementById('search').value = '';
@@ -1060,7 +1359,7 @@
     function syncHash() {
       // Pristine base view (All tab, untouched config defaults, no search) gets
       // a clean URL with no hash — matching a fresh first visit.
-      if (state.view === 'all' && !state.query && !state.touched && !state.tags.length && sameAsDefaults()) {
+      if (state.view === 'all' && !state.query && !state.touched && !state.tags.length && !state.place && sameAsDefaults()) {
         history.replaceState(null, '', location.pathname);
         return;
       }
@@ -1071,6 +1370,8 @@
       if (state.query) p.set('q', state.query);
       if (state.tags.length) p.set('tags', state.tags.join(','));
       if (state.tags.length && state.tagMode === 'all') p.set('tm', 'all');
+      if (state.place) p.set('pl', state.place);
+      if (state.view === 'places' && state.placesSet === 'all') p.set('ps', 'all');
       // Mark intentional state once touched, so empty filters stay empty on reload.
       if (state.touched && !state.include.length && !state.exclude.length) p.set('f', '0');
       const h = p.toString();
@@ -1083,7 +1384,9 @@
     function loadHash() {
       const p = new URLSearchParams(location.hash.slice(1));
       const v = p.get('view');
-      if (v === 'filtered' || v === 'new' || v === 'excluded') state.view = v;
+      if (v === 'filtered' || v === 'new' || v === 'excluded' || v === 'places') state.view = v;
+      if (['coords', 'online', 'text', 'none'].includes(p.get('pl'))) state.place = p.get('pl');
+      if (p.get('ps') === 'all') state.placesSet = 'all';
       if (p.get('inc')) state.include = p.get('inc').split(',').filter(Boolean);
       if (p.get('exc')) state.exclude = p.get('exc').split(',').filter(Boolean);
       if (p.get('q')) state.query = p.get('q');
@@ -1116,6 +1419,9 @@
         ? allEvents.filter((e) => e.firstSeen === state.latestRun).length
         : 0;
       document.getElementById('count-new').textContent = `(${newInRun})`;
+      // Places tab count = distinct places in the site feed.
+      const feedEvents = (filtered && !filtered.__error && filtered.events) || [];
+      document.getElementById('count-places').textContent = `(${new Set(feedEvents.map(placeKeyOf)).size})`;
 
       updateExcludedCount();
       const newCount = (all && all.newCount) ?? (filtered && filtered.newCount);
@@ -1132,6 +1438,7 @@
       document.getElementById('tab-all').addEventListener('click', () => setView('all'));
       document.getElementById('tab-new').addEventListener('click', () => setView('new'));
       document.getElementById('tab-excluded').addEventListener('click', () => setView('excluded'));
+      document.getElementById('tab-places').addEventListener('click', () => setView('places'));
 
       const incInput = document.getElementById('include');
       const excInput = document.getElementById('exclude');
@@ -1156,7 +1463,16 @@
       setFiltersCollapsed(collapsed);
 
       // Chip remove buttons (event delegation).
+      document.querySelector('main').addEventListener('change', (e) => {
+        if (e.target.id === 'places-set') {
+          state.placesSet = e.target.value === 'all' ? 'all' : 'filtered';
+          render();
+        }
+      });
+
       document.querySelector('main').addEventListener('click', (e) => {
+        const placeEl = e.target.closest('[data-place]');
+        if (placeEl) { state.place = placeEl.dataset.place; render(); return; }
         const tagEl = e.target.closest('[data-tag]');
         if (tagEl) { toggleTag(tagEl.dataset.tag); return; }
         const btn = e.target.closest('.chip button');
@@ -1170,6 +1486,9 @@
       state.data.all = all;
       state.data.filtered = filtered;
       state.wholeWord = !filtered || filtered.__error || filtered.filterWholeWord !== false ? true : false;
+      if (filtered && !filtered.__error && Array.isArray(filtered.filterFields) && filtered.filterFields.length) {
+        state.fields = filtered.filterFields;
+      }
 
       // Seed Include/Exclude from the config filters by default, unless the URL
       // hash already specified filter state (a shared/bookmarked or edited view).

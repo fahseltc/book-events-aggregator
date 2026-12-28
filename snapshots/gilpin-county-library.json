@@ -1,86 +1,9 @@
 {
   "source": "Gilpin County Library",
   "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 343,
+  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "count": 342,
   "events": [
-    {
-      "title": "Gilpin Stitchers Club",
-      "description": "The local “crafters” will be meeting at the library this month to work on various projects. Drop by the meeting room anytime and bring your unfinished project. Projects are not limited to those working only on quilting and needlework. Anyone working on a craft is welcome to join!",
-      "start": "2026-11-09T09:00:00",
-      "end": "2026-11-09T16:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/104/1794240000000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Friends of the Library Bake Sale",
-      "description": "Throughout the holiday season, the Friends of the Library will be conducting several bake sales to help raise funds to support programs such as the summer reading program. Visit the library between 10AM and Noon for a variety of homemade baked goods for sale.",
-      "start": "2026-11-20T10:00:00",
-      "end": "2026-11-20T12:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/154/1795194000000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Family Movie Matinee: Moana",
-      "description": "Bring the kids for free popcorn and a movie as we watch the family-friendly film \"Moana\" in the meeting room. PG 1h 55m. Synopsis: A brave teenager named Moana leaves her island for the first time and sails with a shape-shifting demigod named Maui to fix a dangerous curse.",
-      "start": "2026-11-20T16:30:00",
-      "end": "2026-11-20T18:30:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/151/1795217400000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Family Playdate at the Library",
-      "description": "Looking for a chance to meet other families with young children? Join us at the library for a family playdate! Older siblings are welcome, too! Contact Rachel Schmalz (rschmalz@gilpincounty.org mailto:rschmalz@gilpincounty.org ) with any questions.",
-      "start": "2026-11-21T10:00:00",
-      "end": "2026-11-21T12:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/152/1795280400000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Friends of the Library Bake Sale",
-      "description": "Throughout the holiday season, the Friends of the Library will be conducting several bake sales to help raise funds to support programs such as the summer reading program. Visit the library between 10AM and Noon for a variety of homemade baked goods for sale.",
-      "start": "2026-11-21T10:00:00",
-      "end": "2026-11-21T12:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/155/1795280400000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Oscar Movie Preview: The Odyssey",
-      "description": "Join us for popcorn and a movie as we preview early predictions for the 99th Academy Awards. Synopsis: Odysseus, king of Ithaca, embarks on a perilous journey to return home after the Trojan War. Crossing the Mediterranean Sea with his fellow soldiers, they soon find themselves battling not only the elements, but an array of deadly obstacles and mythical creatures along the way. Written and directed by Christopher Nolan, adapted from Homer's ancient Greek epic poem. Rated R. 2h 52m",
-      "start": "2026-11-21T17:00:00",
-      "end": "2026-11-21T20:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/153/1795305600000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Gilpin Stitchers Club",
-      "description": "The local “crafters” will be meeting at the library this month to work on various projects. Drop by the meeting room anytime and bring your unfinished project. Projects are not limited to those working only on quilting and needlework. Anyone working on a craft is welcome to join!",
-      "start": "2026-11-23T09:00:00",
-      "end": "2026-11-23T16:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/104/1795449600000/2",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
     {
       "title": "**Cancelled** Lunch Hour Book Discussion",
       "description": "Taking inspiration from his mother’s own Red Cross service, Luis Alberto Urrea has delivered an overlooked story of women’s heroism in World War II. With its affecting and uplifting portrait of friendship and valor in harrowing circumstances. Copies will be available at the Circulation desk. Please contact Jen Matthews at mailto:jmatthews@gilpincounty.org jmatthews@gilpincounty.org mailto:jmatthews@gilpincounty.org with any questions about this book club.",
@@ -170,12 +93,56 @@
       "extractor": "ical"
     },
     {
+      "title": "Free Build! with LEGO",
+      "description": "Drop in to create and play! Kids can let their imaginations run free while they construct their own creations using LEGO bricks. Children under 8 years old must be accompanied by an adult. All materials are provided. LEGO bricks and creations will remain in the library after each program. 2 - 4 PM",
+      "start": "2027-01-08T14:00:00",
+      "end": "2027-01-08T16:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/158/1799442000000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Stuffed Animal Sleepover at the Library",
+      "description": "Ever wonder what happens at the library after it closes? Bring your favorite stuffed animal for a sleepover at the library! Join us for a special evening storytime at 5 PM. Wear your coziest PJs, enjoy a story, and then leave your stuffie behind for a night of library adventures! Come back Saturday, January 16, to pick up your stuffie and see what they got up to overnight in our sleepover slideshow. While you're here, stick around and join us for Family Playdate from 10 AM and 12 PM! Questions? Email Rachel Schmalz (rschmalz@gilpincounty.org mailto:(rschmalz@gilpincounty.org )",
+      "start": "2027-01-15T17:00:00",
+      "end": "2027-01-15T18:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/156/1800057600000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Family Playdate at the Library",
+      "description": "Looking for a chance to meet other families with young children? Join us at the library for a family playdate! Older siblings are welcome, too! Contact Rachel Schmalz (rschmalz@gilpincounty.org mailto:rschmalz@gilpincounty.org ) with any questions.",
+      "start": "2027-01-16T10:00:00",
+      "end": "2027-01-16T12:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/157/1800118800000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
       "title": "Radon, Well, and Septic Systems in the Mountains",
       "description": "Online or In-Person at the Library. Join us to learn about radon, well maintenance, and septic systems in the mountains as applicable to homeowners, potential home buyers, and realtors. Agenda 5:00PM - Radon (Jennifer Cook, CSU Extension & Marie Larson, Gilpin Public Health) 5:45PM - Well Maintenance (Alisa Witt & Marie Larson, Gilpin Public Health) 6:15PM - Septic Systems (Mack Yaun, Gilpin Public Health)",
       "start": "2027-01-21T17:00:00",
       "end": "2027-01-21T18:30:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA, https://zoom.us/meeting/register/CpuAD5OCQa6txWRzTwQi-g#/registration",
       "url": "https://tockify.com/library.gilpin/detail/82/1800576000000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Friends of the Library Meeting",
+      "description": "Come join us at the library at 5:30PM to learn about ways you can contribute to the library. This month we will be discussing upcoming fundraising opportunities during the new year. All proceeds from book and bake sales help to pay for programs at the library.",
+      "start": "2027-01-21T17:30:00",
+      "end": "2027-01-21T18:30:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/77/1800577800000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
@@ -192,23 +159,23 @@
       "extractor": "ical"
     },
     {
-      "title": "Children's Storytime",
-      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
-      "start": "2026-11-18T10:00:00",
-      "end": "2026-11-18T11:00:00",
+      "title": "Family Movie Matinee: Disney's Hexed",
+      "description": "Bring the kids for free popcorn and a movie as we watch the family-friendly film \"Hexed\" in the meeting room. PG 1h 46m. Synopsis: An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her out of suburbia and into a spectacle-filled journey through a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "start": "2027-01-29T16:30:00",
+      "end": "2027-01-29T18:30:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/70/1795021200000",
+      "url": "https://tockify.com/library.gilpin/detail/163/1801265400000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
     },
     {
-      "title": "Children's Storytime",
-      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
-      "start": "2026-11-25T10:00:00",
-      "end": "2026-11-25T11:00:00",
+      "title": "Oscar Movie Preview: Wild Horse Nine",
+      "description": "Join us for popcorn and a movie as we preview early predictions for the 99th Academy Awards. Synopsis: Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone's trip to this remote paradise sideways. Rated R. 1h 57m",
+      "start": "2027-01-30T17:00:00",
+      "end": "2027-01-30T20:00:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/70/1795626000000",
+      "url": "https://tockify.com/library.gilpin/detail/153/1801353600000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
@@ -279,17 +246,6 @@
       "extractor": "ical"
     },
     {
-      "title": "Free Build! with LEGO",
-      "description": "Drop in to create and play! Kids can let their imaginations run free while they construct their own creations using LEGO bricks. Children under 8 years old must be accompanied by an adult. All materials are provided. LEGO bricks and creations will remain in the library after each program. 2 - 4 PM",
-      "start": "2027-01-08T14:00:00",
-      "end": "2027-01-08T16:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/158/1799442000000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
       "title": "Children's Storytime",
       "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
       "start": "2027-01-13T10:00:00",
@@ -306,28 +262,6 @@
       "start": "2027-01-14T18:30:00",
       "end": "2027-01-14T20:30:00",
       "url": "https://tockify.com/library.gilpin/detail/14/1799976600000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Stuffed Animal Sleepover at the Library",
-      "description": "Ever wonder what happens at the library after it closes? Bring your favorite stuffed animal for a sleepover at the library! Join us for a special evening storytime at 5 PM. Wear your coziest PJs, enjoy a story, and then leave your stuffie behind for a night of library adventures! Come back Saturday, January 16, to pick up your stuffie and see what they got up to overnight in our sleepover slideshow. While you're here, stick around and join us for Family Playdate from 10 AM and 12 PM! Questions? Email Rachel Schmalz (rschmalz@gilpincounty.org mailto:(rschmalz@gilpincounty.org )",
-      "start": "2027-01-15T17:00:00",
-      "end": "2027-01-15T18:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/156/1800057600000",
-      "sourceName": "Gilpin County Library",
-      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
-      "extractor": "ical"
-    },
-    {
-      "title": "Family Playdate at the Library",
-      "description": "Looking for a chance to meet other families with young children? Join us at the library for a family playdate! Older siblings are welcome, too! Contact Rachel Schmalz (rschmalz@gilpincounty.org mailto:rschmalz@gilpincounty.org ) with any questions.",
-      "start": "2027-01-16T10:00:00",
-      "end": "2027-01-16T12:00:00",
-      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
-      "url": "https://tockify.com/library.gilpin/detail/157/1800118800000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
@@ -361,6 +295,17 @@
       "end": "2027-02-03T11:00:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
       "url": "https://tockify.com/library.gilpin/detail/70/1801674000000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Free Build! with LEGO",
+      "description": "Drop in to create and play! Kids can let their imaginations run free while they construct their own creations using LEGO bricks. Children under 8 years old must be accompanied by an adult. All materials are provided. LEGO bricks and creations will remain in the library after each program. 2 - 4 PM",
+      "start": "2027-02-05T14:00:00",
+      "end": "2027-02-05T16:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/165/1801861200000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"
@@ -3713,6 +3658,49 @@
       "end": "2031-12-03T11:00:00",
       "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
       "url": "https://tockify.com/library.gilpin/detail/70/1954083600000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Children's Storytime",
+      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
+      "start": "2031-12-10T10:00:00",
+      "end": "2031-12-10T11:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/70/1954688400000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Library Board of Trustees Meeting",
+      "description": "The Gilpin County Public Library Board of Trustees meets at least every other month throughout the year and as needed. The meetings usually take place on the second Thursday of each month in the Library's meeting room. All meetings are open to the public. Notice of all regular meeting dates shall be posted in the Library's foyer and website. Agendas will be posted on the website 24hrs before a scheduled meeting.",
+      "start": "2031-12-11T18:30:00",
+      "end": "2031-12-11T20:30:00",
+      "url": "https://tockify.com/library.gilpin/detail/14/1954805400000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Children's Storytime",
+      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
+      "start": "2031-12-17T10:00:00",
+      "end": "2031-12-17T11:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/70/1955293200000",
+      "sourceName": "Gilpin County Library",
+      "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
+      "extractor": "ical"
+    },
+    {
+      "title": "Children's Storytime",
+      "description": "Join us every Wednesday morning for our Children's Storytime. Most of our children range from 0-5 years of age but all children are welcome. Enjoy stories, fingerplays, rhymes, and more. A themed craft will follow every storytime. The previous week's crafts are available while supplies last.",
+      "start": "2031-12-24T10:00:00",
+      "end": "2031-12-24T11:00:00",
+      "location": "Library Meeting Room, Hwy 119, Colorado 80422, USA",
+      "url": "https://tockify.com/library.gilpin/detail/70/1955898000000",
       "sourceName": "Gilpin County Library",
       "sourceUrl": "https://tockify.com/api/feeds/ics/library.gilpin",
       "extractor": "ical"

@@ -15,7 +15,7 @@ const DEFAULT_MONTHS = 6;
 /**
  * @param {object} source  uses source.url (the events page). Optional:
  *   source.search.months (default 6) and source.search.collectionId (skips
- *   discovery). source.locationName is attached to each event, since the
+ *   discovery). source.defaultLocation is attached to each event, since the
  *   calendar's own location field is empty on these sites.
  * @param {{ now?: Date, timeoutMs?: number }} ctx
  * @returns {Promise<import('../types.js').RawEvent[]>}
@@ -83,7 +83,7 @@ function toRawEvent(item, origin, source) {
     description: clean(htmlToText(item.excerpt || '')),
     start,
     end: toLocalIso(when.endDate),
-    location: clean(source.locationName),
+    location: clean(source.defaultLocation),
     url: `${origin}${item.fullUrl}`,
     sourceName: source.name,
     sourceUrl: source.url,

@@ -1,21 +1,9 @@
 {
   "source": "Plotlines and Passports",
   "sourceUrl": "https://events.humanitix.com/host/plotlines-and-passports",
-  "capturedAt": "2026-12-16T03:07:07.426Z",
+  "capturedAt": "2026-12-28T02:13:48.454Z",
   "count": 12,
   "events": [
-    {
-      "title": "Naughty or Nice Book and Craft Faire",
-      "description": "Naughty or nice, there's something waiting at Good Girl Cafe for this last chance holiday book and craft fair.",
-      "start": "2026-12-20T12:00:00-0700",
-      "end": "2026-12-20T17:00:00-0700",
-      "location": "Good Girl Cafe and Books — 2807 S Broadway, Englewood, CO 80113, USA",
-      "url": "https://events.humanitix.com/naughty-or-nice-book-and-craft-faire",
-      "soldOut": false,
-      "sourceName": "Plotlines and Passports",
-      "sourceUrl": "https://events.humanitix.com/naughty-or-nice-book-and-craft-faire?hxchl=hex-pfl",
-      "extractor": "jsonld"
-    },
     {
       "title": "ACOTAR 7 Release Party - Englewood",
       "description": "Grab your comfiest PJs, we're throwing a full-blown fae-inspired slumber party for the release of ACOTAR 6 — &amp; you're invited to stay up past your bedtime.",
@@ -43,8 +31,8 @@
     {
       "title": "Bookish Bag Charms",
       "description": "Join us for a night of conversation, laughter and all things books! No reading this time unless you want to. create your very own Bookish Bag Charm.",
-      "start": "2027-01-21T18:30:00-0700",
-      "end": "2027-01-21T20:00:00-0700",
+      "start": "2027-01-19T18:30:00-0700",
+      "end": "2027-01-19T20:30:00-0700",
       "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
       "url": "https://events.humanitix.com/bookish-bag-charms",
       "soldOut": false,
@@ -146,6 +134,18 @@
       "soldOut": false,
       "sourceName": "Plotlines and Passports",
       "sourceUrl": "https://events.humanitix.com/mini-beaded-hanging-plant-craft-night?hxchl=hex-pfl",
+      "extractor": "jsonld"
+    },
+    {
+      "title": "Bookish Bingo and Book Swap",
+      "description": "Page-turners &amp; pretty stitches! Make a cross-stitch bookmark at Good Girl Cafe and Bookstore, Mar 11, 6:30-8:30 PM. Limited seats, supplies included.",
+      "start": "2027-03-25T18:30:00-0600",
+      "end": "2027-03-25T20:30:00-0600",
+      "location": "Good Girl Cafe and Bookstore — 2807 S Broadway, Englewood, CO 80113, USA",
+      "url": "https://events.humanitix.com/bookish-bingo-and-book-swap",
+      "soldOut": false,
+      "sourceName": "Plotlines and Passports",
+      "sourceUrl": "https://events.humanitix.com/bookish-bingo-and-book-swap?hxchl=hex-pfl",
       "extractor": "jsonld"
     }
   ]

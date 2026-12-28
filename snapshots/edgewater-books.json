@@ -1,31 +1,13 @@
 {
   "source": "Edgewater Books",
   "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",
-  "capturedAt": "2026-12-09T04:00:52.907Z",
-  "count": 5,
+  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "count": 4,
   "events": [
     {
       "title": "Writing group",
-      "description": "Wednesday, 7-9 p.m. Edgewater Books inside Edgewater Public Market No RSVP needed — all are welcome! The Edgewater Books writing group meets on the second Wednesday and fourth Friday of every month. What to expect at each meeting: A few minutes of chit chat to catch up, 15 minutes to go over personal goals for the day and the day’s optional writing prompt, two 45-minute writing sprints, and 15 to 30 minutes to read aloud, ask questions, and give feedback. No requirements to join, just an interest in writing and community!",
-      "start": "2026-12-09T19:00:00",
-      "url": "https://edgewaterbooksofcolorado.com/events/",
-      "sourceName": "Edgewater Books",
-      "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",
-      "extractor": "heuristic"
-    },
-    {
-      "title": "Book club “Parable of the Sower”",
-      "description": "Sunday 12/13, 5:30-6:30 p.m. Edgewater Books inside Edgewater Public Market No RSVP needed — all are welcome! From Bookshop.org : Fifteen-year-old Lauren Olamina lives inside a gated community with her preacher father, family, and neighbors, sheltered from the surrounding social chaos and anarchy caused by climate change and economic crisis. In a society where any vulnerability is a risk, she suffers from hyperempathy–a debilitating sensitivity to others’ emotions. Precocious and clear-eyed, Lauren must make her voice heard in order to protect her loved ones from the imminent disasters her small community stubbornly ignores. But what begins as a fight for survival soon leads to something much more: the birth of a new faith . . . and a startling vision of human destiny.",
-      "start": "2026-12-13T17:30:00",
-      "url": "https://edgewaterbooksofcolorado.com/events/",
-      "sourceName": "Edgewater Books",
-      "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",
-      "extractor": "heuristic"
-    },
-    {
-      "title": "Writing group",
       "description": "Friday, 10 a.m.- 12 p.m. Edgewater Books inside Edgewater Public Market No RSVP needed — all are welcome! The Edgewater Books writing group meets on the second Wednesday and fourth Friday of every month. (December will be the third Friday due to the Christmas holiday) What to expect at each meeting: A few minutes of chit chat to catch up, 15 minutes to go over personal goals for the day and the day’s optional writing prompt, two 45-minute writing sprints, and 15 to 30 minutes to read aloud, ask questions, and give feedback. No requirements to join, just an interest in writing and community!",
-      "start": "2026-12-18T10:00:00",
+      "start": "2027-12-18T10:00:00",
       "url": "https://edgewaterbooksofcolorado.com/events/",
       "sourceName": "Edgewater Books",
       "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",
@@ -33,8 +15,17 @@
     },
     {
       "title": "A Court of Forgotten Melody book release party & craft night",
-      "description": "Sunday 1/12, 6-8 p.m. Edgewater Books inside Edgewater Public Market RSVP + pre-order on Eventbrite ACOTAR 7 is here! Celebrate the release of A Court of Forgotten Melody with a diy-bookmark crafting night!",
+      "description": "Tuesday 1/12, 6-8 p.m. Edgewater Books inside Edgewater Public Market RSVP + pre-order on Eventbrite ACOTAR 7 is here! Celebrate the release of A Court of Forgotten Melody with a diy-bookmark crafting night!",
       "start": "2027-01-12T18:00:00",
+      "url": "https://edgewaterbooksofcolorado.com/events/",
+      "sourceName": "Edgewater Books",
+      "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",
+      "extractor": "heuristic"
+    },
+    {
+      "title": "Writing group",
+      "description": "Wednesday, 7-9 p.m. Edgewater Books inside Edgewater Public Market No RSVP needed — all are welcome! The Edgewater Books writing group meets on the second Wednesday and fourth Friday of every month. What to expect at each meeting: A few minutes of chit chat to catch up, 15 minutes to go over personal goals for the day and the day’s optional writing prompt, two 45-minute writing sprints, and 15 to 30 minutes to read aloud, ask questions, and give feedback. No requirements to join, just an interest in writing and community!",
+      "start": "2027-01-13T19:00:00",
       "url": "https://edgewaterbooksofcolorado.com/events/",
       "sourceName": "Edgewater Books",
       "sourceUrl": "https://edgewaterbooksofcolorado.com/events/",

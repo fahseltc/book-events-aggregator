@@ -1,0 +1,230 @@
+{
+  "source": "FoCo Reading Club",
+  "sourceUrl": "https://focoreadingclub.com/events",
+  "capturedAt": "2026-12-28T03:19:10.366Z",
+  "count": 20,
+  "events": [
+    {
+      "title": "FoCo Reading Club: Virtual Silent Reading Hour/Thanksgiving Cool Kid Hangout",
+      "description": "Get an hour of reading and quiet community time on Thanksgiving morning. Hangout, read, and enjoy some peace and togetherness. You must me a member of our Discord channel to join this event. To get the invite link, please sign up for our newsletter.",
+      "location": "FoCo Reading Club Discord, 🤫 quiet reading room",
+      "online": true,
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2026-11-26T10:00:00",
+      "end": "2026-11-26T11:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Virtual Silent Reading Meetup",
+      "description": "An hour of silent reading together on our Discord! Feel free to have cameras on or off and use the book-talk channel if you need to text/chat, but mostly it is a chance to give yourself some dedicated quiet reading time. This virtual event is only for members of our Discord channel. Need an invite? Become a member to receive our newsletter; the introduction email includes the Discord link.",
+      "location": "Discord - quiet reading room (Discord members only)",
+      "online": true,
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2026-11-17T19:00:00",
+      "end": "2026-11-17T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-01-30T10:00:00",
+      "end": "2027-01-30T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-02-27T10:00:00",
+      "end": "2027-02-27T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-03-27T10:00:00",
+      "end": "2027-03-27T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-04-24T10:00:00",
+      "end": "2027-04-24T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-05-29T10:00:00",
+      "end": "2027-05-29T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Morning Meetup",
+      "description": "Start your weekend with a good book and good people. Drop in any time, stay as long as you like.",
+      "location": "Front Range Village, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-06-26T10:00:00",
+      "end": "2027-06-26T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-01-06T18:00:00",
+      "end": "2027-01-06T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-02-03T18:00:00",
+      "end": "2027-02-03T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-03-03T18:00:00",
+      "end": "2027-03-03T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-04-07T18:00:00",
+      "end": "2027-04-07T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-05-05T18:00:00",
+      "end": "2027-05-05T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Evening Chill Hang",
+      "description": "Wind down mid-week with a pint and a page-turner. All genres, all readers, all welcome.",
+      "location": "Equinox Brewing, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-06-02T18:00:00",
+      "end": "2027-06-02T20:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-01-10T10:00:00",
+      "end": "2027-01-10T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-02-14T10:00:00",
+      "end": "2027-02-14T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-03-14T10:00:00",
+      "end": "2027-03-14T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-04-11T10:00:00",
+      "end": "2027-04-11T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-05-09T10:00:00",
+      "end": "2027-05-09T12:00:00"
+    },
+    {
+      "title": "FoCo Reading Club: Sunday Morning Meetup",
+      "description": "Grab a pastry and a coffee and settle in with your current read. Drop in any time, stay as long as you like, and meet some fellow bookish folks.",
+      "location": "Trickster Bakery Cafe, Fort Collins",
+      "url": "https://focoreadingclub.com/events",
+      "sourceName": "FoCo Reading Club",
+      "sourceUrl": "https://focoreadingclub.com/events",
+      "extractor": "supabase-events",
+      "start": "2027-06-13T10:00:00",
+      "end": "2027-06-13T12:00:00"
+    }
+  ]
+}

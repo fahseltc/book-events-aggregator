@@ -66,7 +66,7 @@ export async function extractFromSquareOnline(source, ctx = {}) {
         description: body || undefined,
         start,
         end: undefined,
-        location: source.locationName || undefined,
+        location: source.defaultLocation || undefined,
         url: source.url,
         sourceName: source.name,
         sourceUrl: source.url,

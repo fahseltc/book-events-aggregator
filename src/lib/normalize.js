@@ -43,6 +43,8 @@ export function normalizeEvents(rawEvents, opts = {}) {
       soldOut,
       // Open seats/spots/tickets when the source reports a count, else null.
       seatsRemaining,
+      // true when the source says the event has no physical place (Discord, Zoom); absent otherwise.
+      ...(raw.online === true ? { online: true } : {}),
     });
   }
 
@@ -128,6 +130,7 @@ function keepRicher(existing, ev) {
   const [winner, loser] = score(ev) > score(existing) ? [ev, existing] : [existing, ev];
   if (winner.soldOut == null && loser.soldOut != null) winner.soldOut = loser.soldOut;
   if (winner.seatsRemaining == null && loser.seatsRemaining != null) winner.seatsRemaining = loser.seatsRemaining;
+  if (winner.online == null && loser.online) winner.online = true;
   return winner;
 }
 
