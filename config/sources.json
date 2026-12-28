@@ -289,9 +289,10 @@
       "type": "squarespace",
       "defaultLocation": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
       "search": {
-        "months": 6
+        "months": 6,
+        "bodies": true
       },
-      "note": "Squarespace Events calendar. Reads /api/open/GetItemsByMonth one month at a time over plain HTTP (no browser). collectionId is found in the page's calendar block."
+      "note": "Squarespace Events calendar. Reads /api/open/GetItemsByMonth one month at a time over plain HTTP (no browser). collectionId is found in the page's calendar block. The month API's excerpt is blank for most events, so bodies:true reads each event page's JSON (?format=json) for the full description."
     },
     {
       "name": "Slowpoke Books",
@@ -301,9 +302,10 @@
       "defaultLocation": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
       "search": {
         "collectionId": "6acd7ec3cbfd2019b96b0833",
-        "months": 6
+        "months": 6,
+        "bodies": true
       },
-      "note": "Squarespace Events calendar (same flow as Fiction Beer). Reads /api/open/GetItemsByMonth over plain HTTP; the crumb is not required. collectionId is found in the /calendar page's calendar block."
+      "note": "Squarespace Events calendar (same flow as Fiction Beer). Reads /api/open/GetItemsByMonth over plain HTTP; the crumb is not required. collectionId is set here because the /calendar page has no calendar block to read it from. The month API's excerpt is blank for these events, so bodies:true reads each event page's JSON (?format=json) for the full description (book of the month, what to bring)."
     },
     {
       "name": "Plotlines and Passports",

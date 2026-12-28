@@ -103,6 +103,10 @@
               "titlePrefix": {
                 "type": "string",
                 "description": "For type 'supabase-events': text put before each event title, e.g. 'FoCo Reading Club' gives 'FoCo Reading Club: Morning Meetup'. Useful when the site's own titles are generic."
+              },
+              "bodies": {
+                "type": "boolean",
+                "description": "For type 'squarespace': read each event's own page data (?format=json) and use its body text as the description. The month API returns only a short excerpt, which is often blank. One extra request per event (at most 150 per run); an event whose page can't be read keeps its excerpt."
               }
             },
             "additionalProperties": true

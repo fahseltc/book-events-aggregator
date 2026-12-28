@@ -17,6 +17,8 @@ const DEFAULT_MONTHS = 6;
  *   source.search.months (default 6) and source.search.collectionId (skips
  *   discovery). source.defaultLocation is attached to each event, since the
  *   calendar's own location field is empty on these sites.
+ *   source.search.bodies: true reads each event's own page data for its full
+ *   description (the month API only returns a short excerpt, usually blank).
  * @param {{ now?: Date, timeoutMs?: number }} ctx
  * @returns {Promise<import('../types.js').RawEvent[]>}
  */
@@ -42,7 +44,50 @@ export async function extractFromSquarespaceEvents(source, ctx = {}) {
       if (raw && !byUrl.has(raw.url)) byUrl.set(raw.url, raw);
     }
   }
-  return [...byUrl.values()];
+  const events = [...byUrl.values()];
+  if (source.search && source.search.bodies) {
+    await addBodies(events, { timeoutMs: ctx.timeoutMs, delayMs: ctx.delayMs });
+  }
+  return events;
+}
+
+const MAX_BODIES = 150;
+const MAX_DESCRIPTION = 2000;
+
+/**
+ * Replace each event's description with the text of its page body.
+ * Squarespace serves any item page as JSON with `?format=json`; its `body` is the
+ * rich-text HTML (it also carries styling `<script>`/`<style>` blocks, which
+ * htmlToText drops). An event whose page can't be read keeps its excerpt, so this
+ * never loses data. Returns how many descriptions were filled in.
+ * @param {import('../types.js').RawEvent[]} events  modified in place
+ * @param {{ timeoutMs?: number, delayMs?: number, concurrency?: number, fetchPage?: Function }} [opts]
+ */
+export async function addBodies(events, opts = {}) {
+  const { timeoutMs, delayMs = 250, concurrency = 4, fetchPage = fetchHtml } = opts;
+  const todo = events.slice(0, MAX_BODIES);
+  let filled = 0;
+  let next = 0;
+  const worker = async () => {
+    while (next < todo.length) {
+      const ev = todo[next++];
+      try {
+        const res = await fetchPage(`${ev.url}?format=json`, { timeoutMs });
+        if (res.status !== 200) continue;
+        const body = JSON.parse(res.html).item?.body;
+        const text = clean(htmlToText(body || ''));
+        if (text) {
+          ev.description = text.length > MAX_DESCRIPTION ? `${text.slice(0, MAX_DESCRIPTION).trimEnd()}\u2026` : text;
+          filled++;
+        }
+      } catch {
+        // keep the excerpt for this event
+      }
+      if (delayMs) await new Promise((r) => setTimeout(r, delayMs));
+    }
+  };
+  await Promise.all(Array.from({ length: Math.max(1, concurrency) }, worker));
+  return filled;
 }
 
 // Prefer the id inside the calendar block; fall back to the first id on the page.

@@ -1,11 +1,12 @@
 {
   "source": "Fiction Beer",
   "sourceUrl": "https://fictionbeer.com/taproom-events",
-  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "capturedAt": "2026-12-28T04:23:11.579Z",
   "count": 59,
   "events": [
     {
       "title": "New Year's Eve Party",
+      "description": "We're ringing in 2027 in true Fiction fashion! Join us for Year in Review Trivia starting at 6pm, followed by live music with Sexy Coyote from 8:30-11:30pm. Plus, food til late with Diamond's Bistro, a midnight toast, and perhaps some other surprises in store for you throughout the evening! Go to the Facebook Event",
       "start": "2026-12-31T18:00:00",
       "end": "2026-12-31T23:59:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -16,6 +17,7 @@
     },
     {
       "title": "Game Night",
+      "description": "There's a fifth Tuesday in December and that means a bonus game night! Swing by our taproom on Tuesday, December 29th (and every first & third Tuesday of the month) from 6pm onward for an open game night. New members are always welcome. Open game nights offer easy, moderate, and higher level access points for all interests and capacities (because we know, we all sometimes just want to learn something fun and easy to relax after a long week!). You can jump in on a game that seems interesting to you or come prepared with a game you want to teach and share with others. Regular game nighters are invited to join a Discord channel to stay connected on events and sign up for featured games. We look forward to seeing you there! All are invited. Our game night space welcomes neurodiverse folx and is LGBTQ+ friendly. Join the Discord Group Go to the Facebook Event",
       "start": "2026-12-29T18:00:00",
       "end": "2026-12-29T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -26,6 +28,7 @@
     },
     {
       "title": "Horror Book Club",
+      "description": "Join us in reading You Weren't Meant to Be Human by Andrew Joseph White! About the book: Alien meets Midsommar in this chilling debut adult novel from award-winning author Andrew Joseph White about identity, survival, and transformation amidst an alien invasion in rural West Virginia. Festering masses of worms and flies have taken root in dark corners across Appalachia. In exchange for unwavering loyalty and fresh corpses, these hives offer a few struggling humans salvation. A fresh start. It’s an offer that none refuse. Crane is grateful. Among his hive’s followers, Crane has found a chance to transition, to never speak again, to live a life that won’t destroy him. He even met Levi: a handsome ex-Marine and brutal killer who treats him like a real man, mostly. But when Levi gets Crane pregnant—and the hive demands the child’s birth, no matter the cost—Crane’s desperation to make it stop will drive the community that saved him into a devastating spiral that can only end in blood. You Weren’t Meant to Be Human is a deeply personal horror; a visceral statement about the lives of marginalized people in a hostile world, echoing the works of Stephen Graham Jones and Eric LaRocca. ** Horror Book Club meets on the fourth Monday of every month at 7pm. We discuss the monthly read, share spooky stories, and enjoy a beverage (or two) with the company of our fellow bookish nerds. Finishing the book isn’t required, but you’ll just have to live with the spoilers. Join the Facebook Group Go to the Facebook Event",
       "start": "2026-12-28T19:00:00",
       "end": "2026-12-28T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -36,6 +39,7 @@
     },
     {
       "title": "Drag Brunch + Bingo w/ The Pie Queen",
+      "description": "Can't get enough of The Pie Queen? Us either! We're welcoming her back to our taproom for Drag Brunch + Bingo on Sunday, December 27th from 1-3pm. She'll be selling quiche, heading up bingo, and singing tunes. Come ready to sing along! Bingo cards are $5 each. Quiche & pies are $15 each. Go to the Facebook Event",
       "start": "2026-12-27T13:00:00",
       "end": "2026-12-27T15:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -46,6 +50,7 @@
     },
     {
       "title": "Live Music w/ Red Sax Jazz",
+      "description": "We're excited to welcome Red Sax Jazz back into our taproom! Join us for three hours of live jazz during our Barrel-Aged Day event. Go to the Facebook Event",
       "start": "2026-12-26T15:00:00",
       "end": "2026-12-26T18:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -56,6 +61,7 @@
     },
     {
       "title": "Barrel-Aged Day",
+      "description": "Let the Ryld Rumpus begin! Our Rye ESB has been sitting in Talnua Oloroso Sherry and Leopold Bros Bourbon barrels - and it's ready to sip this Boxing Day, along with a couple other barrel-aged beers. Stay tuned for the full lineup! Plus, Red Sax Jazz are bringing the tunes from 3-6pm, so sit back, relax, and enjoy some jazz with barrel-aged brews. Go to the Facebook Event",
       "start": "2026-12-26T12:00:00",
       "end": "2026-12-26T22:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -66,6 +72,7 @@
     },
     {
       "title": "Christmas Eve Game Night",
+      "description": "Looking to get out of the house this Christmas Eve - with or without your family? Come play games and sip brews in our taproom from 6pm onward! We'll have Jackbox on the TVs, but feel free to bring board or card games to play, too. Let's celebrate the season together! Go to the Facebook Event",
       "start": "2026-12-24T18:00:00",
       "end": "2026-12-24T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -76,6 +83,7 @@
     },
     {
       "title": "Writers Group",
+      "description": "We know many of you are readers, but this evening, we're looking for those of you who write. Whether you enjoy writing poetry or prose, fiction or non-fiction, we'd love to welcome you into our taproom to workshop and share with peers. Fiction Beer Company's Writers Group will meet on the second and fourth Wednesdays of each month at 7pm. You'll have dedicated writing time, plus an opportunity to share your work with peers, get feedback, and be part of a collaborative group to help continue refining your writing skills. Go to the Facebook Event",
       "start": "2026-12-23T19:00:00",
       "end": "2026-12-23T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -86,6 +94,7 @@
     },
     {
       "title": "Tabletop Tuesdays: Tiny Tourneys",
+      "description": "Join our regular group of game nighters for an evening of fun, casual tabletop games with a friendly tournament that carries from one month to the next. Go to the Facebook Event",
       "start": "2026-12-22T18:00:00",
       "end": "2026-12-22T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -96,6 +105,7 @@
     },
     {
       "title": "Book Club",
+      "description": "Nothing says, \"it's the holidays,\" here at Fiction's Book Club like a Terry Pratchett book - so this December, we're reading The Color of Magic ! This month is also our annual white elephant book exchange! Bring a wrapped book to contribute and we'll play a game to each take at least one book back home. About the book: In this first novel in the internationally bestselling comedic fantasy Discworld series from legendary New York Times bestselling author Sir Terry Pratchett (and the first in the Wizards collection), the fate of the Discworld depends on the survival of a naïve—and first-ever—sightseer. A writer of brilliant imagination favorably compared to Mark Twain, Kurt Vonnegut, and Douglas Adams, Sir Terry Pratchett created a complex, satirical universe with its own set of cultures and rules, populated with wizards, witches, academics, fairies, policemen, and other creatures both fantastical and remarkably ordinary (including Death himself). Welcome to the Discworld . . . a parallel time and place that sounds very much like our own, but looks completely different—because it’s a flat world sitting on the backs of four elephants who hurtle through space balanced on a giant turtle. In this classic fantasy parody, the maiden voyage through Terry Pratchett’s ingeniously twisted alternate dimension, the well-meaning but spectacularly inept wizard Rincewind encounters something previously unknown in the Discworld: a tourist! Twoflower has arrived to take in the sights. Unfortunately, he’s cast his lot with a most inappropriate tour guide—a decision that could result in his becoming not only Discworld’s first visitor . . . but quite possibly, its last. And, of course, he’s brought his sentient Luggage along, a companion with feet—and a mind—of its own. And teeth. . . . ** The Fiction Beer Company Book Club meets on the third Monday of every month at 7pm. We discuss the monthly read, our ever-growing TBR list, and enjoy a beverage (or two) with the company of our fellow…",
       "start": "2026-12-21T19:00:00",
       "end": "2026-12-21T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -106,6 +116,7 @@
     },
     {
       "title": "Grown-Up Book Fair w/ Second Star to the Right",
+      "description": "Books, brews, and a very good Sunday afternoon. Join us for a Grown-Up Book Fair at Fiction Beer Company on Sunday, December 20th from 3–6 PM. Come browse, sip, shop, and find your next great read! Go to the Facebook Event",
       "start": "2026-12-20T15:00:00",
       "end": "2026-12-20T18:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -116,6 +127,7 @@
     },
     {
       "title": "Almost Christmas Concert + Celtic Open Session with Denver Celtic Night & Down the Back Lane",
+      "description": "It's time for Denver Celtic Night's annual Almost Christmas Concert, featuring Down the Back Lane. Join us for lively celtic tunes, then stick around for an open session - and join in, if you'd like! Buy tickets in advance to save money and ensure you get a seat. These concerts sell out! Buy Tickets Go to the Facebook Event",
       "start": "2026-12-19T19:00:00",
       "end": "2026-12-19T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -126,6 +138,7 @@
     },
     {
       "title": "Cookie Bake Off",
+      "description": "This time of year, calories don't count and cookies are for dinner. If you think you make the best cookies around, we want to taste them! Bring a batch of your favorite recipe for everyone in the taproom to taste and vote on. The top two best will win prizes! Arrive with your cookies between 2-2:30pm. Voting goes til 4:45pm. Winners announced between 4:45-5pm! Free to participate and/or taste. Go to the Facebook Event",
       "start": "2026-12-19T14:00:00",
       "end": "2026-12-19T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -136,6 +149,7 @@
     },
     {
       "title": "Pints & Prompts Open Mic",
+      "description": "Join Marissa Forbes for \"Pints & Prompts\" on the third Friday of every other month from 7-9pm at Fiction Beer Company. This community event is open to all - new and seasoned creatives who want to write poetry in an inclusive and fun environment. Every \"Pints & Prompts\" will get your creative juices flowing with generative writing inspirations and exercises while you imbibe on great house-brewed beers and n/a drinks. We'll share our writing as a small group and give instant feedback. Go to the Facebook Event",
       "start": "2026-12-18T19:00:00",
       "end": "2026-12-18T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -146,6 +160,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2026-12-17T19:00:00",
       "end": "2026-12-17T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -156,6 +171,7 @@
     },
     {
       "title": "Star Trek Meetup with Denver Ten Forward",
+      "description": "We're excited to welcome local meetup group Denver Ten Forward back into our taproom! If you're a Trekkie, swing by on December 16th for a beer and to chat about all things Star Trek with fellow fans. Go to the Facebook Event",
       "start": "2026-12-16T18:00:00",
       "end": "2026-12-16T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -166,6 +182,7 @@
     },
     {
       "title": "Holiday Vinyl Night",
+      "description": "If you've ever wanted to take over the music in our taproom, here's your chance! Bring in a favorite record (or more), choose a side, and we'll queue it up to play. We'll switch over to vinyl from 5pm to close, but arrive early to get a jump start in the lineup! We're feeling festive this December and want to hear your favorite holiday album(s)! Vinyl Night is now on the third Wednesday of each month, each with its own theme. Go to the Facebook Event",
       "start": "2026-12-16T17:00:00",
       "end": "2026-12-16T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -176,6 +193,7 @@
     },
     {
       "title": "Game Night",
+      "description": "Our regular group of game nighters are back - and now for every first & third Tuesday! Swing by our taproom on Tuesday, December 1st & 15th from 6pm onward for an open game night. New members are always welcome. Open game nights offer easy, moderate, and higher level access points for all interests and capacities (because we know, we all sometimes just want to learn something fun and easy to relax after a long week!). You can jump in on a game that seems interesting to you or come prepared with a game you want to teach and share with others. Regular game nighters are invited to join a Discord channel to stay connected on events and sign up for featured games. We look forward to seeing you there! All are invited. Our game night space welcomes neurodiverse folx and is LGBTQ+ friendly. Join the Discord Group Go to the Facebook Event",
       "start": "2026-12-15T18:00:00",
       "end": "2026-12-15T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -186,6 +204,7 @@
     },
     {
       "title": "Miscreant Theatre Collective Presents: The Fight Before Christmas",
+      "description": "The first rule about Punch Club is we do not talk about Punch Club. Join Miscreant Theatre Collective and Something Different improv troop for a new irreverent Holiday classic based on the cult classic film/novel Fight Club. Presale tickets are available for the best seats but admission is free! Get Tickets Go to the Facebook Event",
       "start": "2026-12-14T19:00:00",
       "end": "2026-12-14T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -196,6 +215,7 @@
     },
     {
       "title": "Miscreant Theatre Collective Presents: The Fight Before Christmas",
+      "description": "The first rule about Punch Club is we do not talk about Punch Club. Join Miscreant Theatre Collective and Something Different improv troop for a new irreverent Holiday classic based on the cult classic film/novel Fight Club. Presale tickets are available for the best seats but admission is free! Get Tickets Go to the Facebook Event",
       "start": "2026-12-13T19:00:00",
       "end": "2026-12-13T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -206,6 +226,7 @@
     },
     {
       "title": "The Moody Reader Bookshop Pop-Up",
+      "description": "We're excited to welcome local pop-up bookshop The Moody Reader to our taproom! There's no better way to spend your Sunday afternoon than with a cold beer while browsing a curated selection of books and bookish wares. Go to the Facebook Event",
       "start": "2026-12-13T14:00:00",
       "end": "2026-12-13T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -216,6 +237,7 @@
     },
     {
       "title": "Dungeons & Drafts",
+      "description": "We're excited to have Dungeons n Drafts back in our taproom! If you love tabletop roleplaying games and craft beer, this is the event for you. How it Works: - Buy your ticket in advance. There are a limited number for this event. - There will be two Dungeon Masters. You can choose one or the other when you buy your ticket. - Games run about 3 to 4 hours. Buy Tickets Go to the Facebook Event",
       "start": "2026-12-12T18:00:00",
       "end": "2026-12-12T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -226,6 +248,7 @@
     },
     {
       "title": "Crafturday",
+      "description": "Feeling crafty but want to get out of the house? We have just the event for you! Join us on Saturday, November 14th from 1-5pm to get creative - together. Want to work on something else crafty while you're in our taproom? Bring your own project to work on while chatting with other artsy people for the afternoon, and enjoy some delicious craft beer at the same time. We'll also have some supplies for coloring, origami, and crochet for those of you who don't have a project in process but still want to join in and get creative. Go to the Facebook Event",
       "start": "2026-12-12T13:00:00",
       "end": "2026-12-12T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -236,6 +259,7 @@
     },
     {
       "title": "Poker Night",
+      "description": "Calling all card sharks! Join us at Fiction for a monthly low-stakes poker night - now on the second Friday of every month. It's free to play, so just show up, grab a beer, and enjoy a fun evening playing cards! Winners will receive Fiction prizes, including some free beer on your next visit. Go to the Facebook Event",
       "start": "2026-12-11T18:30:00",
       "end": "2026-12-11T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -246,6 +270,7 @@
     },
     {
       "title": "Live Music w/ Walking Shadows",
+      "description": "Start your weekend with live music by Walking Shadows! And if you're feeling lucky, join in a game of poker while you listen. Go to the Facebook Event",
       "start": "2026-12-11T18:00:00",
       "end": "2026-12-11T20:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -256,6 +281,7 @@
     },
     {
       "title": "The Pie Queen",
+      "description": "Chocolatina Q Dessert will be in our taproom selling pies and performing a few songs - singing along is encouraged! Get here early to make sure you can get the pie you want, because she sells out fast. To guarantee you get the pies (or quiche) that you want, you can preorder on her website. Just wait until the week of the event and select Fiction's pick-up location! Link to order: https://www.thepiequeen.co/product-page/friday-pick-up She accepts payment via cash or Venmo - or you can pay ahead when you preorder. Preorder Pies Go to the Facebook Event",
       "start": "2026-12-11T17:00:00",
       "end": "2026-12-11T19:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -266,6 +292,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2026-12-10T19:00:00",
       "end": "2026-12-10T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -276,6 +303,7 @@
     },
     {
       "title": "Writers Group",
+      "description": "We know many of you are readers, but this evening, we're looking for those of you who write. Whether you enjoy writing poetry or prose, fiction or non-fiction, we'd love to welcome you into our taproom to workshop and share with peers. Fiction Beer Company's Writers Group will meet on the second and fourth Wednesdays of each month at 7pm. You'll have dedicated writing time, plus an opportunity to share your work with peers, get feedback, and be part of a collaborative group to help continue refining your writing skills. Go to the Facebook Event",
       "start": "2026-12-09T19:00:00",
       "end": "2026-12-09T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -286,6 +314,7 @@
     },
     {
       "title": "PlayTest Tuesday",
+      "description": "We're excited to welcome our regular group of gamers and game designers into our taproom on the second Tuesday of each month. This game night is open to all board game designers of ANY experience level, as well as players who want to help test out games still in development. Bring prototypes in any stage or just come and give constructive feedback on your experience playing the games offered. All are welcome! Go to the Facebook Event",
       "start": "2026-12-08T18:00:00",
       "end": "2026-12-08T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -296,6 +325,7 @@
     },
     {
       "title": "Smutty Book Club",
+      "description": "What happens when a guardian angel and a grim reaper walk into a bar? We're about to find out with this month's pick, a whimsical romance from beyond the grave: Grim Tidings by BK Borison! As always, Spicy Librarian is our recommended bookstore to grab your copy. The Fiction Beer Company Smutty Book Club meets on the first Monday of every month. We discuss our current reads, our darkest desires, and share a beverage (or two) with fellow smut enthusiasts. Be sure to check out the Facebook page to join the community and to keep up to date on the monthly polls! About the Book: From #1 New York Times bestselling author B.K. Borison comes a new whimsical, haunting romance. When a runaway grim reaper tries to save a life, she clashes with a skeptical Guardian, forcing them to form an unlikely partnership beyond the grave. Darcy Moore is tired of death. Which would be fine and good ... if she wasn’t a Grim Reaper. Determined to outrun her designation as the villain, Darcy decides she won’t be dragging her next assignment to the underworld. She’ll be saving him instead. Unfortunately for Darcy, there’s a complication in her plan. Guardian Angel Gabriel Aetos doesn’t tolerate threats to his little corner of the world, and a Grim Reaper showing up at his bar is as deadly as it gets. But when he realizes Darcy is not as she seems, Gabriel must decide if he can trust his growing feelings or hold on to his long-standing grudge. But magic doesn’t come without consequences. And the Department of Hauntings & Spirits will eventually come calling for their missing Reaper. A spooky yet simmering enemies-to-lovers tale to keep you warm this fall. Tropes: • Enemies to Lovers • Angel x Reaper • Grumpy x grumpy • Guy who likes everyone except her • Death but make it corporate • Star-crossed lovers • Changing your fate Join the Smutty Book Club Facebook Group Go to the Facebook Event",
       "start": "2026-12-07T19:00:00",
       "end": "2026-12-07T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -306,6 +336,7 @@
     },
     {
       "title": "Book Bingo",
+      "description": "Our monthly plant bingo has turned bookish! This month, join The Wandering Dude for bingo and blind date books - with book-inspired beers to sip as you play. Get Tickets Go to the Facebook Event",
       "start": "2026-12-06T15:00:00",
       "end": "2026-12-06T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -316,6 +347,7 @@
     },
     {
       "title": "Pride in December",
+      "description": "Pride isn't just for June. We're celebrating our LGBTQAI+ community again in December - and really, every month. Join us for... - Our Pride beer tapping + merch drop at noon - A pop-up with Crows Foot Collective, starting at noon - A Petals & Pages pop-up book fair from 1-3pm - A special drag performance by Arachnophobia at 4pm - Live looping with The One and Only Jon Ham from 6:30-9:30pm - Good vibes all day! Go to the Facebook Event",
       "start": "2026-12-05T12:00:00",
       "end": "2026-12-05T22:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -326,6 +358,7 @@
     },
     {
       "title": "Music Video Bingo",
+      "description": "There's no quizzing with this event - Sir Lanka will play themed rounds of music videos, you mark them off your bingo sheet, and shout BINGO as loud as you can! All materials are provided and it's free to play. Just show up, have fun, drink beer, and win prizes. Music video bingo with Sir Lanka will now be at Fiction the first Friday of EVERY month. Add it to your calendars now! Go to the Facebook Event",
       "start": "2026-12-04T19:00:00",
       "end": "2026-12-04T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -336,6 +369,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2026-12-03T19:00:00",
       "end": "2026-12-03T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -346,6 +380,7 @@
     },
     {
       "title": "Qties & Cuties: A Comedy Open Mic Safe Space",
+      "description": "QTs & Cuties is a Comedy Open Mic Safe Space for those who identify as Queer, Trans, and/or women! During a night of laughs and love, we will also be working diligently to cultivate community, connection, and camaraderie! Punchlines hit better when everyone feels safe and seen! All comics will be made aware of this expectation, and additionally, there will be active moderation throughout the event to ensure our audience members feel safe. This QTs & Cuties Comedy Series Event will be held at Fiction Beer Company on Wednesday, December 2nd, 2026. The show starts at 7PM, you can show up earlier to sign up! For more of their queer comedy events, check out qtcomedy.com or follow them on Instagram @qts_and_cuties_comedy! Go to the Facebook Event",
       "start": "2026-12-02T19:00:00",
       "end": "2026-12-02T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -356,6 +391,7 @@
     },
     {
       "title": "Game Night",
+      "description": "Our regular group of game nighters are back - and now for every first & third Tuesday! Swing by our taproom on Tuesday, December 1st & 15th from 6pm onward for an open game night. New members are always welcome. Open game nights offer easy, moderate, and higher level access points for all interests and capacities (because we know, we all sometimes just want to learn something fun and easy to relax after a long week!). You can jump in on a game that seems interesting to you or come prepared with a game you want to teach and share with others. Regular game nighters are invited to join a Discord channel to stay connected on events and sign up for featured games. We look forward to seeing you there! All are invited. Our game night space welcomes neurodiverse folx and is LGBTQ+ friendly. Join the Discord Group Go to the Facebook Event",
       "start": "2026-12-01T18:00:00",
       "end": "2026-12-01T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -366,6 +402,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2027-01-28T19:00:00",
       "end": "2027-01-28T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -376,6 +413,7 @@
     },
     {
       "title": "Winter Book Buzz w/ Denver Public Library",
+      "description": "Looking for a new book to cozy up with this winter? Denver Public Library's book buzzers are here to help! Their expert readers' advisors will share the inside information on 30 new titles across multiple genres published this winter - something for everyone. Stick around until the end to pick out a free book to take home (while supplies last)! To request ASL, CART, or other disability related accommodations, contact programs@denverlibrary.org or call 720-865-1111 with a minimum five (5) business day notice. Go to the Facebook Event",
       "start": "2027-01-25T18:00:00",
       "end": "2027-01-25T19:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -386,6 +424,7 @@
     },
     {
       "title": "Grown-Up Book Fair w/ Second Star to the Right",
+      "description": "New year, new TBR books...right? Join us for our first Grown-Up Book Fair of 2027 and grab some new reads as we head into the heart of winter - and sip on craft beer while you shop! You just might find the perfect book for a snowy day. RSVP Go to the Facebook Event",
       "start": "2027-01-24T15:00:00",
       "end": "2027-01-24T18:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -396,6 +435,7 @@
     },
     {
       "title": "Open Mic",
+      "description": "Open Mic night is back with our hosts, Tess & Colin! Whether you're a musician, poet, comedian, or any other type of entertainer, we'd love to see what you can do. All ages are welcome. We ask that content and performances are kept radio-appropriate. Go to the Facebook Event",
       "start": "2027-01-22T19:00:00",
       "end": "2027-01-22T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -406,6 +446,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2027-01-21T19:00:00",
       "end": "2027-01-21T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -416,6 +457,7 @@
     },
     {
       "title": "Game Night",
+      "description": "Our regular group of game nighters are back - and now for every first & third Tuesday! Swing by our taproom on Tuesday, January 5th & 19th from 6pm onward for an open game night. New members are always welcome. Open game nights offer easy, moderate, and higher level access points for all interests and capacities (because we know, we all sometimes just want to learn something fun and easy to relax after a long week!). You can jump in on a game that seems interesting to you or come prepared with a game you want to teach and share with others. Regular game nighters are invited to join a Discord channel to stay connected on events and sign up for featured games. We look forward to seeing you there! All are invited. Our game night space welcomes neurodiverse folx and is LGBTQ+ friendly. Join the Discord Group Go to the Facebook Event",
       "start": "2027-01-19T18:00:00",
       "end": "2027-01-19T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -426,6 +468,7 @@
     },
     {
       "title": "Book Club",
+      "description": "A new year and a redemption arc! Our first book club pick of 2027 is Violet Thistlewaite is Not a Villain Anymore by Emily Krempholtz. Plus, Emily will be joining us in the taproom to chat! About the book: A powerful plant witch and a grumpy alchemist must work together to save their quiet town from a magical plague in this debut cozy fantasy romance about starting over, redemption, and what it really means to be a good person. Guy Shadowfade is dead, and after a lifetime as the dark sorcerer's right-hand, Violet Thistlewaite is determined to start over—not as the fearsome Thornwitch, but as someone kind. Someone better. Someone good. The quaint town of Dragon's Rest, Violet decides, will be her second chance—she'll set down roots, open a flower shop, keep her sentient (mildly homicidal) houseplant in check, and prune dark magic from the twisted boughs of her life. Violet's vibrant bouquets and cheerful enchantments soon charm the welcoming townsfolk, though nothing seems to impress the prickly yet dashingly handsome Nathaniel Marsh, an alchemist sharing her greenhouse. With a struggling business and his own second chance seemingly out of reach, Nathaniel has no time for flowers or frippery—and certainly none for the intriguing witch next door. When a mysterious blight endangers every living plant in Dragon's Rest, Violet and Nathaniel must work together, through their fears, pasts, and growing feelings for one another, to save their community. But with a figure from her previous life knocking at her door and her secrets threatening to uproot everything she's worked so hard to grow, Violet can't help but wonder…does a former villain truly deserve a happily-ever-after? ** The Fiction Beer Company Book Club meets on the third Monday of every month at 7pm. We discuss the monthly read, our ever-growing TBR list, and enjoy a beverage (or two) with the company of our fellow bookish nerds. Finishing the book isn’t required, but you’ll just have to live with the spoilers. G…",
       "start": "2027-01-18T19:00:00",
       "end": "2027-01-18T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -436,6 +479,7 @@
     },
     {
       "title": "Indie Author Book Fair",
+      "description": "Start the new year with new books by local indie authors! Swing by the taproom to browse, buy, chat, and sip for the afternoon. Attending authors: Ian Thomas Healy Christine Layne A.L. Kessler Jay Wolf Drea Talley Kia Leep K.K. Salathe Mike Strickland Go to the Facebook Event",
       "start": "2027-01-16T13:00:00",
       "end": "2027-01-16T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -446,6 +490,7 @@
     },
     {
       "title": "Bards of the Bar",
+      "description": "Hear ye, hear ye! Bards of the Bar is back for another bardically inspiring show, hosted by Arachnophobia. Doors open at 7 pm and show starts at 8 pm. Bring your singles to tip the cast, and come dressed in your best ren faire outfit to participate in our costume contest. We hope to see you adventurers there! Go to the Facebook Event",
       "start": "2027-01-15T20:00:00",
       "end": "2027-01-15T22:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -456,6 +501,7 @@
     },
     {
       "title": "The Pie Queen",
+      "description": "Chocolatina Q Dessert will be in our taproom selling pies and performing a few songs - singing along is encouraged! Get here early to make sure you can get the pie you want, because she sells out fast. To guarantee you get the pies (or quiche) that you want, you can preorder on her website. Just wait until the week of the event and select Fiction's pick-up location! Link to order: https://www.thepiequeen.co/product-page/friday-pick-up She accepts payment via cash or Venmo - or you can pay ahead when you preorder. Preorder Pies Go to the Facebook Event",
       "start": "2027-01-15T17:00:00",
       "end": "2027-01-15T19:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -466,6 +512,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2027-01-14T19:00:00",
       "end": "2027-01-14T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -476,6 +523,7 @@
     },
     {
       "title": "PlayTest Tuesday",
+      "description": "We're excited to welcome our regular group of gamers and game designers into our taproom on the second Tuesday of each month. This game night is open to all board game designers of ANY experience level, as well as players who want to help test out games still in development. Bring prototypes in any stage or just come and give constructive feedback on your experience playing the games offered. All are welcome! Go to the Facebook Event",
       "start": "2027-01-12T18:00:00",
       "end": "2027-01-12T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -486,6 +534,7 @@
     },
     {
       "title": "Miscreant Play-Reading Book Club",
+      "description": "Miscreant Book Club has a new monthly lair! Join us every 2nd Monday at 7pm at Fiction Beer Company for live, out-loud play readings — scripts in hand, big choices encouraged, bad accents celebrated. Want to read? Sign up ahead of time or at the event. Want to listen and enjoy the chaos? Also perfect. New plays Excellent beer Zero homework, maximum fun All ages welcome, but heads up: new plays often include adult language and situations. Free to attend — please buy beer, tip your servers, and if you’re feeling generous, donations to Miscreant Theatre Collective help keep our programming alive and delightfully unruly. Go to the Facebook Event",
       "start": "2027-01-11T19:00:00",
       "end": "2027-01-11T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -496,6 +545,7 @@
     },
     {
       "title": "Indigenous On Tap",
+      "description": "Our next On Tap author panel focuses on Indigenous authors and how their experiences have shaped their writing. We're excited to welcome David Heska Wanbli Weiden, Erika Wurth, and KJ Brantley into our taproom as part of our Indigenous On Tap panel. Briggs Street Books & Music will be here with a selection of the authors' books, as well as some other titles for you to browse. After the panel, you'll have the opportunity to have books signed and chat with the authors. Go to the Facebook Event",
       "start": "2027-01-10T15:00:00",
       "end": "2027-01-10T18:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -506,6 +556,7 @@
     },
     {
       "title": "Dungeons & Drafts",
+      "description": "We're excited to have Dungeons n Drafts back in our taproom! If you love tabletop roleplaying games and craft beer, this is the event for you. How it Works: - Buy your ticket in advance. There are a limited number for this event. - There will be two Dungeon Masters. You can choose one or the other when you buy your ticket. - Games run about 3 to 4 hours. Buy Tickets Go to the Facebook Event",
       "start": "2027-01-09T18:00:00",
       "end": "2027-01-09T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -516,6 +567,7 @@
     },
     {
       "title": "Crafturday",
+      "description": "Feeling crafty but want to get out of the house? We have just the event for you! Join us on Saturday, January 9th from 1-5pm to get creative - together. Want to work on something else crafty while you're in our taproom? Bring your own project to work on while chatting with other artsy people for the afternoon, and enjoy some delicious craft beer at the same time. We'll also have some supplies for coloring, origami, and crochet for those of you who don't have a project in process but still want to join in and get creative. Go to the Facebook Event",
       "start": "2027-01-09T13:00:00",
       "end": "2027-01-09T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -526,6 +578,7 @@
     },
     {
       "title": "Poker Night",
+      "description": "Calling all card sharks! Join us at Fiction for a monthly low-stakes poker night - now on the second Friday of every month. It's free to play, so just show up, grab a beer, and enjoy a fun evening playing cards! Winners will receive Fiction prizes, including some free beer on your next visit. Go to the Facebook Event",
       "start": "2027-01-08T18:30:00",
       "end": "2027-01-08T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -536,6 +589,7 @@
     },
     {
       "title": "Live Music w/ Mielke",
+      "description": "One of our Fiction favorites is playing a live set! Join us on Friday, January 8th at 6pm for a couple hours of tunes by John Mielke. Go to the Facebook Event",
       "start": "2027-01-08T18:00:00",
       "end": "2027-01-08T20:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -546,6 +600,7 @@
     },
     {
       "title": "Trivia Night",
+      "description": "Word on the street is the best trivia in Denver is at Fiction Beer Company - and our team of hosts-turned-owners would love to challenge your knowledge of obscure (and not-so-obscure) topics. Each week, our regular trivia starts with a round on current events, includes a third round chosen by previous third-place winners, and finishes with a final Jeopardy-style round. First and second-place winners get money off their next bar tab, while third-place winners get to choose a third-round topic for the next general trivia night. Go to the Facebook Event",
       "start": "2027-01-07T19:00:00",
       "end": "2027-01-07T21:30:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -556,6 +611,7 @@
     },
     {
       "title": "Qties & Cuties: A Comedy Open Mic Safe Space",
+      "description": "QTs & Cuties is a Comedy Open Mic Safe Space for those who identify as Queer, Trans, and/or women! During a night of laughs and love, we will also be working diligently to cultivate community, connection, and camaraderie! Punchlines hit better when everyone feels safe and seen! All comics will be made aware of this expectation, and additionally, there will be active moderation throughout the event to ensure our audience members feel safe. This QTs & Cuties Comedy Series Event will be held at Fiction Beer Company on Wednesday, January 6th, 2027. The show starts at 7PM, you can show up earlier to sign up! For more of their queer comedy events, check out qtcomedy.com or follow them on Instagram @qts_and_cuties_comedy! Go to the Facebook Event",
       "start": "2027-01-06T19:00:00",
       "end": "2027-01-06T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -566,6 +622,7 @@
     },
     {
       "title": "Game Night",
+      "description": "Our regular group of game nighters are back - and now for every first & third Tuesday! Swing by our taproom on Tuesday, January 5th & 19th from 6pm onward for an open game night. New members are always welcome. Open game nights offer easy, moderate, and higher level access points for all interests and capacities (because we know, we all sometimes just want to learn something fun and easy to relax after a long week!). You can jump in on a game that seems interesting to you or come prepared with a game you want to teach and share with others. Regular game nighters are invited to join a Discord channel to stay connected on events and sign up for featured games. We look forward to seeing you there! All are invited. Our game night space welcomes neurodiverse folx and is LGBTQ+ friendly. Join the Discord Group Go to the Facebook Event",
       "start": "2027-01-05T18:00:00",
       "end": "2027-01-05T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -576,6 +633,7 @@
     },
     {
       "title": "Smutty Book Club",
+      "description": "It's revenge-turned-love in January's pick: What I Did for A Duke by Julie Anne Long. As always, Spicy Librarian is our recommended bookstore to grab your copy. The Fiction Beer Company Smutty Book Club meets on the first Monday of every month. We discuss our current reads, our darkest desires, and share a beverage (or two) with fellow smut enthusiasts. Be sure to check out the Facebook page to join the community and to keep up to date on the monthly polls! About the Book: For years, he's been an object of fear, fascination...and fantasy. But of all the wicked rumors that shadow the formidable Alexander Moncrieffe, Duke of Falconbridge, the ton knows one thing for certain: only fools dare cross him. And when Ian Eversea does just that, Moncrieffe knows the perfect revenge: he'll seduce Ian's innocent sister, Genevieve, the only Eversea as yet untouched by scandal. First he'll capture her heart...and then he'll break it. But everything about Genevieve is unexpected: the passion simmering beneath her cool control, the sharp wit tempered by gentleness...And though Genevieve has heard the whispers about the duke's dark past, and knows she trifles with him at her peril, one incendiary kiss tempts her deeper into a world of extraordinary sensuality. Until Genevieve is faced with a fateful choice...is there anything she won't do for a duke? Join the Smutty Book Club Facebook Group Go to the Facebook Event",
       "start": "2027-01-04T19:00:00",
       "end": "2027-01-04T21:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",
@@ -586,6 +644,7 @@
     },
     {
       "title": "Plant Bingo",
+      "description": "If you're like us, plants may have become your latest hobby during COVID. Enter plant bingo! Your ticket includes one new plant to take home, plus you have 10 rounds to win more leafy friends. Go to the Facebook Event",
       "start": "2027-01-02T15:00:00",
       "end": "2027-01-02T17:00:00",
       "location": "Fiction Beer, 7101 East Colfax Ave, Denver, CO 80220",

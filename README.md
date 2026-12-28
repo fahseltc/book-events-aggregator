@@ -207,7 +207,17 @@ that teaches "reading and writing". Fix these with a **targeted Exclude term**
 include words, which would lose real events. Before adding one, check what it
 would remove: re-run `npm run filter` and compare, or use the viewer's **Excluded**
 tab. Prefer a phrase over a bare word when the bare word appears in real titles
-(a `baby` exclude removed a book club whose book was titled "Boat Baby").
+(a `baby` exclude removed a book club whose book was titled "Boat Baby"). The same
+goes for audience words: a bare `teens` also dropped events "for adults and older
+teens", so the filter excludes the phrases `kids and teens`, `other teens`,
+`teens game` and `support teens` instead (the singular `teen` is still excluded).
+
+A venue whose name contains an include word causes the same trouble in reverse:
+once a source's events carry descriptions, every event at "Fiction Beer Company"
+matches `fiction` and every one at a shop with "Books" in its name matches
+`book*`, whatever the event is. When a source gains descriptions (for example by
+turning on `search.bodies`), re-check what the filter now keeps from it and add
+targeted excludes for the non-book events (`poker night`, `trivia night`).
 
 Excludes match the same fields as includes (title and description), so an exclude
 word in an event's description can drop an event whose title is clearly a book
@@ -254,7 +264,7 @@ Edit `config/sources.json`. Add or remove entries in the `sources` array; set
 | `url` (required) | Page or feed URL to crawl |
 | `name` | Human-readable label (shown as `source` in output) |
 | `type` | `auto` (default, detects RSS vs HTML), `rss`, `html`, or a provider: `bookmanager`, `tribe`, `eventbrite`, `bibliocommons`, `squarespace` (Squarespace Events calendar), `squareonline`, `acuity` (Squarespace Scheduling), `wix`, `tockify`, `luma`, `compass` (Broomfield), `drupal-event-list`, `ical`, `supabase-events`, or `static` |
-| `search` | Provider search parameters: for `eventbrite` `{ place, query, pages }`; for `squarespace` `{ months, collectionId }`; for `drupal-event-list` `{ pages }` or `{ months }`; for `supabase-events` `{ months, titlePrefix }` |
+| `search` | Provider search parameters: for `eventbrite` `{ place, query, pages }`; for `squarespace` `{ months, collectionId, bodies }` (`bodies: true` reads each event page's full text, since the month API's excerpt is often blank); for `drupal-event-list` `{ pages }` or `{ months }`; for `supabase-events` `{ months, titlePrefix }` |
 | `file` | For `static`: path to the hand-maintained events JSON |
 | `render` | `true` to use a headless browser for JS-rendered pages |
 | `defaultLocation` | Fallback location, used only for events the crawl found no location for; a location parsed from the event always wins. Use a full street address so it can be geocoded. Leave unset for multi-branch library systems (see `config/branches.json`) |

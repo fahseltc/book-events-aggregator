@@ -1,7 +1,7 @@
 {
   "source": "Slowpoke Books",
   "sourceUrl": "https://www.slowpokebooks.com/calendar",
-  "capturedAt": "2026-12-28T02:13:48.454Z",
+  "capturedAt": "2026-12-28T04:19:21.571Z",
   "count": 11,
   "events": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "title": "Preschool Story Time",
-      "description": "Join Kachine from Good Practice art cafe for a preschool storytime featuring books on art and creativity!",
+      "description": "Join Kachine from Good Practice art cafe for a preschool story time featuring books on art and creativity!",
       "start": "2026-12-19T11:00:00",
       "end": "2026-12-19T12:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -27,6 +27,7 @@
     },
     {
       "title": "Cozy Hours!",
+      "description": "WHAT TO KNOW: Bring your own book, or buy one here! Bring a journal or laptop to work on a writing project, or a (non-messy) craft or art project Plan on a quiet (but not silent) vibe of cozy community Help with a puzzle and chat about books! Grab a tasty (NA) drink from Lil Coffea to bring with you! This gathering is designed for adults and older teens",
       "start": "2026-12-18T18:00:00",
       "end": "2026-12-18T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -37,7 +38,7 @@
     },
     {
       "title": "Preschool Story Time",
-      "description": "Join Kachine from Good Practice art cafe for a preschool storytime featuring books on art and creativity!",
+      "description": "Join Miss Lynn for a preschool story time featuring three books on a theme!",
       "start": "2026-12-12T11:00:00",
       "end": "2026-12-12T12:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -48,6 +49,7 @@
     },
     {
       "title": "The Weird Book Club",
+      "description": "December’s book is Monstrilio by Gerardo Sámano Córdova WHAT TO KNOW: Buy the book from us before the event date and get 10% off Also available through libro.fm We’ll have snakcs, BYO (non-alcoholic) drink! Help pick our next read!",
       "start": "2026-12-08T18:00:00",
       "end": "2026-12-08T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -58,6 +60,7 @@
     },
     {
       "title": "Short Stack: Novella Book Club",
+      "description": "November’s book is Tokyo Express by Seicho Matsumoto WHAT TO KNOW: Buy the book from us before the event date and get 10% off Also available through libro.fm We’ll have breakfasty pastries, BYO morning drink! Help pick our next read!",
       "start": "2026-12-06T09:00:00",
       "end": "2026-12-06T11:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -68,6 +71,7 @@
     },
     {
       "title": "Cozy Hours!",
+      "description": "WHAT TO KNOW: Bring your own book, or buy one here! Bring a journal or laptop to work on a writing project, or a (non-messy) craft or art project Plan on a quiet (but not silent) vibe of cozy community Help with a puzzle and chat about books! Grab a tasty (NA) drink from Lil Coffea to bring with you! This gathering is designed for adults and older teens",
       "start": "2027-01-15T18:00:00",
       "end": "2027-01-15T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -78,6 +82,7 @@
     },
     {
       "title": "The Weird Book Club",
+      "description": "January’s book is Orange World by Karen Russell WHAT TO KNOW: Buy the book from us before the event date and get 10% off Also available through libro.fm We’ll have snacks, BYO (non-alcoholic) drink! Help pick our next read!",
       "start": "2027-01-12T18:00:00",
       "end": "2027-01-12T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -88,6 +93,7 @@
     },
     {
       "title": "Short Stack: Novella Book Club",
+      "description": "January’s book is Automatic Noodle by Annalese Newitz WHAT TO KNOW: Buy the book from us before the event date and get 10% off Also available through libro.fm We’ll have breakfasty pastries, BYO morning drink! Help pick our next read!",
       "start": "2027-01-10T09:00:00",
       "end": "2027-01-10T11:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
@@ -98,6 +104,7 @@
     },
     {
       "title": "TransGenre Book Club",
+      "description": "January’s book is Marsha: The Joy and Defiance of Marsha P. Johnson by Tourmaline WHAT TO KNOW: Buy the book from us before the event date and get 10% off Also available through libro.fm We’ll have snacks, BYO (non-alcoholic) drink! Help pick our next read!",
       "start": "2027-01-06T18:00:00",
       "end": "2027-01-06T20:00:00",
       "location": "Slowpoke Books, 2383 South Downing Street, Denver, CO 80210",
