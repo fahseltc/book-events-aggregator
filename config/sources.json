@@ -12,10 +12,50 @@
     },
     {
       "name": "Tattered Cover",
-      "url": "https://www.tatteredcover.com/pages/event-calendar-page",
-      "enabled": false,
-      "render": true,
-      "note": "owned by barnes and noble - disabled for now (not indie)"
+      "url": "https://www.eventbrite.com/o/tattered-cover-book-store-89996606063",
+      "enabled": true,
+      "type": "eventbrite",
+      "note": "Eventbrite organizer page -> per-event JSON-LD (author events at each store; the venue is in each event). Their own site's calendar is Shopify with no machine-readable feed. An older organizer (10667250693) has no events. Included at the owner's request even though the chain is not independent."
+    },
+    {
+      "name": "Tropes Bookstore",
+      "url": "https://www.eventbrite.com/o/tropes-bookstore-121949785497",
+      "enabled": true,
+      "type": "eventbrite",
+      "note": "Eventbrite organizer page -> per-event JSON-LD."
+    },
+    {
+      "name": "Pitch-A-Book Night",
+      "url": "https://www.eventbrite.com/o/pitch-a-book-night-121565208169",
+      "enabled": true,
+      "type": "eventbrite",
+      "note": "Eventbrite organizer page -> per-event JSON-LD. Pop-up series, so the venue changes per event."
+    },
+    {
+      "name": "Enchanted Scriptorium",
+      "url": "https://www.eventbrite.com/o/enchanted-scriptorium-121297132685",
+      "enabled": true,
+      "type": "eventbrite",
+      "note": "Eventbrite organizer page -> per-event JSON-LD (Colorado Springs). Their own site is Shopify with a JS-only events page."
+    },
+    {
+      "name": "Second Star to the Right",
+      "url": "https://secondstartotherightbooks.com/events",
+      "enabled": true,
+      "type": "drupal-event-list",
+      "defaultLocation": "Second Star to the Right, 1455 S Pearl St, Denver, CO 80210",
+      "search": {
+        "pages": 6
+      },
+      "note": "Drupal indiecommerce event list at /events, paged with ?page=N. Not behind Cloudflare. Every field is on the listing, so no detail stage. Off-site events (e.g. Fiction Beer) carry their own location."
+    },
+    {
+      "name": "Broom Book & Candle",
+      "url": "https://broombookcandle.com/pages/bookstore-events",
+      "enabled": true,
+      "type": "auto",
+      "details": false,
+      "note": "Shopify page with schema.org Event JSON-LD (name, date, venue address). details:false on purpose: the detail stage follows Shopify product links and turns them into 'Vendor: ...' events with no location."
     },
     {
       "name": "The Bookies",
@@ -102,7 +142,7 @@
       "type": "html",
       "defaultLocation": "Shop at MATTER, 2114 Market St, Denver, CO 80205",
       "details": false,
-      "note": "WordPress; events listed in page text (no Tribe API/feed). Heuristic only — its links point to unrelated pages, so skip the detail stage."
+      "note": "WordPress; events listed in page text (no Tribe API/feed). Heuristic only â€” its links point to unrelated pages, so skip the detail stage."
     },
     {
       "name": "Edgewater Books",
@@ -179,7 +219,7 @@
       "enabled": false,
       "type": "html",
       "details": false,
-      "note": "seems like all events are old 2026 - WordPress; events are server-rendered in the page HTML as 'Month Day, Year: Title …' entries (no Tribe API). Heuristic over the page text; skip the detail stage (links point elsewhere)."
+      "note": "seems like all events are old 2026 - WordPress; events are server-rendered in the page HTML as 'Month Day, Year: Title â€¦' entries (no Tribe API). Heuristic over the page text; skip the detail stage (links point elsewhere)."
     },
     {
       "name": "Denver Book Swap Society",
@@ -323,6 +363,15 @@
         "titlePrefix": "FoCo Reading Club"
       },
       "note": "Client-rendered site; its events are rows in a Supabase table that the page reads with the site's public browser key. The extractor finds that key in the site's own scripts each run (nothing secret is stored here), reads the active rows over plain HTTP, and expands the recurring ones with the site's own rule grammar. Titles are prefixed with the club name because they are generic ('Morning Meetup'). Venues are names only, so addresses come from config/geocode-overrides.json."
+    },
+    {
+      "name": "Ampersands Books",
+      "url": "https://ampersandsbooks.com/events/",
+      "enabled": true,
+      "type": "pipe-heading-list",
+      "defaultLocation": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "enrichUrl": "https://ampersandsbooks.com/book-clubs/",
+      "note": "Static WordPress page, plain HTTP. Each event is a bold 'Weekday, Month D | time | title' line with an optional description; read by the pipe-heading-list extractor. The year is inferred (not on the page). enrichUrl is the book clubs page: its book and summary are added to matching book club events (same date), and meetings missing from the events page are added."
     },
     {
       "name": "Annual festivals (manual)",

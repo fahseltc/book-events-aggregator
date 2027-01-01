@@ -53,9 +53,10 @@
               "drupal-event-list",
               "ical",
               "squarespace",
-              "supabase-events"
+              "supabase-events",
+              "pipe-heading-list"
             ],
-            "description": "Source kind. 'auto' (default) detects RSS vs HTML; 'rss' forces feed parsing; 'html' forces page scraping; 'bookmanager' uses the BookManager JSON API (headless); 'tribe' uses the WordPress The Events Calendar REST API; 'eventbrite' scrapes Eventbrite's public search page (headless); 'wix' uses the Wix Events API (headless); 'squareonline' renders a Square Online page and parses events from its __BOOTSTRAP_STATE__ (headless). 'supabase-events' reads a Supabase events table that a client-rendered site loads with its public browser key (found in the site's own scripts), and expands recurring rows."
+            "description": "Source kind. 'auto' (default) detects RSS vs HTML; 'rss' forces feed parsing; 'html' forces page scraping; 'bookmanager' uses the BookManager JSON API (headless); 'tribe' uses the WordPress The Events Calendar REST API; 'eventbrite' scrapes Eventbrite's public search page (headless); 'wix' uses the Wix Events API (headless); 'squareonline' renders a Square Online page and parses events from its __BOOTSTRAP_STATE__ (headless). 'supabase-events' reads a Supabase events table that a client-rendered site loads with its public browser key (found in the site's own scripts), and expands recurring rows. 'pipe-heading-list' reads a static page where each event is a bold 'Weekday, Month D | time | title' line followed by an optional description (Ampersands Books)."
           },
           "enabled": {
             "type": "boolean",
@@ -118,6 +119,10 @@
           "excludeTitle": {
             "type": "string",
             "description": "For type 'ical': case-insensitive regex; events whose title matches are dropped (e.g. closure notices)."
+          },
+          "enrichUrl": {
+            "type": "string",
+            "description": "For type 'pipe-heading-list': a second page of book club meetings (Meeting / Book / Summary). A meeting on the same date as a 'book club' event adds the book to its title and the summary to its description; a meeting with no matching event is added. Ignored if the page fails to load."
           },
           "defaultLocation": {
             "type": "string",

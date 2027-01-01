@@ -1,0 +1,96 @@
+{
+  "source": "Ampersands Books",
+  "sourceUrl": "https://ampersandsbooks.com/events/",
+  "capturedAt": "2027-01-01T18:35:24.864Z",
+  "count": 9,
+  "events": [
+    {
+      "title": "fiction book club: Between You a River by Kimberly Garza",
+      "description": "A sweeping family saga set in Texas and the Philippines, following two sisters unearthing their mother’s long-buried secrets.",
+      "start": "2027-01-06T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/events/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "kids story time & story telling",
+      "description": "Kids of all ages (and their grown-ups too!) are invited to join us for a morning of storytelling and story making! Join children’s book author Cheryl Lock and illustrator Taylor Miller for a morning of storytelling and story making. Lock and Miller will read from their books for a cozy morning story time and then kids will get to practice writing and illustrating their own stories! This event is free but please reserve a “ticket” for each child attending.",
+      "start": "2027-01-10T10:30:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://www.eventbrite.com/e/kids-story-time-story-making-tickets-2008227848555?aff=oddtdtcreator",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "non-fiction book club: How the Word is Passed by Clint Smith",
+      "description": "Beginning in his own hometown of New Orleans, Clint Smith leads the reader through an unforgettable tour of monuments and landmarks—those that are honest about the past and those that are not—that offer an intergenerational story of how slavery has been central in shaping our nation’s collective history, and ourselves.",
+      "start": "2027-01-12T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/events/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "bookish trivia night",
+      "description": "Gather your favorite book lovers and join us for trivia night at ampersands! Teams of 4-5 will compete to see who knows the most about books and the bookish world. Light refreshments provided. Prizes throughout the event. Get your ticket!",
+      "start": "2027-01-15T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://www.eventbrite.com/e/bookish-trivia-night-tickets-2008234778282?aff=oddtdtcreator",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "writers workshop",
+      "description": "We are building a space for writers to work on their craft at ampersands! Are you a writer looking to work on your craft? Do you have big writing goals for the year or just want to get started on that story you’ve been thinking about writing someday? This monthly workshop will lead you through different elements of craft and exercises to get the writing juices flowing. Then stick around after each session for quiet writing time with the accountability of your fellow writers to get those words on the page. Get your ticket!",
+      "start": "2027-01-20T17:30:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://www.eventbrite.com/e/ampersands-writers-workshop-tickets-2008233593739?aff=oddtdtcreator",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "coffee & conversation with Kate Fagan",
+      "start": "2027-02-03T09:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/events/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "local author talk: Becky Jensen",
+      "start": "2027-02-04T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/events/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "fiction book club: The Four Wives and Five Deaths of Richard Milford by Nafissa Thompson-Spires",
+      "description": "Rich Milford is dead. At last. We find ourselves in 1920s Oklahoma, just far enough out of Tulsa, just long enough after the Race Massacre of 1921. For as long as anyone can remember, the Milfords have led plentiful lives on the backs of the townspeople of Newville. Now, on the ominous brink of the Great Depression and at the height of Prohibition, Richard Milford was an infamous moonshiner and womanizer who, it seems, finally crossed the wrong person at the wrong time. He’s dead and buried with only his women to mourn him, but a question remains: Who killed him, and why? Top suspects are his four “wives,” Lally, Sophronia, Georgette, and Vivianne. But as their stories burst to light, the very idea of a true story comes apart before our eyes. In an electric follow-up to her acclaimed debut collection, Nafissa Thompson-Spires once again serves up a brilliant distillation of front-of-mind happenings—think, cults of personality, capitalism run amok in politics, and rampant societal distrust—structured like a stupefying line dance. In her uniquely powerful, humorous manner, Thompson-Spires takes on the interdependent clash of the traditional and the newfangled in this gobsmackingly excellent novel.",
+      "start": "2027-02-03T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/book-clubs/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    },
+    {
+      "title": "non-fiction book club: Hood Feminism by Mikki Kendall",
+      "description": "Today’s feminist movement has a glaring blind spot, and paradoxically, it is women. Mainstream feminists rarely talk about meeting basic needs as a feminist issue, argues Mikki Kendall, but food insecurity, access to quality education, safe neighborhoods, a living wage, and medical care are all feminist issues. All too often, however, the focus is not on basic survival for the many, but on increasing privilege for the few. That feminists refuse to prioritize these issues has only exacerbated the age-old problem of both internecine discord and women who rebuff at carrying the title. Moreover, prominent white feminists broadly suffer from their own myopia with regard to how things like race, class, sexual orientation, and ability intersect with gender. How can we stand in solidarity as a movement, Kendall asks, when there is the distinct likelihood that some women are oppressing others?",
+      "start": "2027-02-09T18:00:00",
+      "location": "Ampersands Books, 2145 Main St, Unit 7, Superior, CO 80027",
+      "url": "https://ampersandsbooks.com/book-clubs/",
+      "sourceName": "Ampersands Books",
+      "sourceUrl": "https://ampersandsbooks.com/events/",
+      "extractor": "pipe-heading-list"
+    }
+  ]
+}

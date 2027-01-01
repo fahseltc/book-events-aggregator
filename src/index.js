@@ -30,6 +30,7 @@ import { extractFromSquareOnline } from './lib/extract/squareonline.js';
 import { extractFromAcuity } from './lib/extract/acuity.js';
 import { extractFromSquarespaceEvents } from './lib/extract/squarespace-events.js';
 import { extractFromSupabaseEvents } from './lib/extract/supabase-events.js';
+import { extractFromPipeHeadingList } from './lib/extract/pipe-heading-list.js';
 import { normalizeEvents, eventKey } from './lib/normalize.js';
 import { placeEvents } from './lib/branches.js';
 import { geocodeEvents } from './lib/geocode.js';
@@ -163,6 +164,7 @@ async function main() {
       file: src.file,
       acuity: src.acuity,
       defaultLocation: src.defaultLocation,
+      enrichUrl: src.enrichUrl,
       excludeTitle: src.excludeTitle,
     };
     const line = { source: source.name || source.url, url: source.url };
@@ -423,6 +425,14 @@ async function crawlSource(source, args, now, line) {
     line.status = 200;
     line.indexEvents = events.length;
     line.indexVia = 'squarespace';
+    line.links = 0;
+    return events;
+  }
+  if (source.type === 'pipe-heading-list') {
+    const events = await extractFromPipeHeadingList(source, { now, timeoutMs: source.timeoutMs });
+    line.status = 200;
+    line.indexEvents = events.length;
+    line.indexVia = 'pipe-heading-list';
     line.links = 0;
     return events;
   }

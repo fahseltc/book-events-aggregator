@@ -1,8 +1,8 @@
-# book-events-aggregator
+﻿# book-events-aggregator
 
 Crawl a configurable list of event sources (bookstore event pages, library RSS
 feeds, etc.) and produce a single JSON list of **upcoming events** with date,
-time, location, and description — ready to display however you like.
+time, location, and description â€” ready to display however you like.
 
 Node built-ins only, except Playwright, which is imported lazily and only when a
 source needs a headless browser. Beyond dates and venues, each event is placed on
@@ -31,8 +31,8 @@ npm run dev
 
 That produces two files and opens a viewer over them:
 
-- `output/events.json` — every upcoming event found, deduped.
-- `output/events-filtered.json` — only events matching your keywords.
+- `output/events.json` â€” every upcoming event found, deduped.
+- `output/events-filtered.json` â€” only events matching your keywords.
 
 ### Typical workflow
 
@@ -44,7 +44,7 @@ That produces two files and opens a viewer over them:
 - **Add/remove a source:** edit `config/sources.json` (see
   [Configuring sources](#configuring-sources)), then `npm run crawl` again.
 - **Add a one-off / annual event by hand:** edit `config/static-events.json`.
-- **Use the data elsewhere:** the JSON files are plain and stable — load
+- **Use the data elsewhere:** the JSON files are plain and stable â€” load
   `output/events.json` into whatever you want (a site, a script, a calendar).
 
 No command writes anywhere outside `output/` (and `.raw/` for `crawl:raw`), so
@@ -52,32 +52,32 @@ runs are safe to repeat.
 
 ## How it works
 
-A generic, source-agnostic pipeline — no per-site code:
+A generic, source-agnostic pipeline â€” no per-site code:
 
 1. **Load** each configured source (plain HTTP `fetch`; optional headless render
    for JavaScript-rendered pages).
 2. **Detect & extract**, in order of reliability:
-   - **RSS/Atom feed** — if the response is a feed, parse `<item>`/`<entry>`
+   - **RSS/Atom feed** â€” if the response is a feed, parse `<item>`/`<entry>`
      elements directly. Preferred when available (structured + stable).
-   - **JSON-LD** — parse `schema.org/Event` blocks embedded in the page. Exact.
-   - **Heuristic** — segment the page into repeated "event cards" and parse
+   - **JSON-LD** â€” parse `schema.org/Event` blocks embedded in the page. Exact.
+   - **Heuristic** â€” segment the page into repeated "event cards" and parse
      dates/titles/locations from visible text. Fallback for plain HTML.
-   - **Provider APIs** — some platforms expose a structured JSON API:
+   - **Provider APIs** â€” some platforms expose a structured JSON API:
      - `bookmanager` (e.g. The Bookies) reads the BookManager API through a
        headless page session instead of scraping its calendar widget.
      - `tribe` reads the WordPress *The Events Calendar* REST API
-       (`/wp-json/tribe/events/v1/events`) — cleaner than the plugin's RSS feed.
+       (`/wp-json/tribe/events/v1/events`) â€” cleaner than the plugin's RSS feed.
      - `eventbrite` discovers events from Eventbrite's public search page (see
        the Eventbrite note below).
 3. **Two-stage crawl (HTML sources):** the configured URL is usually an *index*
    listing many events. Stage 1 discovers each event's detail-page link; stage 2
    visits those pages and extracts the richer per-event data (detail pages far
-   more often carry JSON-LD). RSS sources skip this — feed items are already
+   more often carry JSON-LD). RSS sources skip this â€” feed items are already
    complete.
-4. **Normalize** → ISO dates, filter to upcoming-only, sort by start time, and
+4. **Normalize** â†’ ISO dates, filter to upcoming-only, sort by start time, and
    **dedupe**. Dedup runs in two passes: an exact pass (same normalized title on
    the same day) and a fuzzy pass that merges the *same* event listed by
-   *different* sources — start times within a few hours and highly similar
+   *different* sources â€” start times within a few hours and highly similar
    titles (token overlap, plus substring containment for cases like
    "Author Talk" vs "Author Talk Live at Tattered Cover"). The richer record
    (structured provider, more fields, specific event URL) is kept.
@@ -110,15 +110,15 @@ node src/index.js --max-details 15
 opens a one-page viewer at <http://127.0.0.1:8080/>. Generate the data first
 with `npm run pipeline`. The server only exposes `web/` and `output/`.
 
-The viewer has five tabs — **All events** (`output/events.json`), **My filters**
+The viewer has five tabs â€” **All events** (`output/events.json`), **My filters**
 (`output/events-filtered.json`), **New** (events first seen in the most recent
 crawl), **Excluded** (events your Exclude words hid, with the offending word
-highlighted — handy for spotting over-broad terms like `tween` matching
+highlighted â€” handy for spotting over-broad terms like `tween` matching
 "be**tween**"), and **Places** (one row per distinct venue, for checking map
-pins) — plus live, client-side filtering that works on top of the active tab:
+pins) â€” plus live, client-side filtering that works on top of the active tab:
 
 - **Include**: type a term and press Enter to add it as a chip. An event shows
-  if it matches **any** include chip (OR). Click a chip's **×** to remove it.
+  if it matches **any** include chip (OR). Click a chip's **Ã—** to remove it.
 - **Exclude**: same, but hides matching events. Exclude wins over include.
 - Both support the `*` wildcard (e.g. `book*` matches `bookmobile`). They are
   matched against the same fields the pipeline used: title and description by
@@ -137,10 +137,10 @@ pins) — plus live, client-side filtering that works on top of the active tab:
 
 Each card shows the location text as scraped, what it resolved to (venue and
 address, after an arrow), and a status line. A green pin link such as
-`📍 40.20148, -105.00069` opens that exact spot in Google Maps, so you can compare
+`ðŸ“ 40.20148, -105.00069` opens that exact spot in Google Maps, so you can compare
 the pin with the address. Next to it is how the pin was found: `branch table`,
 `geocoded (census)`, `geocoded (nominatim)`, or `override`. Other statuses are an
-**Online** badge, **⚠ no coordinates**, and **⚠ no location**.
+**Online** badge, **âš  no coordinates**, and **âš  no location**.
 
 The **Places** tab groups events by venue, with the event count, the coordinates
 link, the method, and the sources, and lists problem places first. A selector
@@ -150,12 +150,12 @@ allows same-origin resources), so verification goes through the Google Maps link
 
 The Include/Exclude chips are **pre-populated from your `config/filters.json`**
 (its `keywords` and `exclude` lists) so the viewer starts with your usual
-filters. Remove any chip with its **×**, or use **reset to defaults** / **clear
+filters. Remove any chip with its **Ã—**, or use **reset to defaults** / **clear
 all** under the inputs. With the default chips, the **All events** tab shows the
 same events as **My filters**.
 
 These filters are purely in the browser (no re-crawl) and are saved in the URL
-hash, so a filtered view can be bookmarked or shared and survives a reload —
+hash, so a filtered view can be bookmarked or shared and survives a reload â€”
 once you edit them, your choices stick (defaults won't silently return).
 
 ### Filtering by keyword
@@ -184,7 +184,7 @@ Edit `config/filters.json` to control it:
 | Field | Meaning |
 |-------|---------|
 | `keywords` (required) | An event is kept if **any** keyword appears in the scanned fields |
-| `exclude` | Blacklist — an event is **rejected** if any of these appear, even if it matched a keyword (overrides the whitelist) |
+| `exclude` | Blacklist â€” an event is **rejected** if any of these appear, even if it matched a keyword (overrides the whitelist) |
 | `fields` | Which fields to scan: `title`, `description`, `location`, `source` (default: title + description) |
 | `caseSensitive` | Match case-sensitively (default `false`) |
 | `wholeWord` | Require whole-word matches, so `art` won't match `start` (default `false`) |
@@ -253,7 +253,7 @@ Edit `config/sources.json`. Add or remove entries in the `sources` array; set
   "sources": [
     { "name": "Denver Book Society", "url": "https://thedenverbooksociety.com/events" },
     { "name": "Douglas County Libraries", "url": "https://go.dcl.org/feeds?data=...", "type": "rss" },
-    { "name": "Tattered Cover", "url": "https://.../event-calendar-page", "render": true },
+    { "name": "Tattered Cover", "url": "https://www.eventbrite.com/o/...", "type": "eventbrite" },
     { "name": "Little Blue Pigeon Books", "url": "https://.../event-list", "render": true }
   ]
 }
@@ -263,23 +263,24 @@ Edit `config/sources.json`. Add or remove entries in the `sources` array; set
 |-------|---------|
 | `url` (required) | Page or feed URL to crawl |
 | `name` | Human-readable label (shown as `source` in output) |
-| `type` | `auto` (default, detects RSS vs HTML), `rss`, `html`, or a provider: `bookmanager`, `tribe`, `eventbrite`, `bibliocommons`, `squarespace` (Squarespace Events calendar), `squareonline`, `acuity` (Squarespace Scheduling), `wix`, `tockify`, `luma`, `compass` (Broomfield), `drupal-event-list`, `ical`, `supabase-events`, or `static` |
+| `type` | `auto` (default, detects RSS vs HTML), `rss`, `html`, or a provider: `bookmanager`, `tribe`, `eventbrite`, `bibliocommons`, `squarespace` (Squarespace Events calendar), `squareonline`, `acuity` (Squarespace Scheduling), `wix`, `tockify`, `luma`, `compass` (Broomfield), `drupal-event-list`, `ical`, `supabase-events`, `pipe-heading-list` (static page of bold "Weekday, Month D | time | title" lines), or `static` |
 | `search` | Provider search parameters: for `eventbrite` `{ place, query, pages }`; for `squarespace` `{ months, collectionId, bodies }` (`bodies: true` reads each event page's full text, since the month API's excerpt is often blank); for `drupal-event-list` `{ pages }` or `{ months }`; for `supabase-events` `{ months, titlePrefix }` |
 | `file` | For `static`: path to the hand-maintained events JSON |
 | `render` | `true` to use a headless browser for JS-rendered pages |
 | `defaultLocation` | Fallback location, used only for events the crawl found no location for; a location parsed from the event always wins. Use a full street address so it can be geocoded. Leave unset for multi-branch library systems (see `config/branches.json`) |
+| `enrichUrl` | For `pipe-heading-list`: a second page of book club meetings (`Meeting:`, `Book:`, `Summary:`). A meeting on the same date as a "book club" event adds the book to its title and the summary to its description; unmatched meetings become new events. Ignored if the page fails to load |
 | `venueFromPage` | `true` for feeds that omit the venue (Meetup iCal, Broomfield's off-site events): fetch each event's own page and read the venue from its schema.org data. Only events with no location are fetched; generic venues such as "Denver,CO" are ignored |
 | `excludeTitle` | A regex; events whose title matches are dropped (used for closure notices on the `ical` source) |
 | `enabled` | `false` to skip this source |
 | `timeoutMs` | Per-source fetch timeout override |
 
-Most sources work with just `url` (and a `name`) — `type` defaults to `auto`,
+Most sources work with just `url` (and a `name`) â€” `type` defaults to `auto`,
 which detects RSS vs HTML and extracts whatever structured data it finds. Reach
 for the other types only when a site needs it (see the notes below).
 
 ### Hand-maintained events (`static`)
 
-Some events aren't on any crawlable index — annual festivals, conventions, or
+Some events aren't on any crawlable index â€” annual festivals, conventions, or
 sites that block bots. Add those by hand in `config/static-events.json`; they're
 normalized, deduped, and filtered alongside crawled events. Each needs at least
 a `title` and an ISO `start`:
@@ -347,7 +348,7 @@ is a dependency, but its browser binary must be installed once per machine:
 npx playwright install chromium
 ```
 
-Sources currently needing `render: true`: Tattered Cover, Little Blue Pigeon.
+Sources currently needing `render: true`: Little Blue Pigeon.
 (The `bookmanager` and `eventbrite` provider sources drive the browser
 themselves and don't use the `render` flag.)
 
@@ -448,7 +449,7 @@ Things to know:
 Eventbrite **retired their public event *search* API**, so there is no official
 keyword/location search endpoint. The `eventbrite` source instead reads
 Eventbrite's public search results page with the headless browser and parses the
-`__SERVER_DATA__` JSON it embeds — no API key needed. Configure the search via
+`__SERVER_DATA__` JSON it embeds â€” no API key needed. Configure the search via
 the source's `search` object:
 
 ```json
@@ -503,7 +504,7 @@ keyed by its **source name in `sources.json`**, to its branches:
           "contains": ["Sam Gary"],             // prefix/substring match, e.g. "Sam Gary Community Room"
           "address": "2961 Roslyn St, Denver, CO 80238",
           "lat": 39.75913, "lng": -104.90059,
-          "geocodeAddress": "…"                 // optional: address to geocode when maps know the building by another
+          "geocodeAddress": "â€¦"                 // optional: address to geocode when maps know the building by another
         }
       ],
       "unmapped": [ { "name": "Large Computer Classroom", "events": 4 } ]  // seen, not yet mapped: a to-do list
@@ -560,7 +561,7 @@ location text, lowercased with spaces collapsed:
 ```jsonc
 {
   "the bookies": "2085 S Holly St, Denver, CO 80222",             // a venue name -> an address to geocode
-  "richards-hart estate — west 28th avenue, wheat ridge, co 80214": {   // a known pin, no street number
+  "richards-hart estate â€” west 28th avenue, wheat ridge, co 80214": {   // a known pin, no street number
     "lat": 39.7565, "lng": -105.05522, "address": "West 28th Avenue, Wheat Ridge, CO 80214"
   }
 }
@@ -594,7 +595,7 @@ coverage shows up in a diff.
       "description": "Learn to play mah jongg...",
       "start": "2026-10-14T17:00:00",
       "end": "2026-10-14T19:00:00",
-      "location": "1700 N Humboldt St — 1700 North Humboldt Street, Denver, CO 80218",
+      "location": "1700 N Humboldt St â€” 1700 North Humboldt Street, Denver, CO 80218",
       "url": "https://www.eventbrite.com/e/...",
       "source": "Denver Book Society",
       "address": "1700 North Humboldt Street, Denver, CO 80218",  // resolved street address
@@ -624,10 +625,10 @@ extractor gives only a count, `soldOut` is derived from it (0 = sold out).
 | Source(s) | Where it comes from | soldOut | seatsRemaining |
 |---|---|---|---|
 | JSON-LD pages (`jsonld.js`): Eventbrite detail pages, so Eventbrite organizer sources and venue sites linking to Eventbrite | schema.org `offers[].availability`: `SoldOut` on every offer = sold out; any `InStock`/`LimitedAvailability`/`PreOrder` = on sale | yes | no |
-| Eventbrite search (`eventbrite.js`) | Search results have no status, so one extra call per 50 events: `/api/v3/destination/events/?event_ids=…&expand=ticket_availability` → `is_sold_out` | yes | no |
-| LibCal RSS (High Plains, Denver Public Library) (`rss.js`) | `<libcal:registrations>`, `<libcal:seats>` (total capacity), `<libcal:attending>`: seats − attending | derived | yes |
-| LibNet/Communico RSS (Boulder, Aurora, Douglas County) (`lib/libnet.js`) | The feed has none, so one extra call per source to the calendar's `/eeventcaldata` JSON, matched by the event id in the RSS link: `max_attendee` − `total_registrants`, only when `allow_reg` and not third-party registration | derived | yes |
-| BiblioCommons RSS (Jefferson County) (`bibliocommons.js`) | `<bc:registration_info>`: `is_full`, `capacity` − `number_registered` (omitted = 0). Only when `is_required`; otherwise capacity is the room size | yes | yes |
+| Eventbrite search (`eventbrite.js`) | Search results have no status, so one extra call per 50 events: `/api/v3/destination/events/?event_ids=â€¦&expand=ticket_availability` â†’ `is_sold_out` | yes | no |
+| LibCal RSS (High Plains, Denver Public Library) (`rss.js`) | `<libcal:registrations>`, `<libcal:seats>` (total capacity), `<libcal:attending>`: seats âˆ’ attending | derived | yes |
+| LibNet/Communico RSS (Boulder, Aurora, Douglas County) (`lib/libnet.js`) | The feed has none, so one extra call per source to the calendar's `/eeventcaldata` JSON, matched by the event id in the RSS link: `max_attendee` âˆ’ `total_registrants`, only when `allow_reg` and not third-party registration | derived | yes |
+| BiblioCommons RSS (Jefferson County) (`bibliocommons.js`) | `<bc:registration_info>`: `is_full`, `capacity` âˆ’ `number_registered` (omitted = 0). Only when `is_required`; otherwise capacity is the room size | yes | yes |
 | BiblioCommons JSON (Arapahoe) (`bibliocommons.js`) | Event node `isFull`, `numberRegistered`, and `definition.registrationInfo.cap` | yes | when capped |
 | Luma (Cherry On Top) (`luma.js`) | `ticket_info.is_sold_out`, `ticket_info.spots_remaining` (null = no capacity) | yes | when capped |
 | Acuity (Spell Books) (`acuity.js`) | `slotsAvailable` per class time | derived | yes |
@@ -710,7 +711,7 @@ src/lib/extract/index.js    per-page router: RSS > JSON-LD > heuristic
 src/lib/extract/*.js        one extractor per platform: rss, jsonld, heuristic, and the
                             providers (bookmanager, tribe, eventbrite, bibliocommons, wix,
                             tockify, luma, compass, drupal-event-list, ical, squareonline,
-                            acuity, squarespace-events, supabase-events, static)
+                            acuity, squarespace-events, supabase-events, pipe-heading-list, static)
 src/lib/env.js              dependency-free .env loader
 scripts/check.mjs           syntax-check every module (npm run check)
 scripts/geocode-branches.mjs  fill/verify branch coordinates

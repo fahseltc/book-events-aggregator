@@ -89,6 +89,12 @@
     "provider": "census",
     "label": "1415 PARK AVE W, DENVER, CO, 80205"
   },
+  "1455 s pearl st denver, co 80210-2634": {
+    "lat": 39.69019,
+    "lng": -104.98052,
+    "provider": "census",
+    "label": "1455 S PEARL ST, DENVER, CO, 80210"
+  },
   "1455 south pearl street, denver, co 80210": {
     "lat": 39.69019,
     "lng": -104.98052,
@@ -113,6 +119,12 @@
     "provider": "census",
     "label": "18490 E 66TH AVE, DENVER, CO, 80249"
   },
+  "1974 s acoma st, denver, 80223": {
+    "lat": 39.6808,
+    "lng": -104.98872,
+    "provider": "census",
+    "label": "1974 S ACOMA ST, DENVER, CO, 80223"
+  },
   "2085 s holly st, denver, co 80222": {
     "lat": 39.67918,
     "lng": -104.92234,
@@ -136,6 +148,12 @@
     "lng": -104.99176,
     "provider": "census",
     "label": "2134 MARKET ST, DENVER, CO, 80205"
+  },
+  "2145 main st, superior, co 80027": {
+    "lat": 39.95141,
+    "lng": -105.16277,
+    "provider": "nominatim",
+    "label": "2145, Main Street, Superior, Boulder County, Colorado, 80027, United States"
   },
   "2376 w main st, littleton, co 80120": {
     "lat": 39.61367,
@@ -299,6 +317,18 @@
     "provider": "census",
     "label": "4444 HAVANA ST, DENVER, CO, 80239"
   },
+  "482 s. broadway, denver, co, 80209": {
+    "lat": 39.70786,
+    "lng": -104.98754,
+    "provider": "census",
+    "label": "482 S BROADWAY, DENVER, CO, 80209"
+  },
+  "482 s. broadway, denver, colorado, 80209": {
+    "lat": 39.70786,
+    "lng": -104.98754,
+    "provider": "census",
+    "label": "482 S BROADWAY, DENVER, CO, 80209"
+  },
   "5505 w 20th ave, edgewater, co 80214": {
     "lat": 39.74769,
     "lng": -105.05679,
@@ -329,11 +359,23 @@
     "provider": "census",
     "label": "5925 E EVANS AVE, DENVER, CO, 80222"
   },
+  "635 south sierra madre street, colorado springs, co 80903": {
+    "lat": 38.82519,
+    "lng": -104.8293,
+    "provider": "census",
+    "label": "635 S SIERRA MADRE ST, COLORADO SPRINGS, CO, 80903"
+  },
   "65 broadway, denver, co 80203": {
     "lat": 39.71792,
     "lng": -104.98758,
     "provider": "census",
     "label": "65 BROADWAY, DENVER, CO, 80203"
+  },
+  "7101 e colfax ave denver, co 80220": {
+    "lat": 39.74021,
+    "lng": -104.90572,
+    "provider": "census",
+    "label": "7101 E COLFAX AVE, DENVER, CO, 80220"
   },
   "7101 east colfax ave, denver, co 80220": {
     "lat": 39.74021,
